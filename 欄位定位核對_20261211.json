@@ -1,0 +1,7199 @@
+{
+  "fields": [
+    {
+      "document": "01",
+      "table": 1,
+      "row": 2,
+      "column": 1,
+      "field": "次單元名稱",
+      "target": "src-01-t1-r2-c1"
+    },
+    {
+      "document": "01",
+      "table": 1,
+      "row": 3,
+      "column": 1,
+      "field": "適用對象",
+      "target": "src-01-t1-r3-c1"
+    },
+    {
+      "document": "01",
+      "table": 1,
+      "row": 4,
+      "column": 1,
+      "field": "核心結論",
+      "target": "src-01-t1-r4-c1"
+    },
+    {
+      "document": "01",
+      "table": 1,
+      "row": 5,
+      "column": 1,
+      "field": "先備知識",
+      "target": "src-01-t1-r5-c1"
+    },
+    {
+      "document": "01",
+      "table": 1,
+      "row": 6,
+      "column": 1,
+      "field": "教育階段／年級",
+      "target": "src-01-t1-r6-c1"
+    },
+    {
+      "document": "01",
+      "table": 2,
+      "row": 2,
+      "column": 1,
+      "field": "順序",
+      "target": "src-01-t2-r2-c1"
+    },
+    {
+      "document": "01",
+      "table": 2,
+      "row": 2,
+      "column": 2,
+      "field": "知識節點名稱",
+      "target": "src-01-t2-r2-c2"
+    },
+    {
+      "document": "01",
+      "table": 2,
+      "row": 2,
+      "column": 3,
+      "field": "核心知識",
+      "target": "src-01-t2-r2-c3"
+    },
+    {
+      "document": "01",
+      "table": 2,
+      "row": 2,
+      "column": 4,
+      "field": "銜接依據",
+      "target": "src-01-t2-r2-c4"
+    },
+    {
+      "document": "01",
+      "table": 3,
+      "row": 2,
+      "column": 1,
+      "field": "節點編號與名稱",
+      "target": "src-01-t3-r2-c1"
+    },
+    {
+      "document": "01",
+      "table": 3,
+      "row": 3,
+      "column": 1,
+      "field": "前置弱點與後續節點",
+      "target": "src-01-t3-r3-c1"
+    },
+    {
+      "document": "01",
+      "table": 3,
+      "row": 4,
+      "column": 1,
+      "field": "核心理解",
+      "target": "src-01-t3-r4-c1"
+    },
+    {
+      "document": "01",
+      "table": 3,
+      "row": 5,
+      "column": 1,
+      "field": "教材正文",
+      "target": "src-01-t3-r5-c1"
+    },
+    {
+      "document": "01",
+      "table": 3,
+      "row": 6,
+      "column": 1,
+      "field": "不可拆分內容 （給RAG）",
+      "target": "src-01-t3-r6-c1"
+    },
+    {
+      "document": "01",
+      "table": 3,
+      "row": 7,
+      "column": 1,
+      "field": "圖片／重要畫面說明",
+      "target": "src-01-t3-r7-c1"
+    },
+    {
+      "document": "01",
+      "table": 4,
+      "row": 2,
+      "column": 1,
+      "field": "節點編號與名稱",
+      "target": "src-01-t4-r2-c1"
+    },
+    {
+      "document": "01",
+      "table": 4,
+      "row": 3,
+      "column": 1,
+      "field": "前置弱點與後續節點",
+      "target": "src-01-t4-r3-c1"
+    },
+    {
+      "document": "01",
+      "table": 4,
+      "row": 4,
+      "column": 1,
+      "field": "核心理解",
+      "target": "src-01-t4-r4-c1"
+    },
+    {
+      "document": "01",
+      "table": 4,
+      "row": 5,
+      "column": 1,
+      "field": "教材正文",
+      "target": "src-01-t4-r5-c1"
+    },
+    {
+      "document": "01",
+      "table": 4,
+      "row": 6,
+      "column": 1,
+      "field": "不可拆分內容",
+      "target": "src-01-t4-r6-c1"
+    },
+    {
+      "document": "01",
+      "table": 4,
+      "row": 7,
+      "column": 1,
+      "field": "圖片／重要畫面說明",
+      "target": "src-01-t4-r7-c1"
+    },
+    {
+      "document": "01",
+      "table": 5,
+      "row": 2,
+      "column": 1,
+      "field": "節點編號與名稱",
+      "target": "src-01-t5-r2-c1"
+    },
+    {
+      "document": "01",
+      "table": 5,
+      "row": 3,
+      "column": 1,
+      "field": "前置弱點與後續節點",
+      "target": "src-01-t5-r3-c1"
+    },
+    {
+      "document": "01",
+      "table": 5,
+      "row": 4,
+      "column": 1,
+      "field": "核心理解",
+      "target": "src-01-t5-r4-c1"
+    },
+    {
+      "document": "01",
+      "table": 5,
+      "row": 5,
+      "column": 1,
+      "field": "教材正文",
+      "target": "src-01-t5-r5-c1"
+    },
+    {
+      "document": "01",
+      "table": 5,
+      "row": 6,
+      "column": 1,
+      "field": "不可拆分內容",
+      "target": "src-01-t5-r6-c1"
+    },
+    {
+      "document": "01",
+      "table": 5,
+      "row": 7,
+      "column": 1,
+      "field": "圖片／重要畫面說明",
+      "target": "src-01-t5-r7-c1"
+    },
+    {
+      "document": "01",
+      "table": 6,
+      "row": 2,
+      "column": 1,
+      "field": "節點編號與名稱",
+      "target": "src-01-t6-r2-c1"
+    },
+    {
+      "document": "01",
+      "table": 6,
+      "row": 3,
+      "column": 1,
+      "field": "前置弱點與後續節點",
+      "target": "src-01-t6-r3-c1"
+    },
+    {
+      "document": "01",
+      "table": 6,
+      "row": 4,
+      "column": 1,
+      "field": "核心理解",
+      "target": "src-01-t6-r4-c1"
+    },
+    {
+      "document": "01",
+      "table": 6,
+      "row": 5,
+      "column": 1,
+      "field": "教材正文",
+      "target": "src-01-t6-r5-c1"
+    },
+    {
+      "document": "01",
+      "table": 6,
+      "row": 6,
+      "column": 1,
+      "field": "不可拆分內容",
+      "target": "src-01-t6-r6-c1"
+    },
+    {
+      "document": "01",
+      "table": 6,
+      "row": 7,
+      "column": 1,
+      "field": "圖片／重要畫面說明",
+      "target": "src-01-t6-r7-c1"
+    },
+    {
+      "document": "02",
+      "table": 1,
+      "row": 2,
+      "column": 1,
+      "field": "單元名稱",
+      "target": "src-02-t1-r2-c1"
+    },
+    {
+      "document": "02",
+      "table": 1,
+      "row": 2,
+      "column": 3,
+      "field": "設計者／學校",
+      "target": "src-02-t1-r2-c3"
+    },
+    {
+      "document": "02",
+      "table": 1,
+      "row": 3,
+      "column": 1,
+      "field": "學習主題",
+      "target": "src-02-t1-r3-c1"
+    },
+    {
+      "document": "02",
+      "table": 1,
+      "row": 4,
+      "column": 1,
+      "field": "領域／科目",
+      "target": "src-02-t1-r4-c1"
+    },
+    {
+      "document": "02",
+      "table": 1,
+      "row": 4,
+      "column": 3,
+      "field": "適用對象",
+      "target": "src-02-t1-r4-c3"
+    },
+    {
+      "document": "02",
+      "table": 1,
+      "row": 5,
+      "column": 1,
+      "field": "節數／時間",
+      "target": "src-02-t1-r5-c1"
+    },
+    {
+      "document": "02",
+      "table": 1,
+      "row": 5,
+      "column": 3,
+      "field": "版本／日期",
+      "target": "src-02-t1-r5-c3"
+    },
+    {
+      "document": "02",
+      "table": 1,
+      "row": 6,
+      "column": 1,
+      "field": "教材檔案",
+      "target": "src-02-t1-r6-c1"
+    },
+    {
+      "document": "02",
+      "table": 2,
+      "row": 2,
+      "column": 1,
+      "field": "核心問題",
+      "target": "src-02-t2-r2-c1"
+    },
+    {
+      "document": "02",
+      "table": 2,
+      "row": 3,
+      "column": 1,
+      "field": "核心理解",
+      "target": "src-02-t2-r3-c1"
+    },
+    {
+      "document": "02",
+      "table": 2,
+      "row": 4,
+      "column": 1,
+      "field": "學生起點",
+      "target": "src-02-t2-r4-c1"
+    },
+    {
+      "document": "02",
+      "table": 2,
+      "row": 5,
+      "column": 1,
+      "field": "範圍與限制",
+      "target": "src-02-t2-r5-c1"
+    },
+    {
+      "document": "02",
+      "table": 2,
+      "row": 6,
+      "column": 1,
+      "field": "學習表現",
+      "target": "src-02-t2-r6-c1"
+    },
+    {
+      "document": "02",
+      "table": 2,
+      "row": 6,
+      "column": 3,
+      "field": "學習內容",
+      "target": "src-02-t2-r6-c3"
+    },
+    {
+      "document": "02",
+      "table": 2,
+      "row": 7,
+      "column": 1,
+      "field": "AI素養與能力圖像 (此欄位由計畫團隊填寫)",
+      "target": "src-02-t2-r7-c1"
+    },
+    {
+      "document": "02",
+      "table": 3,
+      "row": 2,
+      "column": 1,
+      "field": "目標1",
+      "target": "src-02-t3-r2-c1"
+    },
+    {
+      "document": "02",
+      "table": 3,
+      "row": 3,
+      "column": 1,
+      "field": "目標2",
+      "target": "src-02-t3-r3-c1"
+    },
+    {
+      "document": "02",
+      "table": 3,
+      "row": 4,
+      "column": 1,
+      "field": "目標3",
+      "target": "src-02-t3-r4-c1"
+    },
+    {
+      "document": "02",
+      "table": 3,
+      "row": 5,
+      "column": 1,
+      "field": "目標4",
+      "target": "src-02-t3-r5-c1"
+    },
+    {
+      "document": "02",
+      "table": 4,
+      "row": 2,
+      "column": 1,
+      "field": "學習路徑",
+      "target": "src-02-t4-r2-c1"
+    },
+    {
+      "document": "02",
+      "table": 4,
+      "row": 3,
+      "column": 1,
+      "field": "教學準備",
+      "target": "src-02-t4-r3-c1"
+    },
+    {
+      "document": "02",
+      "table": 4,
+      "row": 4,
+      "column": 1,
+      "field": "替代方案",
+      "target": "src-02-t4-r4-c1"
+    },
+    {
+      "document": "02",
+      "table": 5,
+      "row": 2,
+      "column": 1,
+      "field": "課程設計模式（建議）",
+      "target": "src-02-t5-r2-c1"
+    },
+    {
+      "document": "02",
+      "table": 5,
+      "row": 3,
+      "column": 1,
+      "field": "節次／名稱",
+      "target": "src-02-t5-r3-c1"
+    },
+    {
+      "document": "02",
+      "table": 5,
+      "row": 3,
+      "column": 3,
+      "field": "授課時間",
+      "target": "src-02-t5-r3-c3"
+    },
+    {
+      "document": "02",
+      "table": 5,
+      "row": 4,
+      "column": 1,
+      "field": "學習目標",
+      "target": "src-02-t5-r4-c1"
+    },
+    {
+      "document": "02",
+      "table": 5,
+      "row": 5,
+      "column": 1,
+      "field": "對應知識節點",
+      "target": "src-02-t5-r5-c1"
+    },
+    {
+      "document": "02",
+      "table": 5,
+      "row": 6,
+      "column": 1,
+      "field": "後設認知標籤",
+      "target": "src-02-t5-r6-c1"
+    },
+    {
+      "document": "02",
+      "table": 6,
+      "row": 2,
+      "column": 1,
+      "field": "時間",
+      "target": "src-02-t6-r2-c1"
+    },
+    {
+      "document": "02",
+      "table": 6,
+      "row": 2,
+      "column": 2,
+      "field": "探究階段",
+      "target": "src-02-t6-r2-c2"
+    },
+    {
+      "document": "02",
+      "table": 6,
+      "row": 2,
+      "column": 3,
+      "field": "學習任務",
+      "target": "src-02-t6-r2-c3"
+    },
+    {
+      "document": "02",
+      "table": 6,
+      "row": 2,
+      "column": 4,
+      "field": "學生操作/回應指標",
+      "target": "src-02-t6-r2-c4"
+    },
+    {
+      "document": "02",
+      "table": 6,
+      "row": 2,
+      "column": 5,
+      "field": "教材／備註",
+      "target": "src-02-t6-r2-c5"
+    },
+    {
+      "document": "02",
+      "table": 7,
+      "row": 2,
+      "column": 1,
+      "field": "學習困難",
+      "target": "src-02-t7-r2-c1"
+    },
+    {
+      "document": "02",
+      "table": 7,
+      "row": 2,
+      "column": 2,
+      "field": "回看階段",
+      "target": "src-02-t7-r2-c2"
+    },
+    {
+      "document": "02",
+      "table": 8,
+      "row": 2,
+      "column": 1,
+      "field": "評量時機",
+      "target": "src-02-t8-r2-c1"
+    },
+    {
+      "document": "02",
+      "table": 8,
+      "row": 2,
+      "column": 2,
+      "field": "學生任務／題目",
+      "target": "src-02-t8-r2-c2"
+    },
+    {
+      "document": "02",
+      "table": 8,
+      "row": 2,
+      "column": 3,
+      "field": "判斷標準",
+      "target": "src-02-t8-r2-c3"
+    },
+    {
+      "document": "02",
+      "table": 8,
+      "row": 2,
+      "column": 4,
+      "field": "記錄位置",
+      "target": "src-02-t8-r2-c4"
+    },
+    {
+      "document": "02",
+      "table": 8,
+      "row": 7,
+      "column": 1,
+      "field": "學習記錄",
+      "target": "src-02-t8-r7-c1"
+    },
+    {
+      "document": "02",
+      "table": 9,
+      "row": 2,
+      "column": 1,
+      "field": "序",
+      "target": "src-02-t9-r2-c1"
+    },
+    {
+      "document": "02",
+      "table": 9,
+      "row": 2,
+      "column": 2,
+      "field": "附件／素材名稱",
+      "target": "src-02-t9-r2-c2"
+    },
+    {
+      "document": "02",
+      "table": 9,
+      "row": 2,
+      "column": 3,
+      "field": "用途／使用位置",
+      "target": "src-02-t9-r2-c3"
+    },
+    {
+      "document": "02",
+      "table": 9,
+      "row": 2,
+      "column": 4,
+      "field": "作者／來源授權",
+      "target": "src-02-t9-r2-c4"
+    },
+    {
+      "document": "02",
+      "table": 9,
+      "row": 2,
+      "column": 5,
+      "field": "檔名／位置",
+      "target": "src-02-t9-r2-c5"
+    },
+    {
+      "document": "02",
+      "table": 10,
+      "row": 2,
+      "column": 2,
+      "field": "自主學習內容",
+      "target": "src-02-t10-r2-c2"
+    },
+    {
+      "document": "02",
+      "table": 10,
+      "row": 3,
+      "column": 2,
+      "field": "自主學習教師指引",
+      "target": "src-02-t10-r3-c2"
+    },
+    {
+      "document": "03",
+      "table": 1,
+      "row": 2,
+      "column": 1,
+      "field": "單元名稱",
+      "target": "src-03-t1-r2-c1"
+    },
+    {
+      "document": "03",
+      "table": 1,
+      "row": 3,
+      "column": 1,
+      "field": "適用對象",
+      "target": "src-03-t1-r3-c1"
+    },
+    {
+      "document": "03",
+      "table": 1,
+      "row": 4,
+      "column": 1,
+      "field": "節數／時間",
+      "target": "src-03-t1-r4-c1"
+    },
+    {
+      "document": "03",
+      "table": 1,
+      "row": 5,
+      "column": 1,
+      "field": "設計者／學校",
+      "target": "src-03-t1-r5-c1"
+    },
+    {
+      "document": "03",
+      "table": 1,
+      "row": 6,
+      "column": 1,
+      "field": "對應知識節點",
+      "target": "src-03-t1-r6-c1"
+    },
+    {
+      "document": "03",
+      "table": 1,
+      "row": 7,
+      "column": 1,
+      "field": "學習目標",
+      "target": "src-03-t1-r7-c1"
+    },
+    {
+      "document": "03",
+      "table": 2,
+      "row": 2,
+      "column": 1,
+      "field": "時間",
+      "target": "src-03-t2-r2-c1"
+    },
+    {
+      "document": "03",
+      "table": 2,
+      "row": 2,
+      "column": 2,
+      "field": "探究階段",
+      "target": "src-03-t2-r2-c2"
+    },
+    {
+      "document": "03",
+      "table": 2,
+      "row": 2,
+      "column": 3,
+      "field": "學習任務",
+      "target": "src-03-t2-r2-c3"
+    },
+    {
+      "document": "03",
+      "table": 3,
+      "row": 2,
+      "column": 1,
+      "field": "活動名稱",
+      "target": "src-03-t3-r2-c1"
+    },
+    {
+      "document": "03",
+      "table": 3,
+      "row": 3,
+      "column": 1,
+      "field": "學習型態與呈現",
+      "target": "src-03-t3-r3-c1"
+    },
+    {
+      "document": "03",
+      "table": 3,
+      "row": 4,
+      "column": 1,
+      "field": "使用材料與操作",
+      "target": "src-03-t3-r4-c1"
+    },
+    {
+      "document": "03",
+      "table": 3,
+      "row": 5,
+      "column": 1,
+      "field": "題目與作答區",
+      "target": "src-03-t3-r5-c1"
+    },
+    {
+      "document": "03",
+      "table": 3,
+      "row": 6,
+      "column": 1,
+      "field": "教師專用參考答案與判讀",
+      "target": "src-03-t3-r6-c1"
+    },
+    {
+      "document": "03",
+      "table": 3,
+      "row": 7,
+      "column": 1,
+      "field": "成果繳交與附件",
+      "target": "src-03-t3-r7-c1"
+    },
+    {
+      "document": "03",
+      "table": 3,
+      "row": 8,
+      "column": 1,
+      "field": "教師專用常見錯誤與引導",
+      "target": "src-03-t3-r8-c1"
+    },
+    {
+      "document": "04",
+      "table": 1,
+      "row": 2,
+      "column": 1,
+      "field": "原文出處",
+      "target": "src-04-t1-r2-c1"
+    },
+    {
+      "document": "04",
+      "table": 1,
+      "row": 3,
+      "column": 1,
+      "field": "原文網址",
+      "target": "src-04-t1-r3-c1"
+    },
+    {
+      "document": "04",
+      "table": 1,
+      "row": 1,
+      "column": 1,
+      "field": "閱讀主題",
+      "target": "src-04-t1-r1-c1"
+    },
+    {
+      "document": "04",
+      "table": 1,
+      "row": 4,
+      "column": 1,
+      "field": "改寫後閱讀內文",
+      "target": "src-04-t1-r4-c1"
+    },
+    {
+      "document": "04",
+      "table": 1,
+      "row": 8,
+      "column": 1,
+      "field": "圖片",
+      "target": "src-04-t1-r8-c1"
+    },
+    {
+      "document": "04",
+      "table": 1,
+      "row": 8,
+      "column": 1,
+      "field": "圖說",
+      "target": "src-04-t1-r8-c1"
+    },
+    {
+      "document": "04",
+      "table": 1,
+      "row": 8,
+      "column": 1,
+      "field": "圖意改繪參考",
+      "target": "src-04-t1-r8-c1"
+    },
+    {
+      "document": "04",
+      "table": 1,
+      "row": 8,
+      "column": 1,
+      "field": "製圖方式",
+      "target": "src-04-t1-r8-c1"
+    },
+    {
+      "document": "04",
+      "table": 2,
+      "row": 2,
+      "column": 1,
+      "field": "原文出處",
+      "target": "src-04-t2-r2-c1"
+    },
+    {
+      "document": "04",
+      "table": 2,
+      "row": 3,
+      "column": 1,
+      "field": "原文網址",
+      "target": "src-04-t2-r3-c1"
+    },
+    {
+      "document": "04",
+      "table": 2,
+      "row": 1,
+      "column": 1,
+      "field": "閱讀主題",
+      "target": "src-04-t2-r1-c1"
+    },
+    {
+      "document": "04",
+      "table": 2,
+      "row": 4,
+      "column": 1,
+      "field": "改寫後閱讀內文",
+      "target": "src-04-t2-r4-c1"
+    },
+    {
+      "document": "04",
+      "table": 2,
+      "row": 8,
+      "column": 1,
+      "field": "圖片",
+      "target": "src-04-t2-r8-c1"
+    },
+    {
+      "document": "04",
+      "table": 2,
+      "row": 8,
+      "column": 1,
+      "field": "圖說",
+      "target": "src-04-t2-r8-c1"
+    },
+    {
+      "document": "04",
+      "table": 2,
+      "row": 8,
+      "column": 1,
+      "field": "圖意改繪參考",
+      "target": "src-04-t2-r8-c1"
+    },
+    {
+      "document": "04",
+      "table": 2,
+      "row": 8,
+      "column": 1,
+      "field": "製圖方式",
+      "target": "src-04-t2-r8-c1"
+    },
+    {
+      "document": "04",
+      "table": 3,
+      "row": 2,
+      "column": 1,
+      "field": "原文出處",
+      "target": "src-04-t3-r2-c1"
+    },
+    {
+      "document": "04",
+      "table": 3,
+      "row": 3,
+      "column": 1,
+      "field": "原文網址",
+      "target": "src-04-t3-r3-c1"
+    },
+    {
+      "document": "04",
+      "table": 3,
+      "row": 1,
+      "column": 1,
+      "field": "閱讀主題",
+      "target": "src-04-t3-r1-c1"
+    },
+    {
+      "document": "04",
+      "table": 3,
+      "row": 4,
+      "column": 1,
+      "field": "改寫後閱讀內文",
+      "target": "src-04-t3-r4-c1"
+    },
+    {
+      "document": "04",
+      "table": 3,
+      "row": 8,
+      "column": 1,
+      "field": "圖片",
+      "target": "src-04-t3-r8-c1"
+    },
+    {
+      "document": "04",
+      "table": 3,
+      "row": 8,
+      "column": 1,
+      "field": "圖說",
+      "target": "src-04-t3-r8-c1"
+    },
+    {
+      "document": "04",
+      "table": 3,
+      "row": 8,
+      "column": 1,
+      "field": "圖意改繪參考",
+      "target": "src-04-t3-r8-c1"
+    },
+    {
+      "document": "04",
+      "table": 3,
+      "row": 8,
+      "column": 1,
+      "field": "製圖方式",
+      "target": "src-04-t3-r8-c1"
+    },
+    {
+      "document": "04",
+      "table": 4,
+      "row": 2,
+      "column": 1,
+      "field": "原文出處",
+      "target": "src-04-t4-r2-c1"
+    },
+    {
+      "document": "04",
+      "table": 4,
+      "row": 3,
+      "column": 1,
+      "field": "原文網址",
+      "target": "src-04-t4-r3-c1"
+    },
+    {
+      "document": "04",
+      "table": 4,
+      "row": 1,
+      "column": 1,
+      "field": "閱讀主題",
+      "target": "src-04-t4-r1-c1"
+    },
+    {
+      "document": "04",
+      "table": 4,
+      "row": 4,
+      "column": 1,
+      "field": "改寫後閱讀內文",
+      "target": "src-04-t4-r4-c1"
+    },
+    {
+      "document": "04",
+      "table": 4,
+      "row": 8,
+      "column": 1,
+      "field": "圖片",
+      "target": "src-04-t4-r8-c1"
+    },
+    {
+      "document": "04",
+      "table": 4,
+      "row": 8,
+      "column": 1,
+      "field": "圖說",
+      "target": "src-04-t4-r8-c1"
+    },
+    {
+      "document": "04",
+      "table": 4,
+      "row": 8,
+      "column": 1,
+      "field": "圖意改繪參考",
+      "target": "src-04-t4-r8-c1"
+    },
+    {
+      "document": "04",
+      "table": 4,
+      "row": 8,
+      "column": 1,
+      "field": "製圖方式",
+      "target": "src-04-t4-r8-c1"
+    },
+    {
+      "document": "04",
+      "table": 5,
+      "row": 2,
+      "column": 1,
+      "field": "原文出處",
+      "target": "src-04-t5-r2-c1"
+    },
+    {
+      "document": "04",
+      "table": 5,
+      "row": 3,
+      "column": 1,
+      "field": "原文網址",
+      "target": "src-04-t5-r3-c1"
+    },
+    {
+      "document": "04",
+      "table": 5,
+      "row": 1,
+      "column": 1,
+      "field": "閱讀主題",
+      "target": "src-04-t5-r1-c1"
+    },
+    {
+      "document": "04",
+      "table": 5,
+      "row": 4,
+      "column": 1,
+      "field": "改寫後閱讀內文",
+      "target": "src-04-t5-r4-c1"
+    },
+    {
+      "document": "04",
+      "table": 5,
+      "row": 8,
+      "column": 1,
+      "field": "圖片",
+      "target": "src-04-t5-r8-c1"
+    },
+    {
+      "document": "04",
+      "table": 5,
+      "row": 8,
+      "column": 1,
+      "field": "圖說",
+      "target": "src-04-t5-r8-c1"
+    },
+    {
+      "document": "04",
+      "table": 5,
+      "row": 8,
+      "column": 1,
+      "field": "圖意改繪參考",
+      "target": "src-04-t5-r8-c1"
+    },
+    {
+      "document": "04",
+      "table": 5,
+      "row": 8,
+      "column": 1,
+      "field": "製圖方式",
+      "target": "src-04-t5-r8-c1"
+    },
+    {
+      "document": "05",
+      "table": 1,
+      "row": 2,
+      "column": 1,
+      "field": "領域與科目",
+      "target": "src-05-t1-r2-c1"
+    },
+    {
+      "document": "05",
+      "table": 1,
+      "row": 3,
+      "column": 1,
+      "field": "年級與節數",
+      "target": "src-05-t1-r3-c1"
+    },
+    {
+      "document": "05",
+      "table": 1,
+      "row": 4,
+      "column": 1,
+      "field": "主要學習目標",
+      "target": "src-05-t1-r4-c1"
+    },
+    {
+      "document": "05",
+      "table": 1,
+      "row": 5,
+      "column": 1,
+      "field": "評量類型",
+      "target": "src-05-t1-r5-c1"
+    },
+    {
+      "document": "05",
+      "table": 1,
+      "row": 6,
+      "column": 1,
+      "field": "評量附件",
+      "target": "src-05-t1-r6-c1"
+    },
+    {
+      "document": "05",
+      "table": 2,
+      "row": 2,
+      "column": 1,
+      "field": "主要功能",
+      "target": "src-05-t2-r2-c1"
+    },
+    {
+      "document": "05",
+      "table": 2,
+      "row": 3,
+      "column": 1,
+      "field": "使用階段",
+      "target": "src-05-t2-r3-c1"
+    },
+    {
+      "document": "05",
+      "table": 3,
+      "row": 2,
+      "column": 1,
+      "field": "節次與階段",
+      "target": "src-05-t3-r2-c1"
+    },
+    {
+      "document": "05",
+      "table": 3,
+      "row": 2,
+      "column": 2,
+      "field": "主要功能",
+      "target": "src-05-t3-r2-c2"
+    },
+    {
+      "document": "05",
+      "table": 4,
+      "row": 1,
+      "column": 1,
+      "field": "學習目標",
+      "target": "src-05-t4-r1-c1"
+    },
+    {
+      "document": "05",
+      "table": 4,
+      "row": 2,
+      "column": 1,
+      "field": "知識節點與核心概念",
+      "target": "src-05-t4-r2-c1"
+    },
+    {
+      "document": "05",
+      "table": 4,
+      "row": 3,
+      "column": 1,
+      "field": "核心問題",
+      "target": "src-05-t4-r3-c1"
+    },
+    {
+      "document": "05",
+      "table": 4,
+      "row": 4,
+      "column": 1,
+      "field": "題型",
+      "target": "src-05-t4-r4-c1"
+    },
+    {
+      "document": "05",
+      "table": 4,
+      "row": 5,
+      "column": 1,
+      "field": "答案要素",
+      "target": "src-05-t4-r5-c1"
+    },
+    {
+      "document": "05",
+      "table": 4,
+      "row": 6,
+      "column": 1,
+      "field": "答案與格式要求",
+      "target": "src-05-t4-r6-c1"
+    },
+    {
+      "document": "05",
+      "table": 4,
+      "row": 7,
+      "column": 1,
+      "field": "解析",
+      "target": "src-05-t4-r7-c1"
+    },
+    {
+      "document": "05",
+      "table": 4,
+      "row": 8,
+      "column": 1,
+      "field": "常見迷思與錯誤",
+      "target": "src-05-t4-r8-c1"
+    },
+    {
+      "document": "05",
+      "table": 4,
+      "row": 9,
+      "column": 1,
+      "field": "成功規準",
+      "target": "src-05-t4-r9-c1"
+    },
+    {
+      "document": "05",
+      "table": 4,
+      "row": 10,
+      "column": 1,
+      "field": "難度與認知層次",
+      "target": "src-05-t4-r10-c1"
+    },
+    {
+      "document": "05",
+      "table": 5,
+      "row": 2,
+      "column": 1,
+      "field": "節次與階段",
+      "target": "src-05-t5-r2-c1"
+    },
+    {
+      "document": "05",
+      "table": 5,
+      "row": 2,
+      "column": 2,
+      "field": "主要功能",
+      "target": "src-05-t5-r2-c2"
+    },
+    {
+      "document": "05",
+      "table": 5,
+      "row": 4,
+      "column": 1,
+      "field": "學習目標",
+      "target": "src-05-t5-r4-c1"
+    },
+    {
+      "document": "05",
+      "table": 5,
+      "row": 5,
+      "column": 1,
+      "field": "知識節點與核心概念",
+      "target": "src-05-t5-r5-c1"
+    },
+    {
+      "document": "05",
+      "table": 5,
+      "row": 6,
+      "column": 1,
+      "field": "核心問題",
+      "target": "src-05-t5-r6-c1"
+    },
+    {
+      "document": "05",
+      "table": 5,
+      "row": 7,
+      "column": 1,
+      "field": "題型",
+      "target": "src-05-t5-r7-c1"
+    },
+    {
+      "document": "05",
+      "table": 5,
+      "row": 8,
+      "column": 1,
+      "field": "答案要素",
+      "target": "src-05-t5-r8-c1"
+    },
+    {
+      "document": "05",
+      "table": 5,
+      "row": 9,
+      "column": 1,
+      "field": "答案與格式要求",
+      "target": "src-05-t5-r9-c1"
+    },
+    {
+      "document": "05",
+      "table": 5,
+      "row": 10,
+      "column": 1,
+      "field": "解析",
+      "target": "src-05-t5-r10-c1"
+    },
+    {
+      "document": "05",
+      "table": 5,
+      "row": 11,
+      "column": 1,
+      "field": "常見迷思與錯誤",
+      "target": "src-05-t5-r11-c1"
+    },
+    {
+      "document": "05",
+      "table": 5,
+      "row": 12,
+      "column": 1,
+      "field": "成功規準",
+      "target": "src-05-t5-r12-c1"
+    },
+    {
+      "document": "05",
+      "table": 5,
+      "row": 13,
+      "column": 1,
+      "field": "難度與認知層次",
+      "target": "src-05-t5-r13-c1"
+    },
+    {
+      "document": "05",
+      "table": 6,
+      "row": 2,
+      "column": 1,
+      "field": "節次與階段",
+      "target": "src-05-t6-r2-c1"
+    },
+    {
+      "document": "05",
+      "table": 6,
+      "row": 2,
+      "column": 2,
+      "field": "主要功能",
+      "target": "src-05-t6-r2-c2"
+    },
+    {
+      "document": "05",
+      "table": 6,
+      "row": 4,
+      "column": 1,
+      "field": "學習目標",
+      "target": "src-05-t6-r4-c1"
+    },
+    {
+      "document": "05",
+      "table": 6,
+      "row": 5,
+      "column": 1,
+      "field": "知識節點與核心概念",
+      "target": "src-05-t6-r5-c1"
+    },
+    {
+      "document": "05",
+      "table": 6,
+      "row": 6,
+      "column": 1,
+      "field": "核心問題",
+      "target": "src-05-t6-r6-c1"
+    },
+    {
+      "document": "05",
+      "table": 6,
+      "row": 7,
+      "column": 1,
+      "field": "題型",
+      "target": "src-05-t6-r7-c1"
+    },
+    {
+      "document": "05",
+      "table": 6,
+      "row": 8,
+      "column": 1,
+      "field": "答案要素",
+      "target": "src-05-t6-r8-c1"
+    },
+    {
+      "document": "05",
+      "table": 6,
+      "row": 9,
+      "column": 1,
+      "field": "答案與格式要求",
+      "target": "src-05-t6-r9-c1"
+    },
+    {
+      "document": "05",
+      "table": 6,
+      "row": 10,
+      "column": 1,
+      "field": "解析",
+      "target": "src-05-t6-r10-c1"
+    },
+    {
+      "document": "05",
+      "table": 6,
+      "row": 11,
+      "column": 1,
+      "field": "常見迷思與錯誤",
+      "target": "src-05-t6-r11-c1"
+    },
+    {
+      "document": "05",
+      "table": 6,
+      "row": 12,
+      "column": 1,
+      "field": "成功規準",
+      "target": "src-05-t6-r12-c1"
+    },
+    {
+      "document": "05",
+      "table": 6,
+      "row": 13,
+      "column": 1,
+      "field": "難度與認知層次",
+      "target": "src-05-t6-r13-c1"
+    },
+    {
+      "document": "05",
+      "table": 7,
+      "row": 2,
+      "column": 1,
+      "field": "節次與階段",
+      "target": "src-05-t7-r2-c1"
+    },
+    {
+      "document": "05",
+      "table": 7,
+      "row": 2,
+      "column": 2,
+      "field": "主要功能",
+      "target": "src-05-t7-r2-c2"
+    },
+    {
+      "document": "05",
+      "table": 7,
+      "row": 4,
+      "column": 1,
+      "field": "學習目標",
+      "target": "src-05-t7-r4-c1"
+    },
+    {
+      "document": "05",
+      "table": 7,
+      "row": 5,
+      "column": 1,
+      "field": "知識節點與核心概念",
+      "target": "src-05-t7-r5-c1"
+    },
+    {
+      "document": "05",
+      "table": 7,
+      "row": 6,
+      "column": 1,
+      "field": "核心問題",
+      "target": "src-05-t7-r6-c1"
+    },
+    {
+      "document": "05",
+      "table": 7,
+      "row": 7,
+      "column": 1,
+      "field": "題型",
+      "target": "src-05-t7-r7-c1"
+    },
+    {
+      "document": "05",
+      "table": 7,
+      "row": 8,
+      "column": 1,
+      "field": "答案要素",
+      "target": "src-05-t7-r8-c1"
+    },
+    {
+      "document": "05",
+      "table": 7,
+      "row": 9,
+      "column": 1,
+      "field": "答案與格式要求",
+      "target": "src-05-t7-r9-c1"
+    },
+    {
+      "document": "05",
+      "table": 7,
+      "row": 10,
+      "column": 1,
+      "field": "解析",
+      "target": "src-05-t7-r10-c1"
+    },
+    {
+      "document": "05",
+      "table": 7,
+      "row": 11,
+      "column": 1,
+      "field": "常見迷思與錯誤",
+      "target": "src-05-t7-r11-c1"
+    },
+    {
+      "document": "05",
+      "table": 7,
+      "row": 12,
+      "column": 1,
+      "field": "成功規準",
+      "target": "src-05-t7-r12-c1"
+    },
+    {
+      "document": "05",
+      "table": 7,
+      "row": 13,
+      "column": 1,
+      "field": "難度與認知層次",
+      "target": "src-05-t7-r13-c1"
+    },
+    {
+      "document": "06",
+      "table": 1,
+      "row": 2,
+      "column": 1,
+      "field": "單元／次單元",
+      "target": "src-06-t1-r2-c1"
+    },
+    {
+      "document": "06",
+      "table": 1,
+      "row": 3,
+      "column": 1,
+      "field": "填寫者／日期",
+      "target": "src-06-t1-r3-c1"
+    },
+    {
+      "document": "06",
+      "table": 2,
+      "row": 2,
+      "column": 1,
+      "field": "知識節點",
+      "target": "src-06-t2-r2-c1"
+    },
+    {
+      "document": "06",
+      "table": 2,
+      "row": 3,
+      "column": 1,
+      "field": "代表題與答案",
+      "target": "src-06-t2-r3-c1"
+    },
+    {
+      "document": "06",
+      "table": 2,
+      "row": 4,
+      "column": 1,
+      "field": "題型與難度",
+      "target": "src-06-t2-r4-c1"
+    },
+    {
+      "document": "06",
+      "table": 2,
+      "row": 5,
+      "column": 1,
+      "field": "可以變動的條件",
+      "target": "src-06-t2-r5-c1"
+    },
+    {
+      "document": "06",
+      "table": 2,
+      "row": 6,
+      "column": 1,
+      "field": "變數與範圍定義",
+      "target": "src-06-t2-r6-c1"
+    },
+    {
+      "document": "06",
+      "table": 2,
+      "row": 7,
+      "column": 1,
+      "field": "不可變動的條件",
+      "target": "src-06-t2-r7-c1"
+    },
+    {
+      "document": "06",
+      "table": 2,
+      "row": 8,
+      "column": 1,
+      "field": "出題注意與驗證",
+      "target": "src-06-t2-r8-c1"
+    },
+    {
+      "document": "06",
+      "table": 3,
+      "row": 2,
+      "column": 1,
+      "field": "項目",
+      "target": "src-06-t3-r2-c1"
+    },
+    {
+      "document": "06",
+      "table": 3,
+      "row": 2,
+      "column": 2,
+      "field": "提問一",
+      "target": "src-06-t3-r2-c2"
+    },
+    {
+      "document": "06",
+      "table": 3,
+      "row": 2,
+      "column": 3,
+      "field": "提問二",
+      "target": "src-06-t3-r2-c3"
+    },
+    {
+      "document": "06",
+      "table": 3,
+      "row": 2,
+      "column": 4,
+      "field": "提問三",
+      "target": "src-06-t3-r2-c4"
+    },
+    {
+      "document": "06",
+      "table": 3,
+      "row": 3,
+      "column": 1,
+      "field": "對應目標／節點",
+      "target": "src-06-t3-r3-c1"
+    },
+    {
+      "document": "06",
+      "table": 3,
+      "row": 4,
+      "column": 1,
+      "field": "核心提問",
+      "target": "src-06-t3-r4-c1"
+    },
+    {
+      "document": "06",
+      "table": 3,
+      "row": 5,
+      "column": 1,
+      "field": "第一層 觀察現象",
+      "target": "src-06-t3-r5-c1"
+    },
+    {
+      "document": "06",
+      "table": 3,
+      "row": 6,
+      "column": 1,
+      "field": "第二層 釐清想法",
+      "target": "src-06-t3-r6-c1"
+    },
+    {
+      "document": "06",
+      "table": 3,
+      "row": 7,
+      "column": 1,
+      "field": "第三層 檢查假設",
+      "target": "src-06-t3-r7-c1"
+    },
+    {
+      "document": "06",
+      "table": 3,
+      "row": 8,
+      "column": 1,
+      "field": "第四層 比較證據",
+      "target": "src-06-t3-r8-c1"
+    },
+    {
+      "document": "06",
+      "table": 3,
+      "row": 9,
+      "column": 1,
+      "field": "第五層 形成推論",
+      "target": "src-06-t3-r9-c1"
+    },
+    {
+      "document": "06",
+      "table": 4,
+      "row": 2,
+      "column": 1,
+      "field": "學習困難一 對應目標／節點",
+      "target": "src-06-t4-r2-c1"
+    },
+    {
+      "document": "06",
+      "table": 4,
+      "row": 3,
+      "column": 1,
+      "field": "錯誤類型標籤",
+      "target": "src-06-t4-r3-c1"
+    },
+    {
+      "document": "06",
+      "table": 4,
+      "row": 4,
+      "column": 1,
+      "field": "迷思概念",
+      "target": "src-06-t4-r4-c1"
+    },
+    {
+      "document": "06",
+      "table": 4,
+      "row": 5,
+      "column": 1,
+      "field": "提示方式",
+      "target": "src-06-t4-r5-c1"
+    },
+    {
+      "document": "06",
+      "table": 4,
+      "row": 6,
+      "column": 1,
+      "field": "引導問題",
+      "target": "src-06-t4-r6-c1"
+    },
+    {
+      "document": "06",
+      "table": 4,
+      "row": 7,
+      "column": 1,
+      "field": "學習困難二 對應目標／節點",
+      "target": "src-06-t4-r7-c1"
+    },
+    {
+      "document": "06",
+      "table": 4,
+      "row": 8,
+      "column": 1,
+      "field": "錯誤類型標籤",
+      "target": "src-06-t4-r8-c1"
+    },
+    {
+      "document": "06",
+      "table": 4,
+      "row": 9,
+      "column": 1,
+      "field": "迷思概念",
+      "target": "src-06-t4-r9-c1"
+    },
+    {
+      "document": "06",
+      "table": 4,
+      "row": 10,
+      "column": 1,
+      "field": "提示方式",
+      "target": "src-06-t4-r10-c1"
+    },
+    {
+      "document": "06",
+      "table": 4,
+      "row": 11,
+      "column": 1,
+      "field": "引導問題",
+      "target": "src-06-t4-r11-c1"
+    },
+    {
+      "document": "06",
+      "table": 5,
+      "row": 3,
+      "column": 1,
+      "field": "序",
+      "target": "src-06-t5-r3-c1"
+    },
+    {
+      "document": "06",
+      "table": 5,
+      "row": 3,
+      "column": 2,
+      "field": "知識節點",
+      "target": "src-06-t5-r3-c2"
+    },
+    {
+      "document": "06",
+      "table": 5,
+      "row": 3,
+      "column": 3,
+      "field": "學生常問的問題",
+      "target": "src-06-t5-r3-c3"
+    },
+    {
+      "document": "06",
+      "table": 5,
+      "row": 3,
+      "column": 4,
+      "field": "回答",
+      "target": "src-06-t5-r3-c4"
+    },
+    {
+      "document": "07",
+      "table": 1,
+      "row": 2,
+      "column": 1,
+      "field": "單元／次單元",
+      "target": "src-07-t1-r2-c1"
+    },
+    {
+      "document": "07",
+      "table": 1,
+      "row": 3,
+      "column": 1,
+      "field": "填寫者／日期",
+      "target": "src-07-t1-r3-c1"
+    },
+    {
+      "document": "07",
+      "table": 2,
+      "row": 2,
+      "column": 1,
+      "field": "序",
+      "target": "src-07-t2-r2-c1"
+    },
+    {
+      "document": "07",
+      "table": 2,
+      "row": 2,
+      "column": 2,
+      "field": "教材／附件名稱或連結",
+      "target": "src-07-t2-r2-c2"
+    },
+    {
+      "document": "07",
+      "table": 2,
+      "row": 2,
+      "column": 3,
+      "field": "來源與出處",
+      "target": "src-07-t2-r2-c3"
+    },
+    {
+      "document": "07",
+      "table": 2,
+      "row": 2,
+      "column": 4,
+      "field": "權利人與聲明",
+      "target": "src-07-t2-r2-c4"
+    },
+    {
+      "document": "07",
+      "table": 2,
+      "row": 2,
+      "column": 5,
+      "field": "授權內容與期限",
+      "target": "src-07-t2-r2-c5"
+    },
+    {
+      "document": "07",
+      "table": 2,
+      "row": 2,
+      "column": 6,
+      "field": "使用範圍（展示／AI訓練／AI應用／衍生）",
+      "target": "src-07-t2-r2-c6"
+    },
+    {
+      "document": "08",
+      "table": 1,
+      "row": 1,
+      "column": 1,
+      "field": "Q1 我的預測圖樣",
+      "target": "src-08-t1-r1-c1"
+    },
+    {
+      "document": "08",
+      "table": 2,
+      "row": 1,
+      "column": 1,
+      "field": "Q2 觀察到的圖樣",
+      "target": "src-08-t2-r1-c1"
+    },
+    {
+      "document": "08",
+      "table": 3,
+      "row": 1,
+      "column": 1,
+      "field": "Q3 初步原理假設（保留原答）",
+      "target": "src-08-t3-r1-c1"
+    },
+    {
+      "document": "08",
+      "table": 4,
+      "row": 1,
+      "column": 1,
+      "field": "案例",
+      "target": "src-08-t4-r1-c1"
+    },
+    {
+      "document": "08",
+      "table": 4,
+      "row": 1,
+      "column": 2,
+      "field": "一維波的疊加結果",
+      "target": "src-08-t4-r1-c2"
+    },
+    {
+      "document": "08",
+      "table": 4,
+      "row": 1,
+      "column": 3,
+      "field": "對應光的亮紋或暗紋與說明",
+      "target": "src-08-t4-r1-c3"
+    },
+    {
+      "document": "08",
+      "table": 5,
+      "row": 1,
+      "column": 1,
+      "field": "修正後的初步解釋與理由（圖或文字）",
+      "target": "src-08-t5-r1-c1"
+    },
+    {
+      "document": "08",
+      "table": 6,
+      "row": 1,
+      "column": 1,
+      "field": "我要比較的條紋位置",
+      "target": "src-08-t6-r1-c1"
+    },
+    {
+      "document": "08",
+      "table": 6,
+      "row": 3,
+      "column": 1,
+      "field": "觀察時要記錄的資料",
+      "target": "src-08-t6-r3-c1"
+    },
+    {
+      "document": "08",
+      "table": 7,
+      "row": 1,
+      "column": 1,
+      "field": "波程差Δr",
+      "target": "src-08-t7-r1-c1"
+    },
+    {
+      "document": "08",
+      "table": 7,
+      "row": 1,
+      "column": 2,
+      "field": "兩光源之波程（以波長為單位）",
+      "target": "src-08-t7-r1-c2"
+    },
+    {
+      "document": "08",
+      "table": 7,
+      "row": 1,
+      "column": 3,
+      "field": "理論上的干涉結果",
+      "target": "src-08-t7-r1-c3"
+    },
+    {
+      "document": "08",
+      "table": 7,
+      "row": 1,
+      "column": 4,
+      "field": "實際位置亮紋／暗紋",
+      "target": "src-08-t7-r1-c4"
+    },
+    {
+      "document": "08",
+      "table": 8,
+      "row": 1,
+      "column": 1,
+      "field": "Q6 我的結論（圖或文字）",
+      "target": "src-08-t8-r1-c1"
+    },
+    {
+      "document": "08",
+      "table": 9,
+      "row": 1,
+      "column": 1,
+      "field": "AI或查核卡說法節錄與課堂資料核對",
+      "target": "src-08-t9-r1-c1"
+    },
+    {
+      "document": "08",
+      "table": 10,
+      "row": 1,
+      "column": 1,
+      "field": "我對AI回饋的評估",
+      "target": "src-08-t10-r1-c1"
+    },
+    {
+      "document": "09A",
+      "table": 1,
+      "row": 2,
+      "column": 1,
+      "field": "基本資料",
+      "target": "src-09A-t1-r2-c1"
+    },
+    {
+      "document": "09A",
+      "table": 1,
+      "row": 3,
+      "column": 1,
+      "field": "素材位置",
+      "target": "src-09A-t1-r3-c1"
+    },
+    {
+      "document": "09A",
+      "table": 2,
+      "row": 2,
+      "column": 1,
+      "field": "編號與類型",
+      "target": "src-09A-t2-r2-c1"
+    },
+    {
+      "document": "09A",
+      "table": 2,
+      "row": 2,
+      "column": 2,
+      "field": "素材與檔案位置",
+      "target": "src-09A-t2-r2-c2"
+    },
+    {
+      "document": "09A",
+      "table": 2,
+      "row": 2,
+      "column": 3,
+      "field": "用途",
+      "target": "src-09A-t2-r2-c3"
+    },
+    {
+      "document": "09A",
+      "table": 2,
+      "row": 2,
+      "column": 4,
+      "field": "使用需求與來源",
+      "target": "src-09A-t2-r2-c4"
+    },
+    {
+      "document": "09B",
+      "table": 1,
+      "row": 2,
+      "column": 1,
+      "field": "基本資料",
+      "target": "src-09B-t1-r2-c1"
+    },
+    {
+      "document": "09B",
+      "table": 1,
+      "row": 3,
+      "column": 1,
+      "field": "畫面構圖與必要元素",
+      "target": "src-09B-t1-r3-c1"
+    },
+    {
+      "document": "09B",
+      "table": 1,
+      "row": 4,
+      "column": 1,
+      "field": "文字與符號標示",
+      "target": "src-09B-t1-r4-c1"
+    },
+    {
+      "document": "09B",
+      "table": 1,
+      "row": 5,
+      "column": 1,
+      "field": "多模態呈現容易誤解處",
+      "target": "src-09B-t1-r5-c1"
+    },
+    {
+      "document": "09B",
+      "table": 1,
+      "row": 6,
+      "column": 1,
+      "field": "素材來源與輸出需求",
+      "target": "src-09B-t1-r6-c1"
+    },
+    {
+      "document": "09B",
+      "table": 1,
+      "row": 7,
+      "column": 1,
+      "field": "圖片說明（替代文字）",
+      "target": "src-09B-t1-r7-c1"
+    },
+    {
+      "document": "09B",
+      "table": 2,
+      "row": 1,
+      "column": 1,
+      "field": "對應圖片",
+      "target": "src-09B-t2-r1-c1"
+    },
+    {
+      "document": "09B",
+      "table": 2,
+      "row": 1,
+      "column": 1,
+      "field": "圖片輸出示意圖",
+      "target": "src-09B-t2-r1-c1"
+    },
+    {
+      "document": "09B",
+      "table": 3,
+      "row": 2,
+      "column": 1,
+      "field": "基本資料",
+      "target": "src-09B-t3-r2-c1"
+    },
+    {
+      "document": "09B",
+      "table": 3,
+      "row": 3,
+      "column": 1,
+      "field": "知識節點與使用目的",
+      "target": "src-09B-t3-r3-c1"
+    },
+    {
+      "document": "09B",
+      "table": 4,
+      "row": 2,
+      "column": 1,
+      "field": "編號／時間",
+      "target": "src-09B-t4-r2-c1"
+    },
+    {
+      "document": "09B",
+      "table": 4,
+      "row": 2,
+      "column": 2,
+      "field": "畫面內容或草圖",
+      "target": "src-09B-t4-r2-c2"
+    },
+    {
+      "document": "09B",
+      "table": 4,
+      "row": 2,
+      "column": 3,
+      "field": "旁白字幕或呈現重要文字",
+      "target": "src-09B-t4-r2-c3"
+    },
+    {
+      "document": "09B",
+      "table": 4,
+      "row": 2,
+      "column": 4,
+      "field": "動畫或轉場",
+      "target": "src-09B-t4-r2-c4"
+    },
+    {
+      "document": "09B",
+      "table": 4,
+      "row": 2,
+      "column": 5,
+      "field": "備註與素材",
+      "target": "src-09B-t4-r2-c5"
+    },
+    {
+      "document": "09B",
+      "table": 5,
+      "row": 2,
+      "column": 1,
+      "field": "編號／時間",
+      "target": "src-09B-t5-r2-c1"
+    },
+    {
+      "document": "09B",
+      "table": 5,
+      "row": 2,
+      "column": 2,
+      "field": "畫面內容或草圖",
+      "target": "src-09B-t5-r2-c2"
+    },
+    {
+      "document": "09B",
+      "table": 5,
+      "row": 2,
+      "column": 3,
+      "field": "旁白字幕或呈現重要文字",
+      "target": "src-09B-t5-r2-c3"
+    },
+    {
+      "document": "09B",
+      "table": 5,
+      "row": 2,
+      "column": 4,
+      "field": "動畫或轉場",
+      "target": "src-09B-t5-r2-c4"
+    },
+    {
+      "document": "09B",
+      "table": 5,
+      "row": 2,
+      "column": 5,
+      "field": "備註與素材",
+      "target": "src-09B-t5-r2-c5"
+    },
+    {
+      "document": "09B",
+      "table": 6,
+      "row": 2,
+      "column": 1,
+      "field": "基本資料",
+      "target": "src-09B-t6-r2-c1"
+    },
+    {
+      "document": "09B",
+      "table": 6,
+      "row": 3,
+      "column": 1,
+      "field": "知識節點與使用目的",
+      "target": "src-09B-t6-r3-c1"
+    },
+    {
+      "document": "09B",
+      "table": 6,
+      "row": 4,
+      "column": 1,
+      "field": "初始畫面與參數",
+      "target": "src-09B-t6-r4-c1"
+    },
+    {
+      "document": "09B",
+      "table": 6,
+      "row": 5,
+      "column": 1,
+      "field": "變化規則",
+      "target": "src-09B-t6-r5-c1"
+    },
+    {
+      "document": "09B",
+      "table": 7,
+      "row": 2,
+      "column": 1,
+      "field": "參數名稱",
+      "target": "src-09B-t7-r2-c1"
+    },
+    {
+      "document": "09B",
+      "table": 7,
+      "row": 2,
+      "column": 2,
+      "field": "設定權限",
+      "target": "src-09B-t7-r2-c2"
+    },
+    {
+      "document": "09B",
+      "table": 7,
+      "row": 2,
+      "column": 3,
+      "field": "預設值與單位",
+      "target": "src-09B-t7-r2-c3"
+    },
+    {
+      "document": "09B",
+      "table": 7,
+      "row": 2,
+      "column": 4,
+      "field": "範圍與步進",
+      "target": "src-09B-t7-r2-c4"
+    },
+    {
+      "document": "09B",
+      "table": 7,
+      "row": 2,
+      "column": 5,
+      "field": "作用與限制",
+      "target": "src-09B-t7-r2-c5"
+    },
+    {
+      "document": "09B",
+      "table": 8,
+      "row": 2,
+      "column": 1,
+      "field": "操作項目",
+      "target": "src-09B-t8-r2-c1"
+    },
+    {
+      "document": "09B",
+      "table": 8,
+      "row": 2,
+      "column": 2,
+      "field": "操作與條件",
+      "target": "src-09B-t8-r2-c2"
+    },
+    {
+      "document": "09B",
+      "table": 8,
+      "row": 2,
+      "column": 3,
+      "field": "畫面結果與回饋",
+      "target": "src-09B-t8-r2-c3"
+    },
+    {
+      "document": "09B",
+      "table": 9,
+      "row": 1,
+      "column": 1,
+      "field": "多模態呈現容易誤解處",
+      "target": "src-09B-t9-r1-c1"
+    },
+    {
+      "document": "09B",
+      "table": 9,
+      "row": 2,
+      "column": 1,
+      "field": "參考素材與使用需求",
+      "target": "src-09B-t9-r2-c1"
+    },
+    {
+      "document": "09B",
+      "table": 10,
+      "row": 1,
+      "column": 1,
+      "field": "模擬介面輸出示意圖",
+      "target": "src-09B-t10-r1-c1"
+    },
+    {
+      "document": "AI",
+      "table": 1,
+      "row": 2,
+      "column": 2,
+      "field": "教材名稱",
+      "target": "src-AI-t1-r2-c2"
+    },
+    {
+      "document": "AI",
+      "table": 1,
+      "row": 3,
+      "column": 2,
+      "field": "作者",
+      "target": "src-AI-t1-r3-c2"
+    },
+    {
+      "document": "AI",
+      "table": 1,
+      "row": 4,
+      "column": 2,
+      "field": "創作日期",
+      "target": "src-AI-t1-r4-c2"
+    },
+    {
+      "document": "AI",
+      "table": 1,
+      "row": 5,
+      "column": 2,
+      "field": "教材版本",
+      "target": "src-AI-t1-r5-c2"
+    },
+    {
+      "document": "AI",
+      "table": 1,
+      "row": 6,
+      "column": 2,
+      "field": "領域／科目",
+      "target": "src-AI-t1-r6-c2"
+    },
+    {
+      "document": "AI",
+      "table": 1,
+      "row": 7,
+      "column": 2,
+      "field": "教育階段",
+      "target": "src-AI-t1-r7-c2"
+    },
+    {
+      "document": "AI",
+      "table": 1,
+      "row": 8,
+      "column": 2,
+      "field": "適用年級",
+      "target": "src-AI-t1-r8-c2"
+    },
+    {
+      "document": "AI",
+      "table": 1,
+      "row": 9,
+      "column": 2,
+      "field": "適用學期",
+      "target": "src-AI-t1-r9-c2"
+    },
+    {
+      "document": "AI",
+      "table": 1,
+      "row": 10,
+      "column": 2,
+      "field": "學習主題",
+      "target": "src-AI-t1-r10-c2"
+    },
+    {
+      "document": "AI",
+      "table": 1,
+      "row": 11,
+      "column": 2,
+      "field": "建議教學節數",
+      "target": "src-AI-t1-r11-c2"
+    },
+    {
+      "document": "AI",
+      "table": 1,
+      "row": 12,
+      "column": 2,
+      "field": "課綱學習內容",
+      "target": "src-AI-t1-r12-c2"
+    },
+    {
+      "document": "AI",
+      "table": 1,
+      "row": 13,
+      "column": 2,
+      "field": "課綱學習表現",
+      "target": "src-AI-t1-r13-c2"
+    },
+    {
+      "document": "AI",
+      "table": 1,
+      "row": 14,
+      "column": 2,
+      "field": "單元學習目標一",
+      "target": "src-AI-t1-r14-c2"
+    },
+    {
+      "document": "AI",
+      "table": 1,
+      "row": 15,
+      "column": 2,
+      "field": "單元學習目標二",
+      "target": "src-AI-t1-r15-c2"
+    },
+    {
+      "document": "AI",
+      "table": 1,
+      "row": 16,
+      "column": 2,
+      "field": "單元學習目標三 (可自行擴充)",
+      "target": "src-AI-t1-r16-c2"
+    },
+    {
+      "document": "AI",
+      "table": 1,
+      "row": 17,
+      "column": 2,
+      "field": "AI素養對應標籤-學生",
+      "target": "src-AI-t1-r17-c2"
+    },
+    {
+      "document": "AI",
+      "table": 1,
+      "row": 18,
+      "column": 2,
+      "field": "AI素養對應標籤-教師",
+      "target": "src-AI-t1-r18-c2"
+    },
+    {
+      "document": "AI",
+      "table": 1,
+      "row": 19,
+      "column": 2,
+      "field": "未來人才AI能力圖像",
+      "target": "src-AI-t1-r19-c2"
+    },
+    {
+      "document": "AI",
+      "table": 2,
+      "row": 2,
+      "column": 2,
+      "field": "所屬單元",
+      "target": "src-AI-t2-r2-c2"
+    },
+    {
+      "document": "AI",
+      "table": 2,
+      "row": 3,
+      "column": 2,
+      "field": "所屬次單元",
+      "target": "src-AI-t2-r3-c2"
+    },
+    {
+      "document": "AI",
+      "table": 2,
+      "row": 4,
+      "column": 2,
+      "field": "知識節點名稱",
+      "target": "src-AI-t2-r4-c2"
+    },
+    {
+      "document": "AI",
+      "table": 2,
+      "row": 5,
+      "column": 2,
+      "field": "前置知識節點",
+      "target": "src-AI-t2-r5-c2"
+    },
+    {
+      "document": "AI",
+      "table": 2,
+      "row": 6,
+      "column": 2,
+      "field": "前置弱點提醒",
+      "target": "src-AI-t2-r6-c2"
+    },
+    {
+      "document": "AI",
+      "table": 2,
+      "row": 7,
+      "column": 2,
+      "field": "後續關聯節點",
+      "target": "src-AI-t2-r7-c2"
+    },
+    {
+      "document": "AI",
+      "table": 2,
+      "row": 8,
+      "column": 2,
+      "field": "不可拆分內容類型",
+      "target": "src-AI-t2-r8-c2"
+    },
+    {
+      "document": "AI",
+      "table": 2,
+      "row": 9,
+      "column": 2,
+      "field": "不可拆分的完整內容",
+      "target": "src-AI-t2-r9-c2"
+    },
+    {
+      "document": "AI",
+      "table": 2,
+      "row": 10,
+      "column": 2,
+      "field": "須一併保留的語意",
+      "target": "src-AI-t2-r10-c2"
+    },
+    {
+      "document": "AI",
+      "table": 3,
+      "row": 2,
+      "column": 2,
+      "field": "所屬單元",
+      "target": "src-AI-t3-r2-c2"
+    },
+    {
+      "document": "AI",
+      "table": 3,
+      "row": 3,
+      "column": 2,
+      "field": "所屬次單元",
+      "target": "src-AI-t3-r3-c2"
+    },
+    {
+      "document": "AI",
+      "table": 3,
+      "row": 4,
+      "column": 2,
+      "field": "教案與指引附件",
+      "target": "src-AI-t3-r4-c2"
+    },
+    {
+      "document": "AI",
+      "table": 3,
+      "row": 5,
+      "column": 2,
+      "field": "對應學習目標",
+      "target": "src-AI-t3-r5-c2"
+    },
+    {
+      "document": "AI",
+      "table": 3,
+      "row": 6,
+      "column": 2,
+      "field": "對應知識節點",
+      "target": "src-AI-t3-r6-c2"
+    },
+    {
+      "document": "AI",
+      "table": 3,
+      "row": 7,
+      "column": 2,
+      "field": "教學節次與時間配置",
+      "target": "src-AI-t3-r7-c2"
+    },
+    {
+      "document": "AI",
+      "table": 3,
+      "row": 8,
+      "column": 2,
+      "field": "教學流程",
+      "target": "src-AI-t3-r8-c2"
+    },
+    {
+      "document": "AI",
+      "table": 3,
+      "row": 9,
+      "column": 2,
+      "field": "教師活動",
+      "target": "src-AI-t3-r9-c2"
+    },
+    {
+      "document": "AI",
+      "table": 3,
+      "row": 10,
+      "column": 2,
+      "field": "學生活動",
+      "target": "src-AI-t3-r10-c2"
+    },
+    {
+      "document": "AI",
+      "table": 3,
+      "row": 11,
+      "column": 2,
+      "field": "AI或數位工具使用方式",
+      "target": "src-AI-t3-r11-c2"
+    },
+    {
+      "document": "AI",
+      "table": 3,
+      "row": 12,
+      "column": 2,
+      "field": "評量方式",
+      "target": "src-AI-t3-r12-c2"
+    },
+    {
+      "document": "AI",
+      "table": 3,
+      "row": 13,
+      "column": 2,
+      "field": "教學重點",
+      "target": "src-AI-t3-r13-c2"
+    },
+    {
+      "document": "AI",
+      "table": 3,
+      "row": 14,
+      "column": 2,
+      "field": "後設認知標籤",
+      "target": "src-AI-t3-r14-c2"
+    },
+    {
+      "document": "AI",
+      "table": 3,
+      "row": 15,
+      "column": 2,
+      "field": "建議提問與討論方式",
+      "target": "src-AI-t3-r15-c2"
+    },
+    {
+      "document": "AI",
+      "table": 3,
+      "row": 16,
+      "column": 2,
+      "field": "教材、題目與活動運用",
+      "target": "src-AI-t3-r16-c2"
+    },
+    {
+      "document": "AI",
+      "table": 3,
+      "row": 17,
+      "column": 2,
+      "field": "教學提醒與補充說明",
+      "target": "src-AI-t3-r17-c2"
+    },
+    {
+      "document": "AI",
+      "table": 4,
+      "row": 2,
+      "column": 2,
+      "field": "所屬單元",
+      "target": "src-AI-t4-r2-c2"
+    },
+    {
+      "document": "AI",
+      "table": 4,
+      "row": 3,
+      "column": 2,
+      "field": "所屬次單元",
+      "target": "src-AI-t4-r3-c2"
+    },
+    {
+      "document": "AI",
+      "table": 4,
+      "row": 4,
+      "column": 2,
+      "field": "教材／素材名稱",
+      "target": "src-AI-t4-r4-c2"
+    },
+    {
+      "document": "AI",
+      "table": 4,
+      "row": 5,
+      "column": 2,
+      "field": "教材／素材類型",
+      "target": "src-AI-t4-r5-c2"
+    },
+    {
+      "document": "AI",
+      "table": 4,
+      "row": 6,
+      "column": 2,
+      "field": "內容說明",
+      "target": "src-AI-t4-r6-c2"
+    },
+    {
+      "document": "AI",
+      "table": 4,
+      "row": 7,
+      "column": 2,
+      "field": "內容檔案或連結",
+      "target": "src-AI-t4-r7-c2"
+    },
+    {
+      "document": "AI",
+      "table": 4,
+      "row": 8,
+      "column": 2,
+      "field": "對應學習目標",
+      "target": "src-AI-t4-r8-c2"
+    },
+    {
+      "document": "AI",
+      "table": 4,
+      "row": 9,
+      "column": 2,
+      "field": "對應知識節點",
+      "target": "src-AI-t4-r9-c2"
+    },
+    {
+      "document": "AI",
+      "table": 4,
+      "row": 10,
+      "column": 2,
+      "field": "★來源位置",
+      "target": "src-AI-t4-r10-c2"
+    },
+    {
+      "document": "AI",
+      "table": 4,
+      "row": 11,
+      "column": 2,
+      "field": "★圖片、影像／重要畫面說明",
+      "target": "src-AI-t4-r11-c2"
+    },
+    {
+      "document": "AI",
+      "table": 4,
+      "row": 12,
+      "column": 2,
+      "field": "★內容文本或 影音逐字稿",
+      "target": "src-AI-t4-r12-c2"
+    },
+    {
+      "document": "AI",
+      "table": 5,
+      "row": 2,
+      "column": 2,
+      "field": "所屬單元",
+      "target": "src-AI-t5-r2-c2"
+    },
+    {
+      "document": "AI",
+      "table": 5,
+      "row": 3,
+      "column": 2,
+      "field": "所屬次單元",
+      "target": "src-AI-t5-r3-c2"
+    },
+    {
+      "document": "AI",
+      "table": 5,
+      "row": 4,
+      "column": 2,
+      "field": "題型",
+      "target": "src-AI-t5-r4-c2"
+    },
+    {
+      "document": "AI",
+      "table": 5,
+      "row": 5,
+      "column": 2,
+      "field": "題目內容",
+      "target": "src-AI-t5-r5-c2"
+    },
+    {
+      "document": "AI",
+      "table": 5,
+      "row": 6,
+      "column": 2,
+      "field": "答案",
+      "target": "src-AI-t5-r6-c2"
+    },
+    {
+      "document": "AI",
+      "table": 5,
+      "row": 7,
+      "column": 2,
+      "field": "答案格式要求",
+      "target": "src-AI-t5-r7-c2"
+    },
+    {
+      "document": "AI",
+      "table": 5,
+      "row": 8,
+      "column": 2,
+      "field": "解析",
+      "target": "src-AI-t5-r8-c2"
+    },
+    {
+      "document": "AI",
+      "table": 5,
+      "row": 9,
+      "column": 2,
+      "field": "對應學習目標",
+      "target": "src-AI-t5-r9-c2"
+    },
+    {
+      "document": "AI",
+      "table": 5,
+      "row": 10,
+      "column": 2,
+      "field": "對應知識節點",
+      "target": "src-AI-t5-r10-c2"
+    },
+    {
+      "document": "AI",
+      "table": 5,
+      "row": 11,
+      "column": 2,
+      "field": "難度",
+      "target": "src-AI-t5-r11-c2"
+    },
+    {
+      "document": "AI",
+      "table": 5,
+      "row": 12,
+      "column": 2,
+      "field": "認知層次",
+      "target": "src-AI-t5-r12-c2"
+    },
+    {
+      "document": "AI",
+      "table": 5,
+      "row": 13,
+      "column": 2,
+      "field": "建議教學用途",
+      "target": "src-AI-t5-r13-c2"
+    },
+    {
+      "document": "AI",
+      "table": 5,
+      "row": 14,
+      "column": 2,
+      "field": "原始題庫附件",
+      "target": "src-AI-t5-r14-c2"
+    },
+    {
+      "document": "AI",
+      "table": 6,
+      "row": 2,
+      "column": 2,
+      "field": "所屬單元",
+      "target": "src-AI-t6-r2-c2"
+    },
+    {
+      "document": "AI",
+      "table": 6,
+      "row": 3,
+      "column": 2,
+      "field": "所屬次單元",
+      "target": "src-AI-t6-r3-c2"
+    },
+    {
+      "document": "AI",
+      "table": 6,
+      "row": 4,
+      "column": 2,
+      "field": "活動／學習單名稱",
+      "target": "src-AI-t6-r4-c2"
+    },
+    {
+      "document": "AI",
+      "table": 6,
+      "row": 5,
+      "column": 2,
+      "field": "對應教案流程",
+      "target": "src-AI-t6-r5-c2"
+    },
+    {
+      "document": "AI",
+      "table": 6,
+      "row": 6,
+      "column": 2,
+      "field": "學習任務",
+      "target": "src-AI-t6-r6-c2"
+    },
+    {
+      "document": "AI",
+      "table": 6,
+      "row": 7,
+      "column": 2,
+      "field": "學習型態",
+      "target": "src-AI-t6-r7-c2"
+    },
+    {
+      "document": "AI",
+      "table": 6,
+      "row": 8,
+      "column": 2,
+      "field": "呈現方式",
+      "target": "src-AI-t6-r8-c2"
+    },
+    {
+      "document": "AI",
+      "table": 6,
+      "row": 9,
+      "column": 2,
+      "field": "★操作步驟",
+      "target": "src-AI-t6-r9-c2"
+    },
+    {
+      "document": "AI",
+      "table": 6,
+      "row": 10,
+      "column": 2,
+      "field": "★成果繳交要求",
+      "target": "src-AI-t6-r10-c2"
+    },
+    {
+      "document": "AI",
+      "table": 6,
+      "row": 11,
+      "column": 2,
+      "field": "學習單或任務附件",
+      "target": "src-AI-t6-r11-c2"
+    },
+    {
+      "document": "AI",
+      "table": 7,
+      "row": 2,
+      "column": 2,
+      "field": "所屬單元",
+      "target": "src-AI-t7-r2-c2"
+    },
+    {
+      "document": "AI",
+      "table": 7,
+      "row": 3,
+      "column": 2,
+      "field": "所屬次單元",
+      "target": "src-AI-t7-r3-c2"
+    },
+    {
+      "document": "AI",
+      "table": 7,
+      "row": 4,
+      "column": 2,
+      "field": "練習內容／知識節點",
+      "target": "src-AI-t7-r4-c2"
+    },
+    {
+      "document": "AI",
+      "table": 7,
+      "row": 5,
+      "column": 2,
+      "field": "代表題",
+      "target": "src-AI-t7-r5-c2"
+    },
+    {
+      "document": "AI",
+      "table": 7,
+      "row": 6,
+      "column": 2,
+      "field": "適合題型",
+      "target": "src-AI-t7-r6-c2"
+    },
+    {
+      "document": "AI",
+      "table": 7,
+      "row": 7,
+      "column": 2,
+      "field": "難易度配置",
+      "target": "src-AI-t7-r7-c2"
+    },
+    {
+      "document": "AI",
+      "table": 7,
+      "row": 8,
+      "column": 2,
+      "field": "出題注意事項",
+      "target": "src-AI-t7-r8-c2"
+    },
+    {
+      "document": "AI",
+      "table": 7,
+      "row": 9,
+      "column": 2,
+      "field": "變數與範圍定義",
+      "target": "src-AI-t7-r9-c2"
+    },
+    {
+      "document": "AI",
+      "table": 7,
+      "row": 10,
+      "column": 2,
+      "field": "驗證條件",
+      "target": "src-AI-t7-r10-c2"
+    },
+    {
+      "document": "AI",
+      "table": 7,
+      "row": 11,
+      "column": 2,
+      "field": "★可以變動的條件",
+      "target": "src-AI-t7-r11-c2"
+    },
+    {
+      "document": "AI",
+      "table": 7,
+      "row": 12,
+      "column": 2,
+      "field": "★不可變動的條件",
+      "target": "src-AI-t7-r12-c2"
+    },
+    {
+      "document": "AI",
+      "table": 8,
+      "row": 2,
+      "column": 2,
+      "field": "所屬單元",
+      "target": "src-AI-t8-r2-c2"
+    },
+    {
+      "document": "AI",
+      "table": 8,
+      "row": 3,
+      "column": 2,
+      "field": "提問一／對應目標與節點",
+      "target": "src-AI-t8-r3-c2"
+    },
+    {
+      "document": "AI",
+      "table": 8,
+      "row": 4,
+      "column": 2,
+      "field": "提問一／核心提問",
+      "target": "src-AI-t8-r4-c2"
+    },
+    {
+      "document": "AI",
+      "table": 8,
+      "row": 5,
+      "column": 2,
+      "field": "提問一／第一層(輕度)引導",
+      "target": "src-AI-t8-r5-c2"
+    },
+    {
+      "document": "AI",
+      "table": 8,
+      "row": 6,
+      "column": 2,
+      "field": "提問一／第二層(中度)追問",
+      "target": "src-AI-t8-r6-c2"
+    },
+    {
+      "document": "AI",
+      "table": 8,
+      "row": 7,
+      "column": 2,
+      "field": "提問一／第三層(重度)提示",
+      "target": "src-AI-t8-r7-c2"
+    },
+    {
+      "document": "AI",
+      "table": 8,
+      "row": 8,
+      "column": 2,
+      "field": "★提問一／學生可能回答",
+      "target": "src-AI-t8-r8-c2"
+    },
+    {
+      "document": "AI",
+      "table": 8,
+      "row": 9,
+      "column": 2,
+      "field": "★提問一／已理解的表現",
+      "target": "src-AI-t8-r9-c2"
+    },
+    {
+      "document": "AI",
+      "table": 8,
+      "row": 10,
+      "column": 2,
+      "field": "提問二／對應目標與節點",
+      "target": "src-AI-t8-r10-c2"
+    },
+    {
+      "document": "AI",
+      "table": 8,
+      "row": 11,
+      "column": 2,
+      "field": "提問二／核心提問",
+      "target": "src-AI-t8-r11-c2"
+    },
+    {
+      "document": "AI",
+      "table": 8,
+      "row": 12,
+      "column": 2,
+      "field": "提問二／第一層(輕度)引導",
+      "target": "src-AI-t8-r12-c2"
+    },
+    {
+      "document": "AI",
+      "table": 8,
+      "row": 13,
+      "column": 2,
+      "field": "提問二／第二層(中度)追問",
+      "target": "src-AI-t8-r13-c2"
+    },
+    {
+      "document": "AI",
+      "table": 8,
+      "row": 14,
+      "column": 2,
+      "field": "提問二／第三層(重度)提示",
+      "target": "src-AI-t8-r14-c2"
+    },
+    {
+      "document": "AI",
+      "table": 8,
+      "row": 15,
+      "column": 2,
+      "field": "★提問二／學生可能回答",
+      "target": "src-AI-t8-r15-c2"
+    },
+    {
+      "document": "AI",
+      "table": 8,
+      "row": 16,
+      "column": 2,
+      "field": "★提問二／已理解的表現",
+      "target": "src-AI-t8-r16-c2"
+    },
+    {
+      "document": "AI",
+      "table": 8,
+      "row": 17,
+      "column": 2,
+      "field": "提問三／對應目標與節點",
+      "target": "src-AI-t8-r17-c2"
+    },
+    {
+      "document": "AI",
+      "table": 8,
+      "row": 18,
+      "column": 2,
+      "field": "提問三／核心提問",
+      "target": "src-AI-t8-r18-c2"
+    },
+    {
+      "document": "AI",
+      "table": 8,
+      "row": 19,
+      "column": 2,
+      "field": "提問三／第一層(輕度)引導",
+      "target": "src-AI-t8-r19-c2"
+    },
+    {
+      "document": "AI",
+      "table": 8,
+      "row": 20,
+      "column": 2,
+      "field": "提問三／第二層(中度)追問",
+      "target": "src-AI-t8-r20-c2"
+    },
+    {
+      "document": "AI",
+      "table": 8,
+      "row": 21,
+      "column": 2,
+      "field": "提問三／第三層(重度)提示",
+      "target": "src-AI-t8-r21-c2"
+    },
+    {
+      "document": "AI",
+      "table": 8,
+      "row": 22,
+      "column": 2,
+      "field": "★提問三／學生可能回答",
+      "target": "src-AI-t8-r22-c2"
+    },
+    {
+      "document": "AI",
+      "table": 8,
+      "row": 23,
+      "column": 2,
+      "field": "★提問三／已理解的表現",
+      "target": "src-AI-t8-r23-c2"
+    },
+    {
+      "document": "AI",
+      "table": 8,
+      "row": 24,
+      "column": 2,
+      "field": "拔尖／加深加廣提示",
+      "target": "src-AI-t8-r24-c2"
+    },
+    {
+      "document": "AI",
+      "table": 8,
+      "row": 25,
+      "column": 2,
+      "field": "扶弱／降級保底提示",
+      "target": "src-AI-t8-r25-c2"
+    },
+    {
+      "document": "AI",
+      "table": 9,
+      "row": 2,
+      "column": 2,
+      "field": "所屬單元",
+      "target": "src-AI-t9-r2-c2"
+    },
+    {
+      "document": "AI",
+      "table": 9,
+      "row": 3,
+      "column": 2,
+      "field": "所屬次單元",
+      "target": "src-AI-t9-r3-c2"
+    },
+    {
+      "document": "AI",
+      "table": 9,
+      "row": 4,
+      "column": 2,
+      "field": "對應學習目標",
+      "target": "src-AI-t9-r4-c2"
+    },
+    {
+      "document": "AI",
+      "table": 9,
+      "row": 5,
+      "column": 2,
+      "field": "對應知識節點",
+      "target": "src-AI-t9-r5-c2"
+    },
+    {
+      "document": "AI",
+      "table": 9,
+      "row": 6,
+      "column": 2,
+      "field": "錯誤類型標籤",
+      "target": "src-AI-t9-r6-c2"
+    },
+    {
+      "document": "AI",
+      "table": 9,
+      "row": 7,
+      "column": 2,
+      "field": "常見錯誤",
+      "target": "src-AI-t9-r7-c2"
+    },
+    {
+      "document": "AI",
+      "table": 9,
+      "row": 8,
+      "column": 2,
+      "field": "迷思概念",
+      "target": "src-AI-t9-r8-c2"
+    },
+    {
+      "document": "AI",
+      "table": 9,
+      "row": 9,
+      "column": 2,
+      "field": "理解困難",
+      "target": "src-AI-t9-r9-c2"
+    },
+    {
+      "document": "AI",
+      "table": 9,
+      "row": 10,
+      "column": 2,
+      "field": "提示方式",
+      "target": "src-AI-t9-r10-c2"
+    },
+    {
+      "document": "AI",
+      "table": 9,
+      "row": 11,
+      "column": 2,
+      "field": "引導問題",
+      "target": "src-AI-t9-r11-c2"
+    },
+    {
+      "document": "AI",
+      "table": 9,
+      "row": 12,
+      "column": 2,
+      "field": "補充說明或例子",
+      "target": "src-AI-t9-r12-c2"
+    },
+    {
+      "document": "AI",
+      "table": 10,
+      "row": 2,
+      "column": 2,
+      "field": "所屬單元",
+      "target": "src-AI-t10-r2-c2"
+    },
+    {
+      "document": "AI",
+      "table": 10,
+      "row": 3,
+      "column": 2,
+      "field": "所屬次單元",
+      "target": "src-AI-t10-r3-c2"
+    },
+    {
+      "document": "AI",
+      "table": 10,
+      "row": 4,
+      "column": 2,
+      "field": "對應學習目標",
+      "target": "src-AI-t10-r4-c2"
+    },
+    {
+      "document": "AI",
+      "table": 10,
+      "row": 5,
+      "column": 2,
+      "field": "對應知識節點",
+      "target": "src-AI-t10-r5-c2"
+    },
+    {
+      "document": "AI",
+      "table": 10,
+      "row": 6,
+      "column": 2,
+      "field": "問題1",
+      "target": "src-AI-t10-r6-c2"
+    },
+    {
+      "document": "AI",
+      "table": 10,
+      "row": 7,
+      "column": 2,
+      "field": "答案1",
+      "target": "src-AI-t10-r7-c2"
+    },
+    {
+      "document": "AI",
+      "table": 10,
+      "row": 8,
+      "column": 2,
+      "field": "問題2",
+      "target": "src-AI-t10-r8-c2"
+    },
+    {
+      "document": "AI",
+      "table": 10,
+      "row": 9,
+      "column": 2,
+      "field": "答案2",
+      "target": "src-AI-t10-r9-c2"
+    },
+    {
+      "document": "AI",
+      "table": 10,
+      "row": 10,
+      "column": 2,
+      "field": "問題N",
+      "target": "src-AI-t10-r10-c2"
+    },
+    {
+      "document": "AI",
+      "table": 10,
+      "row": 11,
+      "column": 2,
+      "field": "答案N",
+      "target": "src-AI-t10-r11-c2"
+    },
+    {
+      "document": "AI",
+      "table": 11,
+      "row": 2,
+      "column": 2,
+      "field": "所屬單元",
+      "target": "src-AI-t11-r2-c2"
+    },
+    {
+      "document": "AI",
+      "table": 11,
+      "row": 3,
+      "column": 2,
+      "field": "所屬次單元",
+      "target": "src-AI-t11-r3-c2"
+    },
+    {
+      "document": "AI",
+      "table": 11,
+      "row": 4,
+      "column": 2,
+      "field": "評量名稱",
+      "target": "src-AI-t11-r4-c2"
+    },
+    {
+      "document": "AI",
+      "table": 11,
+      "row": 5,
+      "column": 2,
+      "field": "評量類型",
+      "target": "src-AI-t11-r5-c2"
+    },
+    {
+      "document": "AI",
+      "table": 11,
+      "row": 6,
+      "column": 2,
+      "field": "對應學習目標",
+      "target": "src-AI-t11-r6-c2"
+    },
+    {
+      "document": "AI",
+      "table": 11,
+      "row": 7,
+      "column": 2,
+      "field": "對應知識節點",
+      "target": "src-AI-t11-r7-c2"
+    },
+    {
+      "document": "AI",
+      "table": 11,
+      "row": 8,
+      "column": 2,
+      "field": "題目或學習成果任務",
+      "target": "src-AI-t11-r8-c2"
+    },
+    {
+      "document": "AI",
+      "table": 11,
+      "row": 9,
+      "column": 2,
+      "field": "題目答案或參考成果",
+      "target": "src-AI-t11-r9-c2"
+    },
+    {
+      "document": "AI",
+      "table": 11,
+      "row": 10,
+      "column": 2,
+      "field": "★評分方式與標準",
+      "target": "src-AI-t11-r10-c2"
+    },
+    {
+      "document": "AI",
+      "table": 11,
+      "row": 11,
+      "column": 2,
+      "field": "評量附件",
+      "target": "src-AI-t11-r11-c2"
+    },
+    {
+      "document": "AI",
+      "table": 12,
+      "row": 2,
+      "column": 2,
+      "field": "所屬單元",
+      "target": "src-AI-t12-r2-c2"
+    },
+    {
+      "document": "AI",
+      "table": 12,
+      "row": 3,
+      "column": 2,
+      "field": "所屬次單元",
+      "target": "src-AI-t12-r3-c2"
+    },
+    {
+      "document": "AI",
+      "table": 12,
+      "row": 4,
+      "column": 2,
+      "field": "對應學習目標",
+      "target": "src-AI-t12-r4-c2"
+    },
+    {
+      "document": "AI",
+      "table": 12,
+      "row": 5,
+      "column": 2,
+      "field": "對應知識節點",
+      "target": "src-AI-t12-r5-c2"
+    },
+    {
+      "document": "AI",
+      "table": 12,
+      "row": 6,
+      "column": 2,
+      "field": "工具／功能名稱",
+      "target": "src-AI-t12-r6-c2"
+    },
+    {
+      "document": "AI",
+      "table": 12,
+      "row": 7,
+      "column": 2,
+      "field": "規劃或提供內容",
+      "target": "src-AI-t12-r7-c2"
+    },
+    {
+      "document": "AI",
+      "table": 12,
+      "row": 8,
+      "column": 2,
+      "field": "適用學習情境",
+      "target": "src-AI-t12-r8-c2"
+    },
+    {
+      "document": "AI",
+      "table": 12,
+      "row": 9,
+      "column": 2,
+      "field": "操作方式",
+      "target": "src-AI-t12-r9-c2"
+    },
+    {
+      "document": "AI",
+      "table": 13,
+      "row": 2,
+      "column": 2,
+      "field": "所屬單元",
+      "target": "src-AI-t13-r2-c2"
+    },
+    {
+      "document": "AI",
+      "table": 13,
+      "row": 3,
+      "column": 2,
+      "field": "所屬次單元",
+      "target": "src-AI-t13-r3-c2"
+    },
+    {
+      "document": "AI",
+      "table": 13,
+      "row": 4,
+      "column": 2,
+      "field": "資源名稱",
+      "target": "src-AI-t13-r4-c2"
+    },
+    {
+      "document": "AI",
+      "table": 13,
+      "row": 5,
+      "column": 2,
+      "field": "資源類型",
+      "target": "src-AI-t13-r5-c2"
+    },
+    {
+      "document": "AI",
+      "table": 13,
+      "row": 6,
+      "column": 2,
+      "field": "資源內容",
+      "target": "src-AI-t13-r6-c2"
+    },
+    {
+      "document": "AI",
+      "table": 13,
+      "row": 7,
+      "column": 2,
+      "field": "檔案或連結",
+      "target": "src-AI-t13-r7-c2"
+    },
+    {
+      "document": "AI",
+      "table": 13,
+      "row": 8,
+      "column": 2,
+      "field": "對應學習目標",
+      "target": "src-AI-t13-r8-c2"
+    },
+    {
+      "document": "AI",
+      "table": 13,
+      "row": 9,
+      "column": 2,
+      "field": "對應知識節點",
+      "target": "src-AI-t13-r9-c2"
+    },
+    {
+      "document": "AI",
+      "table": 14,
+      "row": 2,
+      "column": 2,
+      "field": "所屬單元",
+      "target": "src-AI-t14-r2-c2"
+    },
+    {
+      "document": "AI",
+      "table": 14,
+      "row": 3,
+      "column": 2,
+      "field": "所屬次單元",
+      "target": "src-AI-t14-r3-c2"
+    },
+    {
+      "document": "AI",
+      "table": 14,
+      "row": 4,
+      "column": 2,
+      "field": "主教材／附件名稱／或超連結",
+      "target": "src-AI-t14-r4-c2"
+    },
+    {
+      "document": "AI",
+      "table": 14,
+      "row": 5,
+      "column": 2,
+      "field": "教材來源",
+      "target": "src-AI-t14-r5-c2"
+    },
+    {
+      "document": "AI",
+      "table": 14,
+      "row": 6,
+      "column": 2,
+      "field": "著作權歸屬",
+      "target": "src-AI-t14-r6-c2"
+    },
+    {
+      "document": "AI",
+      "table": 14,
+      "row": 7,
+      "column": 2,
+      "field": "著作權聲明",
+      "target": "src-AI-t14-r7-c2"
+    },
+    {
+      "document": "AI",
+      "table": 14,
+      "row": 8,
+      "column": 2,
+      "field": "授權內容",
+      "target": "src-AI-t14-r8-c2"
+    },
+    {
+      "document": "AI",
+      "table": 14,
+      "row": 9,
+      "column": 2,
+      "field": "使用範圍",
+      "target": "src-AI-t14-r9-c2"
+    },
+    {
+      "document": "AI",
+      "table": 14,
+      "row": 10,
+      "column": 2,
+      "field": "授權期限",
+      "target": "src-AI-t14-r10-c2"
+    }
+  ],
+  "mappings": [
+    {
+      "document": "01",
+      "table": 1,
+      "row": 2,
+      "column": 1,
+      "field": "次單元名稱",
+      "target": "src-01-t1-r2-c1",
+      "group": "map-01-1",
+      "mapping": "map-01-1-row-1",
+      "destination": "對照頁/教師備課.html#src-01-t1-r2-c1",
+      "action": "核對名稱與單元主線。"
+    },
+    {
+      "document": "01",
+      "table": 1,
+      "row": 4,
+      "column": 1,
+      "field": "核心結論",
+      "target": "src-01-t1-r4-c1",
+      "group": "map-01-1",
+      "mapping": "map-01-1-row-1",
+      "destination": "對照頁/教師備課.html#src-01-t1-r4-c1",
+      "action": "核對名稱與單元主線。"
+    },
+    {
+      "document": "01",
+      "table": 1,
+      "row": 3,
+      "column": 1,
+      "field": "適用對象",
+      "target": "src-01-t1-r3-c1",
+      "group": "map-01-1",
+      "mapping": "map-01-1-row-2",
+      "destination": "對照頁/教師備課.html#src-01-t1-r3-c1",
+      "action": "確認年級與閱讀起點。"
+    },
+    {
+      "document": "01",
+      "table": 1,
+      "row": 5,
+      "column": 1,
+      "field": "先備知識",
+      "target": "src-01-t1-r5-c1",
+      "group": "map-01-1",
+      "mapping": "map-01-1-row-2",
+      "destination": "對照頁/教師備課.html#src-01-t1-r5-c1",
+      "action": "確認年級與閱讀起點。"
+    },
+    {
+      "document": "01",
+      "table": 1,
+      "row": 6,
+      "column": 1,
+      "field": "教育階段／年級",
+      "target": "src-01-t1-r6-c1",
+      "group": "map-01-1",
+      "mapping": "map-01-1-row-2",
+      "destination": "對照頁/教師備課.html#src-01-t1-r6-c1",
+      "action": "確認年級與閱讀起點。"
+    },
+    {
+      "document": "01",
+      "table": 2,
+      "row": 2,
+      "column": 1,
+      "field": "順序",
+      "target": "src-01-t2-r2-c1",
+      "group": "map-01-1",
+      "mapping": "map-01-1-row-3",
+      "destination": "對照頁/教師備課.html#src-01-t2-r2-c1",
+      "action": "依順序安排章節與前後連結。"
+    },
+    {
+      "document": "01",
+      "table": 2,
+      "row": 2,
+      "column": 2,
+      "field": "知識節點名稱",
+      "target": "src-01-t2-r2-c2",
+      "group": "map-01-1",
+      "mapping": "map-01-1-row-3",
+      "destination": "對照頁/教師備課.html#src-01-t2-r2-c2",
+      "action": "依順序安排章節與前後連結。"
+    },
+    {
+      "document": "01",
+      "table": 2,
+      "row": 2,
+      "column": 3,
+      "field": "核心知識",
+      "target": "src-01-t2-r2-c3",
+      "group": "map-01-1",
+      "mapping": "map-01-1-row-3",
+      "destination": "對照頁/教師備課.html#src-01-t2-r2-c3",
+      "action": "依順序安排章節與前後連結。"
+    },
+    {
+      "document": "01",
+      "table": 2,
+      "row": 2,
+      "column": 4,
+      "field": "銜接依據",
+      "target": "src-01-t2-r2-c4",
+      "group": "map-01-1",
+      "mapping": "map-01-1-row-3",
+      "destination": "對照頁/教師備課.html#src-01-t2-r2-c4",
+      "action": "依順序安排章節與前後連結。"
+    },
+    {
+      "document": "01",
+      "table": 3,
+      "row": 2,
+      "column": 1,
+      "field": "節點編號與名稱",
+      "target": "src-01-t3-r2-c1",
+      "group": "map-01-2",
+      "mapping": "map-01-2-row-1",
+      "destination": "https://changyi123456.github.io/wave-optics-multimodal-course/#/course/library/textbook/index.html#p=7",
+      "action": "依節點讀標題、重點與正文。"
+    },
+    {
+      "document": "01",
+      "table": 3,
+      "row": 4,
+      "column": 1,
+      "field": "核心理解",
+      "target": "src-01-t3-r4-c1",
+      "group": "map-01-2",
+      "mapping": "map-01-2-row-1",
+      "destination": "https://changyi123456.github.io/wave-optics-multimodal-course/#/course/library/textbook/index.html#p=7",
+      "action": "依節點讀標題、重點與正文。"
+    },
+    {
+      "document": "01",
+      "table": 3,
+      "row": 5,
+      "column": 1,
+      "field": "教材正文",
+      "target": "src-01-t3-r5-c1",
+      "group": "map-01-2",
+      "mapping": "map-01-2-row-1",
+      "destination": "https://changyi123456.github.io/wave-optics-multimodal-course/#/course/library/textbook/index.html#p=7",
+      "action": "依節點讀標題、重點與正文。"
+    },
+    {
+      "document": "01",
+      "table": 4,
+      "row": 2,
+      "column": 1,
+      "field": "節點編號與名稱",
+      "target": "src-01-t4-r2-c1",
+      "group": "map-01-2",
+      "mapping": "map-01-2-row-1",
+      "destination": "https://changyi123456.github.io/wave-optics-multimodal-course/#/course/library/textbook/index.html#p=7",
+      "action": "依節點讀標題、重點與正文。"
+    },
+    {
+      "document": "01",
+      "table": 4,
+      "row": 4,
+      "column": 1,
+      "field": "核心理解",
+      "target": "src-01-t4-r4-c1",
+      "group": "map-01-2",
+      "mapping": "map-01-2-row-1",
+      "destination": "https://changyi123456.github.io/wave-optics-multimodal-course/#/course/library/textbook/index.html#p=7",
+      "action": "依節點讀標題、重點與正文。"
+    },
+    {
+      "document": "01",
+      "table": 4,
+      "row": 5,
+      "column": 1,
+      "field": "教材正文",
+      "target": "src-01-t4-r5-c1",
+      "group": "map-01-2",
+      "mapping": "map-01-2-row-1",
+      "destination": "https://changyi123456.github.io/wave-optics-multimodal-course/#/course/library/textbook/index.html#p=7",
+      "action": "依節點讀標題、重點與正文。"
+    },
+    {
+      "document": "01",
+      "table": 5,
+      "row": 2,
+      "column": 1,
+      "field": "節點編號與名稱",
+      "target": "src-01-t5-r2-c1",
+      "group": "map-01-2",
+      "mapping": "map-01-2-row-1",
+      "destination": "https://changyi123456.github.io/wave-optics-multimodal-course/#/course/library/textbook/index.html#p=10",
+      "action": "依節點讀標題、重點與正文。"
+    },
+    {
+      "document": "01",
+      "table": 5,
+      "row": 4,
+      "column": 1,
+      "field": "核心理解",
+      "target": "src-01-t5-r4-c1",
+      "group": "map-01-2",
+      "mapping": "map-01-2-row-1",
+      "destination": "https://changyi123456.github.io/wave-optics-multimodal-course/#/course/library/textbook/index.html#p=10",
+      "action": "依節點讀標題、重點與正文。"
+    },
+    {
+      "document": "01",
+      "table": 5,
+      "row": 5,
+      "column": 1,
+      "field": "教材正文",
+      "target": "src-01-t5-r5-c1",
+      "group": "map-01-2",
+      "mapping": "map-01-2-row-1",
+      "destination": "https://changyi123456.github.io/wave-optics-multimodal-course/#/course/library/textbook/index.html#p=10",
+      "action": "依節點讀標題、重點與正文。"
+    },
+    {
+      "document": "01",
+      "table": 6,
+      "row": 2,
+      "column": 1,
+      "field": "節點編號與名稱",
+      "target": "src-01-t6-r2-c1",
+      "group": "map-01-2",
+      "mapping": "map-01-2-row-1",
+      "destination": "https://changyi123456.github.io/wave-optics-multimodal-course/#/course/library/textbook/index.html#p=12",
+      "action": "依節點讀標題、重點與正文。"
+    },
+    {
+      "document": "01",
+      "table": 6,
+      "row": 4,
+      "column": 1,
+      "field": "核心理解",
+      "target": "src-01-t6-r4-c1",
+      "group": "map-01-2",
+      "mapping": "map-01-2-row-1",
+      "destination": "https://changyi123456.github.io/wave-optics-multimodal-course/#/course/library/textbook/index.html#p=12",
+      "action": "依節點讀標題、重點與正文。"
+    },
+    {
+      "document": "01",
+      "table": 6,
+      "row": 5,
+      "column": 1,
+      "field": "教材正文",
+      "target": "src-01-t6-r5-c1",
+      "group": "map-01-2",
+      "mapping": "map-01-2-row-1",
+      "destination": "https://changyi123456.github.io/wave-optics-multimodal-course/#/course/library/textbook/index.html#p=12",
+      "action": "依節點讀標題、重點與正文。"
+    },
+    {
+      "document": "01",
+      "table": 3,
+      "row": 3,
+      "column": 1,
+      "field": "前置弱點與後續節點",
+      "target": "src-01-t3-r3-c1",
+      "group": "map-01-2",
+      "mapping": "map-01-2-row-2",
+      "destination": "對照頁/教師備課.html#src-01-t3-r3-c1",
+      "action": "安排先備與下一節。"
+    },
+    {
+      "document": "01",
+      "table": 4,
+      "row": 3,
+      "column": 1,
+      "field": "前置弱點與後續節點",
+      "target": "src-01-t4-r3-c1",
+      "group": "map-01-2",
+      "mapping": "map-01-2-row-2",
+      "destination": "對照頁/教師備課.html#src-01-t4-r3-c1",
+      "action": "安排先備與下一節。"
+    },
+    {
+      "document": "01",
+      "table": 5,
+      "row": 3,
+      "column": 1,
+      "field": "前置弱點與後續節點",
+      "target": "src-01-t5-r3-c1",
+      "group": "map-01-2",
+      "mapping": "map-01-2-row-2",
+      "destination": "對照頁/教師備課.html#src-01-t5-r3-c1",
+      "action": "安排先備與下一節。"
+    },
+    {
+      "document": "01",
+      "table": 6,
+      "row": 3,
+      "column": 1,
+      "field": "前置弱點與後續節點",
+      "target": "src-01-t6-r3-c1",
+      "group": "map-01-2",
+      "mapping": "map-01-2-row-2",
+      "destination": "對照頁/教師備課.html#src-01-t6-r3-c1",
+      "action": "安排先備與下一節。"
+    },
+    {
+      "document": "01",
+      "table": 3,
+      "row": 6,
+      "column": 1,
+      "field": "不可拆分內容 （給RAG）",
+      "target": "src-01-t3-r6-c1",
+      "group": "map-01-2",
+      "mapping": "map-01-2-row-3",
+      "destination": "對照頁/教師備課.html#src-01-t3-r6-c1",
+      "action": "定義、公式、條件一起交付。"
+    },
+    {
+      "document": "01",
+      "table": 4,
+      "row": 6,
+      "column": 1,
+      "field": "不可拆分內容",
+      "target": "src-01-t4-r6-c1",
+      "group": "map-01-2",
+      "mapping": "map-01-2-row-3",
+      "destination": "對照頁/教師備課.html#src-01-t4-r6-c1",
+      "action": "定義、公式、條件一起交付。"
+    },
+    {
+      "document": "01",
+      "table": 5,
+      "row": 6,
+      "column": 1,
+      "field": "不可拆分內容",
+      "target": "src-01-t5-r6-c1",
+      "group": "map-01-2",
+      "mapping": "map-01-2-row-3",
+      "destination": "對照頁/教師備課.html#src-01-t5-r6-c1",
+      "action": "定義、公式、條件一起交付。"
+    },
+    {
+      "document": "01",
+      "table": 6,
+      "row": 6,
+      "column": 1,
+      "field": "不可拆分內容",
+      "target": "src-01-t6-r6-c1",
+      "group": "map-01-2",
+      "mapping": "map-01-2-row-3",
+      "destination": "對照頁/教師備課.html#src-01-t6-r6-c1",
+      "action": "定義、公式、條件一起交付。"
+    },
+    {
+      "document": "01",
+      "table": 3,
+      "row": 7,
+      "column": 1,
+      "field": "圖片／重要畫面說明",
+      "target": "src-01-t3-r7-c1",
+      "group": "map-01-2",
+      "mapping": "map-01-2-row-4",
+      "destination": "https://changyi123456.github.io/wave-optics-multimodal-course/#/course/library/textbook/index.html#p=7",
+      "action": "圖文並讀，區分實拍與示意。"
+    },
+    {
+      "document": "01",
+      "table": 4,
+      "row": 7,
+      "column": 1,
+      "field": "圖片／重要畫面說明",
+      "target": "src-01-t4-r7-c1",
+      "group": "map-01-2",
+      "mapping": "map-01-2-row-4",
+      "destination": "https://changyi123456.github.io/wave-optics-multimodal-course/#/course/library/textbook/index.html#p=7",
+      "action": "圖文並讀，區分實拍與示意。"
+    },
+    {
+      "document": "01",
+      "table": 5,
+      "row": 7,
+      "column": 1,
+      "field": "圖片／重要畫面說明",
+      "target": "src-01-t5-r7-c1",
+      "group": "map-01-2",
+      "mapping": "map-01-2-row-4",
+      "destination": "https://changyi123456.github.io/wave-optics-multimodal-course/#/course/library/textbook/index.html#p=10",
+      "action": "圖文並讀，區分實拍與示意。"
+    },
+    {
+      "document": "01",
+      "table": 6,
+      "row": 7,
+      "column": 1,
+      "field": "圖片／重要畫面說明",
+      "target": "src-01-t6-r7-c1",
+      "group": "map-01-2",
+      "mapping": "map-01-2-row-4",
+      "destination": "https://changyi123456.github.io/wave-optics-multimodal-course/#/course/library/textbook/index.html#p=12",
+      "action": "圖文並讀，區分實拍與示意。"
+    },
+    {
+      "document": "02",
+      "table": 1,
+      "row": 2,
+      "column": 1,
+      "field": "單元名稱",
+      "target": "src-02-t1-r2-c1",
+      "group": "map-02-1",
+      "mapping": "map-02-1-row-1",
+      "destination": "對照頁/教師備課.html#src-02-t1-r2-c1",
+      "action": "核對單元、對象與50分鐘。"
+    },
+    {
+      "document": "02",
+      "table": 1,
+      "row": 3,
+      "column": 1,
+      "field": "學習主題",
+      "target": "src-02-t1-r3-c1",
+      "group": "map-02-1",
+      "mapping": "map-02-1-row-1",
+      "destination": "對照頁/教師備課.html#src-02-t1-r3-c1",
+      "action": "核對單元、對象與50分鐘。"
+    },
+    {
+      "document": "02",
+      "table": 1,
+      "row": 4,
+      "column": 1,
+      "field": "領域／科目",
+      "target": "src-02-t1-r4-c1",
+      "group": "map-02-1",
+      "mapping": "map-02-1-row-1",
+      "destination": "對照頁/教師備課.html#src-02-t1-r4-c1",
+      "action": "核對單元、對象與50分鐘。"
+    },
+    {
+      "document": "02",
+      "table": 1,
+      "row": 4,
+      "column": 3,
+      "field": "適用對象",
+      "target": "src-02-t1-r4-c3",
+      "group": "map-02-1",
+      "mapping": "map-02-1-row-1",
+      "destination": "對照頁/教師備課.html#src-02-t1-r4-c3",
+      "action": "核對單元、對象與50分鐘。"
+    },
+    {
+      "document": "02",
+      "table": 1,
+      "row": 5,
+      "column": 1,
+      "field": "節數／時間",
+      "target": "src-02-t1-r5-c1",
+      "group": "map-02-1",
+      "mapping": "map-02-1-row-1",
+      "destination": "對照頁/教師備課.html#src-02-t1-r5-c1",
+      "action": "核對單元、對象與50分鐘。"
+    },
+    {
+      "document": "02",
+      "table": 1,
+      "row": 2,
+      "column": 3,
+      "field": "設計者／學校",
+      "target": "src-02-t1-r2-c3",
+      "group": "map-02-1",
+      "mapping": "map-02-1-row-2",
+      "destination": "對照頁/教師備課.html#src-02-t1-r2-c3",
+      "action": "確認作者、日期及附件。"
+    },
+    {
+      "document": "02",
+      "table": 1,
+      "row": 5,
+      "column": 3,
+      "field": "版本／日期",
+      "target": "src-02-t1-r5-c3",
+      "group": "map-02-1",
+      "mapping": "map-02-1-row-2",
+      "destination": "對照頁/教師備課.html#src-02-t1-r5-c3",
+      "action": "確認作者、日期及附件。"
+    },
+    {
+      "document": "02",
+      "table": 1,
+      "row": 6,
+      "column": 1,
+      "field": "教材檔案",
+      "target": "src-02-t1-r6-c1",
+      "group": "map-02-1",
+      "mapping": "map-02-1-row-2",
+      "destination": "對照頁/教師備課.html#src-02-t1-r6-c1",
+      "action": "確認作者、日期及附件。"
+    },
+    {
+      "document": "02",
+      "table": 2,
+      "row": 2,
+      "column": 1,
+      "field": "核心問題",
+      "target": "src-02-t2-r2-c1",
+      "group": "map-02-1",
+      "mapping": "map-02-1-row-3",
+      "destination": "對照頁/教師備課.html#src-02-t2-r2-c1",
+      "action": "確認核心問題、先備與範圍。"
+    },
+    {
+      "document": "02",
+      "table": 2,
+      "row": 3,
+      "column": 1,
+      "field": "核心理解",
+      "target": "src-02-t2-r3-c1",
+      "group": "map-02-1",
+      "mapping": "map-02-1-row-3",
+      "destination": "對照頁/教師備課.html#src-02-t2-r3-c1",
+      "action": "確認核心問題、先備與範圍。"
+    },
+    {
+      "document": "02",
+      "table": 2,
+      "row": 4,
+      "column": 1,
+      "field": "學生起點",
+      "target": "src-02-t2-r4-c1",
+      "group": "map-02-1",
+      "mapping": "map-02-1-row-3",
+      "destination": "對照頁/教師備課.html#src-02-t2-r4-c1",
+      "action": "確認核心問題、先備與範圍。"
+    },
+    {
+      "document": "02",
+      "table": 2,
+      "row": 5,
+      "column": 1,
+      "field": "範圍與限制",
+      "target": "src-02-t2-r5-c1",
+      "group": "map-02-1",
+      "mapping": "map-02-1-row-3",
+      "destination": "對照頁/教師備課.html#src-02-t2-r5-c1",
+      "action": "確認核心問題、先備與範圍。"
+    },
+    {
+      "document": "02",
+      "table": 2,
+      "row": 6,
+      "column": 1,
+      "field": "學習表現",
+      "target": "src-02-t2-r6-c1",
+      "group": "map-02-1",
+      "mapping": "map-02-1-row-4",
+      "destination": "對照頁/教師備課.html#src-02-t2-r6-c1",
+      "action": "核對代碼；AI素養由計畫團隊填。"
+    },
+    {
+      "document": "02",
+      "table": 2,
+      "row": 6,
+      "column": 3,
+      "field": "學習內容",
+      "target": "src-02-t2-r6-c3",
+      "group": "map-02-1",
+      "mapping": "map-02-1-row-4",
+      "destination": "對照頁/教師備課.html#src-02-t2-r6-c3",
+      "action": "核對代碼；AI素養由計畫團隊填。"
+    },
+    {
+      "document": "02",
+      "table": 2,
+      "row": 7,
+      "column": 1,
+      "field": "AI素養與能力圖像 (此欄位由計畫團隊填寫)",
+      "target": "src-02-t2-r7-c1",
+      "group": "map-02-1",
+      "mapping": "map-02-1-row-4",
+      "destination": "對照頁/教師備課.html#src-02-t2-r7-c1",
+      "action": "核對代碼；AI素養由計畫團隊填。"
+    },
+    {
+      "document": "02",
+      "table": 3,
+      "row": 2,
+      "column": 1,
+      "field": "目標1",
+      "target": "src-02-t3-r2-c1",
+      "group": "map-02-2",
+      "mapping": "map-02-2-row-1",
+      "destination": "對照頁/教師備課.html#src-02-t3-r2-c1",
+      "action": "按目標核對題號與評量證據。"
+    },
+    {
+      "document": "02",
+      "table": 3,
+      "row": 3,
+      "column": 1,
+      "field": "目標2",
+      "target": "src-02-t3-r3-c1",
+      "group": "map-02-2",
+      "mapping": "map-02-2-row-1",
+      "destination": "對照頁/教師備課.html#src-02-t3-r3-c1",
+      "action": "按目標核對題號與評量證據。"
+    },
+    {
+      "document": "02",
+      "table": 3,
+      "row": 4,
+      "column": 1,
+      "field": "目標3",
+      "target": "src-02-t3-r4-c1",
+      "group": "map-02-2",
+      "mapping": "map-02-2-row-1",
+      "destination": "對照頁/教師備課.html#src-02-t3-r4-c1",
+      "action": "按目標核對題號與評量證據。"
+    },
+    {
+      "document": "02",
+      "table": 3,
+      "row": 5,
+      "column": 1,
+      "field": "目標4",
+      "target": "src-02-t3-r5-c1",
+      "group": "map-02-2",
+      "mapping": "map-02-2-row-1",
+      "destination": "對照頁/教師備課.html#src-02-t3-r5-c1",
+      "action": "按目標核對題號與評量證據。"
+    },
+    {
+      "document": "02",
+      "table": 5,
+      "row": 4,
+      "column": 1,
+      "field": "學習目標",
+      "target": "src-02-t5-r4-c1",
+      "group": "map-02-2",
+      "mapping": "map-02-2-row-1",
+      "destination": "對照頁/教師備課.html#src-02-t5-r4-c1",
+      "action": "按目標核對題號與評量證據。"
+    },
+    {
+      "document": "02",
+      "table": 4,
+      "row": 2,
+      "column": 1,
+      "field": "學習路徑",
+      "target": "src-02-t4-r2-c1",
+      "group": "map-02-2",
+      "mapping": "map-02-2-row-2",
+      "destination": "對照頁/教師備課.html#src-02-t4-r2-c1",
+      "action": "依Q1–Q7及課末四題安排順序。"
+    },
+    {
+      "document": "02",
+      "table": 5,
+      "row": 3,
+      "column": 1,
+      "field": "節次／名稱",
+      "target": "src-02-t5-r3-c1",
+      "group": "map-02-2",
+      "mapping": "map-02-2-row-2",
+      "destination": "對照頁/教師備課.html#src-02-t5-r3-c1",
+      "action": "依Q1–Q7及課末四題安排順序。"
+    },
+    {
+      "document": "02",
+      "table": 5,
+      "row": 3,
+      "column": 3,
+      "field": "授課時間",
+      "target": "src-02-t5-r3-c3",
+      "group": "map-02-2",
+      "mapping": "map-02-2-row-2",
+      "destination": "對照頁/教師備課.html#src-02-t5-r3-c3",
+      "action": "依Q1–Q7及課末四題安排順序。"
+    },
+    {
+      "document": "02",
+      "table": 4,
+      "row": 3,
+      "column": 1,
+      "field": "教學準備",
+      "target": "src-02-t4-r3-c1",
+      "group": "map-02-2",
+      "mapping": "map-02-2-row-3",
+      "destination": "對照頁/教師備課.html#src-02-t4-r3-c1",
+      "action": "備妥實拍、模型及無設備材料。"
+    },
+    {
+      "document": "02",
+      "table": 4,
+      "row": 4,
+      "column": 1,
+      "field": "替代方案",
+      "target": "src-02-t4-r4-c1",
+      "group": "map-02-2",
+      "mapping": "map-02-2-row-3",
+      "destination": "對照頁/教師備課.html#src-02-t4-r4-c1",
+      "action": "備妥實拍、模型及無設備材料。"
+    },
+    {
+      "document": "02",
+      "table": 5,
+      "row": 2,
+      "column": 1,
+      "field": "課程設計模式（建議）",
+      "target": "src-02-t5-r2-c1",
+      "group": "map-02-2",
+      "mapping": "map-02-2-row-4",
+      "destination": "對照頁/教師備課.html#src-02-t5-r2-c1",
+      "action": "核對教學模式、節點及反思標籤。"
+    },
+    {
+      "document": "02",
+      "table": 5,
+      "row": 5,
+      "column": 1,
+      "field": "對應知識節點",
+      "target": "src-02-t5-r5-c1",
+      "group": "map-02-2",
+      "mapping": "map-02-2-row-4",
+      "destination": "對照頁/教師備課.html#src-02-t5-r5-c1",
+      "action": "核對教學模式、節點及反思標籤。"
+    },
+    {
+      "document": "02",
+      "table": 5,
+      "row": 6,
+      "column": 1,
+      "field": "後設認知標籤",
+      "target": "src-02-t5-r6-c1",
+      "group": "map-02-2",
+      "mapping": "map-02-2-row-4",
+      "destination": "對照頁/教師備課.html#src-02-t5-r6-c1",
+      "action": "核對教學模式、節點及反思標籤。"
+    },
+    {
+      "document": "02",
+      "table": 6,
+      "row": 2,
+      "column": 1,
+      "field": "時間",
+      "target": "src-02-t6-r2-c1",
+      "group": "map-02-3",
+      "mapping": "map-02-3-row-1",
+      "destination": "對照頁/教師備課.html#src-02-t6-r2-c1",
+      "action": "依0–50分鐘掌握節奏。"
+    },
+    {
+      "document": "02",
+      "table": 6,
+      "row": 2,
+      "column": 2,
+      "field": "探究階段",
+      "target": "src-02-t6-r2-c2",
+      "group": "map-02-3",
+      "mapping": "map-02-3-row-2",
+      "destination": "對照頁/教師備課.html#src-02-t6-r2-c2",
+      "action": "逐字採用02正式名稱。"
+    },
+    {
+      "document": "02",
+      "table": 6,
+      "row": 2,
+      "column": 3,
+      "field": "學習任務",
+      "target": "src-02-t6-r2-c3",
+      "group": "map-02-3",
+      "mapping": "map-02-3-row-3",
+      "destination": "對照頁/教師備課.html#src-02-t6-r2-c3",
+      "action": "按題號開啟材料與作答。"
+    },
+    {
+      "document": "02",
+      "table": 6,
+      "row": 2,
+      "column": 4,
+      "field": "學生操作/回應指標",
+      "target": "src-02-t6-r2-c4",
+      "group": "map-02-3",
+      "mapping": "map-02-3-row-4",
+      "destination": "對照頁/教師備課.html#src-02-t6-r2-c4",
+      "action": "依紀錄判讀學習表現。"
+    },
+    {
+      "document": "02",
+      "table": 6,
+      "row": 2,
+      "column": 5,
+      "field": "教材／備註",
+      "target": "src-02-t6-r2-c5",
+      "group": "map-02-3",
+      "mapping": "map-02-3-row-5",
+      "destination": "對照頁/教師備課.html#src-02-t6-r2-c5",
+      "action": "核對本環節要用的材料。"
+    },
+    {
+      "document": "02",
+      "table": 7,
+      "row": 2,
+      "column": 1,
+      "field": "學習困難",
+      "target": "src-02-t7-r2-c1",
+      "group": "map-02-4",
+      "mapping": "map-02-4-row-1",
+      "destination": "對照頁/教師備課.html#src-02-t7-r2-c1",
+      "action": "按困難回到Q4或Q5。"
+    },
+    {
+      "document": "02",
+      "table": 7,
+      "row": 2,
+      "column": 2,
+      "field": "回看階段",
+      "target": "src-02-t7-r2-c2",
+      "group": "map-02-4",
+      "mapping": "map-02-4-row-1",
+      "destination": "對照頁/教師備課.html#src-02-t7-r2-c2",
+      "action": "按困難回到Q4或Q5。"
+    },
+    {
+      "document": "02",
+      "table": 8,
+      "row": 2,
+      "column": 1,
+      "field": "評量時機",
+      "target": "src-02-t8-r2-c1",
+      "group": "map-02-4",
+      "mapping": "map-02-4-row-2",
+      "destination": "對照頁/教師備課.html#src-02-t8-r2-c1",
+      "action": "核對時機、題目與判斷標準。"
+    },
+    {
+      "document": "02",
+      "table": 8,
+      "row": 2,
+      "column": 2,
+      "field": "學生任務／題目",
+      "target": "src-02-t8-r2-c2",
+      "group": "map-02-4",
+      "mapping": "map-02-4-row-2",
+      "destination": "對照頁/教師備課.html#src-02-t8-r2-c2",
+      "action": "核對時機、題目與判斷標準。"
+    },
+    {
+      "document": "02",
+      "table": 8,
+      "row": 2,
+      "column": 3,
+      "field": "判斷標準",
+      "target": "src-02-t8-r2-c3",
+      "group": "map-02-4",
+      "mapping": "map-02-4-row-2",
+      "destination": "對照頁/教師備課.html#src-02-t8-r2-c3",
+      "action": "核對時機、題目與判斷標準。"
+    },
+    {
+      "document": "02",
+      "table": 8,
+      "row": 2,
+      "column": 4,
+      "field": "記錄位置",
+      "target": "src-02-t8-r2-c4",
+      "group": "map-02-4",
+      "mapping": "map-02-4-row-2",
+      "destination": "對照頁/教師備課.html#src-02-t8-r2-c4",
+      "action": "核對時機、題目與判斷標準。"
+    },
+    {
+      "document": "02",
+      "table": 8,
+      "row": 7,
+      "column": 1,
+      "field": "學習記錄",
+      "target": "src-02-t8-r7-c1",
+      "group": "map-02-4",
+      "mapping": "map-02-4-row-3",
+      "destination": "對照頁/課堂預覽/library/lesson-2/student.html#page=start",
+      "action": "本機保存，再下載紀錄。"
+    },
+    {
+      "document": "02",
+      "table": 9,
+      "row": 2,
+      "column": 1,
+      "field": "序",
+      "target": "src-02-t9-r2-c1",
+      "group": "map-02-5",
+      "mapping": "map-02-5-row-1",
+      "destination": "對照頁/教師備課.html#src-02-t9-r2-c1",
+      "action": "依檔名、用途及來源找附件。"
+    },
+    {
+      "document": "02",
+      "table": 9,
+      "row": 2,
+      "column": 2,
+      "field": "附件／素材名稱",
+      "target": "src-02-t9-r2-c2",
+      "group": "map-02-5",
+      "mapping": "map-02-5-row-1",
+      "destination": "對照頁/教師備課.html#src-02-t9-r2-c2",
+      "action": "依檔名、用途及來源找附件。"
+    },
+    {
+      "document": "02",
+      "table": 9,
+      "row": 2,
+      "column": 3,
+      "field": "用途／使用位置",
+      "target": "src-02-t9-r2-c3",
+      "group": "map-02-5",
+      "mapping": "map-02-5-row-1",
+      "destination": "對照頁/教師備課.html#src-02-t9-r2-c3",
+      "action": "依檔名、用途及來源找附件。"
+    },
+    {
+      "document": "02",
+      "table": 9,
+      "row": 2,
+      "column": 4,
+      "field": "作者／來源授權",
+      "target": "src-02-t9-r2-c4",
+      "group": "map-02-5",
+      "mapping": "map-02-5-row-1",
+      "destination": "對照頁/教師備課.html#src-02-t9-r2-c4",
+      "action": "依檔名、用途及來源找附件。"
+    },
+    {
+      "document": "02",
+      "table": 9,
+      "row": 2,
+      "column": 5,
+      "field": "檔名／位置",
+      "target": "src-02-t9-r2-c5",
+      "group": "map-02-5",
+      "mapping": "map-02-5-row-1",
+      "destination": "對照頁/教師備課.html#src-02-t9-r2-c5",
+      "action": "依檔名、用途及來源找附件。"
+    },
+    {
+      "document": "02",
+      "table": 10,
+      "row": 2,
+      "column": 2,
+      "field": "自主學習內容",
+      "target": "src-02-t10-r2-c2",
+      "group": "map-02-5",
+      "mapping": "map-02-5-row-2",
+      "destination": "對照頁/教師備課.html#src-02-t10-r2-c2",
+      "action": "課後再進行繞射與薄膜比較。"
+    },
+    {
+      "document": "02",
+      "table": 10,
+      "row": 3,
+      "column": 2,
+      "field": "自主學習教師指引",
+      "target": "src-02-t10-r3-c2",
+      "group": "map-02-5",
+      "mapping": "map-02-5-row-2",
+      "destination": "對照頁/教師備課.html#src-02-t10-r3-c2",
+      "action": "課後再進行繞射與薄膜比較。"
+    },
+    {
+      "document": "03",
+      "table": 1,
+      "row": 2,
+      "column": 1,
+      "field": "單元名稱",
+      "target": "src-03-t1-r2-c1",
+      "group": "map-03-1",
+      "mapping": "map-03-1-row-1",
+      "destination": "對照頁/教師備課.html#src-03-t1-r2-c1",
+      "action": "核對對象、時間與作者。"
+    },
+    {
+      "document": "03",
+      "table": 1,
+      "row": 3,
+      "column": 1,
+      "field": "適用對象",
+      "target": "src-03-t1-r3-c1",
+      "group": "map-03-1",
+      "mapping": "map-03-1-row-1",
+      "destination": "對照頁/教師備課.html#src-03-t1-r3-c1",
+      "action": "核對對象、時間與作者。"
+    },
+    {
+      "document": "03",
+      "table": 1,
+      "row": 4,
+      "column": 1,
+      "field": "節數／時間",
+      "target": "src-03-t1-r4-c1",
+      "group": "map-03-1",
+      "mapping": "map-03-1-row-1",
+      "destination": "對照頁/教師備課.html#src-03-t1-r4-c1",
+      "action": "核對對象、時間與作者。"
+    },
+    {
+      "document": "03",
+      "table": 1,
+      "row": 5,
+      "column": 1,
+      "field": "設計者／學校",
+      "target": "src-03-t1-r5-c1",
+      "group": "map-03-1",
+      "mapping": "map-03-1-row-1",
+      "destination": "對照頁/教師備課.html#src-03-t1-r5-c1",
+      "action": "核對對象、時間與作者。"
+    },
+    {
+      "document": "03",
+      "table": 1,
+      "row": 6,
+      "column": 1,
+      "field": "對應知識節點",
+      "target": "src-03-t1-r6-c1",
+      "group": "map-03-1",
+      "mapping": "map-03-1-row-2",
+      "destination": "對照頁/教師備課.html#src-03-t1-r6-c1",
+      "action": "對回01內容及02學習目標。"
+    },
+    {
+      "document": "03",
+      "table": 1,
+      "row": 7,
+      "column": 1,
+      "field": "學習目標",
+      "target": "src-03-t1-r7-c1",
+      "group": "map-03-1",
+      "mapping": "map-03-1-row-2",
+      "destination": "對照頁/教師備課.html#src-03-t1-r7-c1",
+      "action": "對回01內容及02學習目標。"
+    },
+    {
+      "document": "03",
+      "table": 2,
+      "row": 2,
+      "column": 1,
+      "field": "時間",
+      "target": "src-03-t2-r2-c1",
+      "group": "map-03-1",
+      "mapping": "map-03-1-row-3",
+      "destination": "對照頁/教師備課.html#src-03-t2-r2-c1",
+      "action": "依02正式階段與題號安排。"
+    },
+    {
+      "document": "03",
+      "table": 2,
+      "row": 2,
+      "column": 2,
+      "field": "探究階段",
+      "target": "src-03-t2-r2-c2",
+      "group": "map-03-1",
+      "mapping": "map-03-1-row-3",
+      "destination": "對照頁/教師備課.html#src-03-t2-r2-c2",
+      "action": "依02正式階段與題號安排。"
+    },
+    {
+      "document": "03",
+      "table": 2,
+      "row": 2,
+      "column": 3,
+      "field": "學習任務",
+      "target": "src-03-t2-r2-c3",
+      "group": "map-03-1",
+      "mapping": "map-03-1-row-3",
+      "destination": "對照頁/教師備課.html#src-03-t2-r2-c3",
+      "action": "依02正式階段與題號安排。"
+    },
+    {
+      "document": "03",
+      "table": 3,
+      "row": 2,
+      "column": 1,
+      "field": "活動名稱",
+      "target": "src-03-t3-r2-c1",
+      "group": "map-03-2",
+      "mapping": "map-03-2-row-1",
+      "destination": "對照頁/教師備課.html#src-03-t3-r2-c1",
+      "action": "核對紙本、數位及AI用途。"
+    },
+    {
+      "document": "03",
+      "table": 3,
+      "row": 3,
+      "column": 1,
+      "field": "學習型態與呈現",
+      "target": "src-03-t3-r3-c1",
+      "group": "map-03-2",
+      "mapping": "map-03-2-row-1",
+      "destination": "對照頁/教師備課.html#src-03-t3-r3-c1",
+      "action": "核對紙本、數位及AI用途。"
+    },
+    {
+      "document": "03",
+      "table": 3,
+      "row": 4,
+      "column": 1,
+      "field": "使用材料與操作",
+      "target": "src-03-t3-r4-c1",
+      "group": "map-03-2",
+      "mapping": "map-03-2-row-2",
+      "destination": "對照頁/課堂預覽/library/lesson-2/student.html#page=observation-record",
+      "action": "依題號取材料，再保留作答。"
+    },
+    {
+      "document": "03",
+      "table": 3,
+      "row": 5,
+      "column": 1,
+      "field": "題目與作答區",
+      "target": "src-03-t3-r5-c1",
+      "group": "map-03-2",
+      "mapping": "map-03-2-row-2",
+      "destination": "對照頁/課堂預覽/library/lesson-2/student.html#page=observation-record",
+      "action": "依題號取材料，再保留作答。"
+    },
+    {
+      "document": "03",
+      "table": 3,
+      "row": 7,
+      "column": 1,
+      "field": "成果繳交與附件",
+      "target": "src-03-t3-r7-c1",
+      "group": "map-03-2",
+      "mapping": "map-03-2-row-3",
+      "destination": "對照頁/教師備課.html#src-03-t3-r7-c1",
+      "action": "學生交08；數位紀錄另下載。"
+    },
+    {
+      "document": "03",
+      "table": 3,
+      "row": 6,
+      "column": 1,
+      "field": "教師專用參考答案與判讀",
+      "target": "src-03-t3-r6-c1",
+      "group": "map-03-3",
+      "mapping": "map-03-3-row-1",
+      "destination": "對照頁/教師備課.html#src-03-t3-r6-c1",
+      "action": "依題號判讀；先保留學生原答。"
+    },
+    {
+      "document": "03",
+      "table": 3,
+      "row": 8,
+      "column": 1,
+      "field": "教師專用常見錯誤與引導",
+      "target": "src-03-t3-r8-c1",
+      "group": "map-03-3",
+      "mapping": "map-03-3-row-2",
+      "destination": "對照頁/教師備課.html#src-03-t3-r8-c1",
+      "action": "按困難選追問與回看材料。"
+    },
+    {
+      "document": "04",
+      "table": 1,
+      "row": 1,
+      "column": 1,
+      "field": "閱讀主題",
+      "target": "src-04-t1-r1-c1",
+      "group": "map-04-1",
+      "mapping": "map-04-1-row-1",
+      "destination": "對照頁/04_最新延伸閱讀.html#reading-1",
+      "action": "選擇閱讀主題。"
+    },
+    {
+      "document": "04",
+      "table": 2,
+      "row": 1,
+      "column": 1,
+      "field": "閱讀主題",
+      "target": "src-04-t2-r1-c1",
+      "group": "map-04-1",
+      "mapping": "map-04-1-row-1",
+      "destination": "對照頁/04_最新延伸閱讀.html#reading-2",
+      "action": "選擇閱讀主題。"
+    },
+    {
+      "document": "04",
+      "table": 3,
+      "row": 1,
+      "column": 1,
+      "field": "閱讀主題",
+      "target": "src-04-t3-r1-c1",
+      "group": "map-04-1",
+      "mapping": "map-04-1-row-1",
+      "destination": "對照頁/04_最新延伸閱讀.html#reading-3",
+      "action": "選擇閱讀主題。"
+    },
+    {
+      "document": "04",
+      "table": 4,
+      "row": 1,
+      "column": 1,
+      "field": "閱讀主題",
+      "target": "src-04-t4-r1-c1",
+      "group": "map-04-1",
+      "mapping": "map-04-1-row-1",
+      "destination": "對照頁/04_最新延伸閱讀.html#reading-4",
+      "action": "選擇閱讀主題。"
+    },
+    {
+      "document": "04",
+      "table": 5,
+      "row": 1,
+      "column": 1,
+      "field": "閱讀主題",
+      "target": "src-04-t5-r1-c1",
+      "group": "map-04-1",
+      "mapping": "map-04-1-row-1",
+      "destination": "對照頁/04_最新延伸閱讀.html#reading-5",
+      "action": "選擇閱讀主題。"
+    },
+    {
+      "document": "04",
+      "table": 1,
+      "row": 2,
+      "column": 1,
+      "field": "原文出處",
+      "target": "src-04-t1-r2-c1",
+      "group": "map-04-1",
+      "mapping": "map-04-1-row-2",
+      "destination": "對照頁/04_最新延伸閱讀.html#reading-1",
+      "action": "核對作者與出處。"
+    },
+    {
+      "document": "04",
+      "table": 2,
+      "row": 2,
+      "column": 1,
+      "field": "原文出處",
+      "target": "src-04-t2-r2-c1",
+      "group": "map-04-1",
+      "mapping": "map-04-1-row-2",
+      "destination": "對照頁/04_最新延伸閱讀.html#reading-2",
+      "action": "核對作者與出處。"
+    },
+    {
+      "document": "04",
+      "table": 3,
+      "row": 2,
+      "column": 1,
+      "field": "原文出處",
+      "target": "src-04-t3-r2-c1",
+      "group": "map-04-1",
+      "mapping": "map-04-1-row-2",
+      "destination": "對照頁/04_最新延伸閱讀.html#reading-3",
+      "action": "核對作者與出處。"
+    },
+    {
+      "document": "04",
+      "table": 4,
+      "row": 2,
+      "column": 1,
+      "field": "原文出處",
+      "target": "src-04-t4-r2-c1",
+      "group": "map-04-1",
+      "mapping": "map-04-1-row-2",
+      "destination": "對照頁/04_最新延伸閱讀.html#reading-4",
+      "action": "核對作者與出處。"
+    },
+    {
+      "document": "04",
+      "table": 5,
+      "row": 2,
+      "column": 1,
+      "field": "原文出處",
+      "target": "src-04-t5-r2-c1",
+      "group": "map-04-1",
+      "mapping": "map-04-1-row-2",
+      "destination": "對照頁/04_最新延伸閱讀.html#reading-5",
+      "action": "核對作者與出處。"
+    },
+    {
+      "document": "04",
+      "table": 1,
+      "row": 3,
+      "column": 1,
+      "field": "原文網址",
+      "target": "src-04-t1-r3-c1",
+      "group": "map-04-1",
+      "mapping": "map-04-1-row-3",
+      "destination": "對照頁/04_最新延伸閱讀.html#reading-1",
+      "action": "按連結回查原資料。"
+    },
+    {
+      "document": "04",
+      "table": 2,
+      "row": 3,
+      "column": 1,
+      "field": "原文網址",
+      "target": "src-04-t2-r3-c1",
+      "group": "map-04-1",
+      "mapping": "map-04-1-row-3",
+      "destination": "對照頁/04_最新延伸閱讀.html#reading-2",
+      "action": "按連結回查原資料。"
+    },
+    {
+      "document": "04",
+      "table": 3,
+      "row": 3,
+      "column": 1,
+      "field": "原文網址",
+      "target": "src-04-t3-r3-c1",
+      "group": "map-04-1",
+      "mapping": "map-04-1-row-3",
+      "destination": "對照頁/04_最新延伸閱讀.html#reading-3",
+      "action": "按連結回查原資料。"
+    },
+    {
+      "document": "04",
+      "table": 4,
+      "row": 3,
+      "column": 1,
+      "field": "原文網址",
+      "target": "src-04-t4-r3-c1",
+      "group": "map-04-1",
+      "mapping": "map-04-1-row-3",
+      "destination": "對照頁/04_最新延伸閱讀.html#reading-4",
+      "action": "按連結回查原資料。"
+    },
+    {
+      "document": "04",
+      "table": 5,
+      "row": 3,
+      "column": 1,
+      "field": "原文網址",
+      "target": "src-04-t5-r3-c1",
+      "group": "map-04-1",
+      "mapping": "map-04-1-row-3",
+      "destination": "對照頁/04_最新延伸閱讀.html#reading-5",
+      "action": "按連結回查原資料。"
+    },
+    {
+      "document": "04",
+      "table": 1,
+      "row": 4,
+      "column": 1,
+      "field": "改寫後閱讀內文",
+      "target": "src-04-t1-r4-c1",
+      "group": "map-04-2",
+      "mapping": "map-04-2-row-1",
+      "destination": "對照頁/04_最新延伸閱讀.html#reading-1",
+      "action": "閱讀情境、概念與公式。"
+    },
+    {
+      "document": "04",
+      "table": 2,
+      "row": 4,
+      "column": 1,
+      "field": "改寫後閱讀內文",
+      "target": "src-04-t2-r4-c1",
+      "group": "map-04-2",
+      "mapping": "map-04-2-row-1",
+      "destination": "對照頁/04_最新延伸閱讀.html#reading-2",
+      "action": "閱讀情境、概念與公式。"
+    },
+    {
+      "document": "04",
+      "table": 3,
+      "row": 4,
+      "column": 1,
+      "field": "改寫後閱讀內文",
+      "target": "src-04-t3-r4-c1",
+      "group": "map-04-2",
+      "mapping": "map-04-2-row-1",
+      "destination": "對照頁/04_最新延伸閱讀.html#reading-3",
+      "action": "閱讀情境、概念與公式。"
+    },
+    {
+      "document": "04",
+      "table": 4,
+      "row": 4,
+      "column": 1,
+      "field": "改寫後閱讀內文",
+      "target": "src-04-t4-r4-c1",
+      "group": "map-04-2",
+      "mapping": "map-04-2-row-1",
+      "destination": "對照頁/04_最新延伸閱讀.html#reading-4",
+      "action": "閱讀情境、概念與公式。"
+    },
+    {
+      "document": "04",
+      "table": 5,
+      "row": 4,
+      "column": 1,
+      "field": "改寫後閱讀內文",
+      "target": "src-04-t5-r4-c1",
+      "group": "map-04-2",
+      "mapping": "map-04-2-row-1",
+      "destination": "對照頁/04_最新延伸閱讀.html#reading-5",
+      "action": "閱讀情境、概念與公式。"
+    },
+    {
+      "document": "04",
+      "table": 1,
+      "row": 8,
+      "column": 1,
+      "field": "圖片",
+      "target": "src-04-t1-r8-c1",
+      "group": "map-04-2",
+      "mapping": "map-04-2-row-2",
+      "destination": "對照頁/04_最新延伸閱讀.html#reading-1",
+      "action": "核對圖意、來源及AI製圖標示。"
+    },
+    {
+      "document": "04",
+      "table": 1,
+      "row": 8,
+      "column": 1,
+      "field": "圖說",
+      "target": "src-04-t1-r8-c1",
+      "group": "map-04-2",
+      "mapping": "map-04-2-row-2",
+      "destination": "對照頁/04_最新延伸閱讀.html#reading-1",
+      "action": "核對圖意、來源及AI製圖標示。"
+    },
+    {
+      "document": "04",
+      "table": 1,
+      "row": 8,
+      "column": 1,
+      "field": "圖意改繪參考",
+      "target": "src-04-t1-r8-c1",
+      "group": "map-04-2",
+      "mapping": "map-04-2-row-2",
+      "destination": "對照頁/04_最新延伸閱讀.html#reading-1",
+      "action": "核對圖意、來源及AI製圖標示。"
+    },
+    {
+      "document": "04",
+      "table": 1,
+      "row": 8,
+      "column": 1,
+      "field": "製圖方式",
+      "target": "src-04-t1-r8-c1",
+      "group": "map-04-2",
+      "mapping": "map-04-2-row-2",
+      "destination": "對照頁/04_最新延伸閱讀.html#reading-1",
+      "action": "核對圖意、來源及AI製圖標示。"
+    },
+    {
+      "document": "04",
+      "table": 2,
+      "row": 8,
+      "column": 1,
+      "field": "圖片",
+      "target": "src-04-t2-r8-c1",
+      "group": "map-04-2",
+      "mapping": "map-04-2-row-2",
+      "destination": "對照頁/04_最新延伸閱讀.html#reading-2",
+      "action": "核對圖意、來源及AI製圖標示。"
+    },
+    {
+      "document": "04",
+      "table": 2,
+      "row": 8,
+      "column": 1,
+      "field": "圖說",
+      "target": "src-04-t2-r8-c1",
+      "group": "map-04-2",
+      "mapping": "map-04-2-row-2",
+      "destination": "對照頁/04_最新延伸閱讀.html#reading-2",
+      "action": "核對圖意、來源及AI製圖標示。"
+    },
+    {
+      "document": "04",
+      "table": 2,
+      "row": 8,
+      "column": 1,
+      "field": "圖意改繪參考",
+      "target": "src-04-t2-r8-c1",
+      "group": "map-04-2",
+      "mapping": "map-04-2-row-2",
+      "destination": "對照頁/04_最新延伸閱讀.html#reading-2",
+      "action": "核對圖意、來源及AI製圖標示。"
+    },
+    {
+      "document": "04",
+      "table": 2,
+      "row": 8,
+      "column": 1,
+      "field": "製圖方式",
+      "target": "src-04-t2-r8-c1",
+      "group": "map-04-2",
+      "mapping": "map-04-2-row-2",
+      "destination": "對照頁/04_最新延伸閱讀.html#reading-2",
+      "action": "核對圖意、來源及AI製圖標示。"
+    },
+    {
+      "document": "04",
+      "table": 3,
+      "row": 8,
+      "column": 1,
+      "field": "圖片",
+      "target": "src-04-t3-r8-c1",
+      "group": "map-04-2",
+      "mapping": "map-04-2-row-2",
+      "destination": "對照頁/04_最新延伸閱讀.html#reading-3",
+      "action": "核對圖意、來源及AI製圖標示。"
+    },
+    {
+      "document": "04",
+      "table": 3,
+      "row": 8,
+      "column": 1,
+      "field": "圖說",
+      "target": "src-04-t3-r8-c1",
+      "group": "map-04-2",
+      "mapping": "map-04-2-row-2",
+      "destination": "對照頁/04_最新延伸閱讀.html#reading-3",
+      "action": "核對圖意、來源及AI製圖標示。"
+    },
+    {
+      "document": "04",
+      "table": 3,
+      "row": 8,
+      "column": 1,
+      "field": "圖意改繪參考",
+      "target": "src-04-t3-r8-c1",
+      "group": "map-04-2",
+      "mapping": "map-04-2-row-2",
+      "destination": "對照頁/04_最新延伸閱讀.html#reading-3",
+      "action": "核對圖意、來源及AI製圖標示。"
+    },
+    {
+      "document": "04",
+      "table": 3,
+      "row": 8,
+      "column": 1,
+      "field": "製圖方式",
+      "target": "src-04-t3-r8-c1",
+      "group": "map-04-2",
+      "mapping": "map-04-2-row-2",
+      "destination": "對照頁/04_最新延伸閱讀.html#reading-3",
+      "action": "核對圖意、來源及AI製圖標示。"
+    },
+    {
+      "document": "04",
+      "table": 4,
+      "row": 8,
+      "column": 1,
+      "field": "圖片",
+      "target": "src-04-t4-r8-c1",
+      "group": "map-04-2",
+      "mapping": "map-04-2-row-2",
+      "destination": "對照頁/04_最新延伸閱讀.html#reading-4",
+      "action": "核對圖意、來源及AI製圖標示。"
+    },
+    {
+      "document": "04",
+      "table": 4,
+      "row": 8,
+      "column": 1,
+      "field": "圖說",
+      "target": "src-04-t4-r8-c1",
+      "group": "map-04-2",
+      "mapping": "map-04-2-row-2",
+      "destination": "對照頁/04_最新延伸閱讀.html#reading-4",
+      "action": "核對圖意、來源及AI製圖標示。"
+    },
+    {
+      "document": "04",
+      "table": 4,
+      "row": 8,
+      "column": 1,
+      "field": "圖意改繪參考",
+      "target": "src-04-t4-r8-c1",
+      "group": "map-04-2",
+      "mapping": "map-04-2-row-2",
+      "destination": "對照頁/04_最新延伸閱讀.html#reading-4",
+      "action": "核對圖意、來源及AI製圖標示。"
+    },
+    {
+      "document": "04",
+      "table": 4,
+      "row": 8,
+      "column": 1,
+      "field": "製圖方式",
+      "target": "src-04-t4-r8-c1",
+      "group": "map-04-2",
+      "mapping": "map-04-2-row-2",
+      "destination": "對照頁/04_最新延伸閱讀.html#reading-4",
+      "action": "核對圖意、來源及AI製圖標示。"
+    },
+    {
+      "document": "04",
+      "table": 5,
+      "row": 8,
+      "column": 1,
+      "field": "圖片",
+      "target": "src-04-t5-r8-c1",
+      "group": "map-04-2",
+      "mapping": "map-04-2-row-2",
+      "destination": "對照頁/04_最新延伸閱讀.html#reading-5",
+      "action": "核對圖意、來源及AI製圖標示。"
+    },
+    {
+      "document": "04",
+      "table": 5,
+      "row": 8,
+      "column": 1,
+      "field": "圖說",
+      "target": "src-04-t5-r8-c1",
+      "group": "map-04-2",
+      "mapping": "map-04-2-row-2",
+      "destination": "對照頁/04_最新延伸閱讀.html#reading-5",
+      "action": "核對圖意、來源及AI製圖標示。"
+    },
+    {
+      "document": "04",
+      "table": 5,
+      "row": 8,
+      "column": 1,
+      "field": "圖意改繪參考",
+      "target": "src-04-t5-r8-c1",
+      "group": "map-04-2",
+      "mapping": "map-04-2-row-2",
+      "destination": "對照頁/04_最新延伸閱讀.html#reading-5",
+      "action": "核對圖意、來源及AI製圖標示。"
+    },
+    {
+      "document": "04",
+      "table": 5,
+      "row": 8,
+      "column": 1,
+      "field": "製圖方式",
+      "target": "src-04-t5-r8-c1",
+      "group": "map-04-2",
+      "mapping": "map-04-2-row-2",
+      "destination": "對照頁/04_最新延伸閱讀.html#reading-5",
+      "action": "核對圖意、來源及AI製圖標示。"
+    },
+    {
+      "document": "05",
+      "table": 1,
+      "row": 2,
+      "column": 1,
+      "field": "領域與科目",
+      "target": "src-05-t1-r2-c1",
+      "group": "map-05-1",
+      "mapping": "map-05-1-row-1",
+      "destination": "對照頁/教師備課.html#src-05-t1-r2-c1",
+      "action": "核對四題單選、每題1分。"
+    },
+    {
+      "document": "05",
+      "table": 1,
+      "row": 3,
+      "column": 1,
+      "field": "年級與節數",
+      "target": "src-05-t1-r3-c1",
+      "group": "map-05-1",
+      "mapping": "map-05-1-row-1",
+      "destination": "對照頁/教師備課.html#src-05-t1-r3-c1",
+      "action": "核對四題單選、每題1分。"
+    },
+    {
+      "document": "05",
+      "table": 1,
+      "row": 4,
+      "column": 1,
+      "field": "主要學習目標",
+      "target": "src-05-t1-r4-c1",
+      "group": "map-05-1",
+      "mapping": "map-05-1-row-1",
+      "destination": "對照頁/教師備課.html#src-05-t1-r4-c1",
+      "action": "核對四題單選、每題1分。"
+    },
+    {
+      "document": "05",
+      "table": 1,
+      "row": 5,
+      "column": 1,
+      "field": "評量類型",
+      "target": "src-05-t1-r5-c1",
+      "group": "map-05-1",
+      "mapping": "map-05-1-row-1",
+      "destination": "對照頁/教師備課.html#src-05-t1-r5-c1",
+      "action": "核對四題單選、每題1分。"
+    },
+    {
+      "document": "05",
+      "table": 1,
+      "row": 6,
+      "column": 1,
+      "field": "評量附件",
+      "target": "src-05-t1-r6-c1",
+      "group": "map-05-1",
+      "mapping": "map-05-1-row-1",
+      "destination": "對照頁/教師備課.html#src-05-t1-r6-c1",
+      "action": "核對四題單選、每題1分。"
+    },
+    {
+      "document": "05",
+      "table": 2,
+      "row": 2,
+      "column": 1,
+      "field": "主要功能",
+      "target": "src-05-t2-r2-c1",
+      "group": "map-05-1",
+      "mapping": "map-05-1-row-2",
+      "destination": "對照頁/課堂預覽/library/lesson-2/student.html#page=quiz-1",
+      "action": "Q7之後獨立作答。"
+    },
+    {
+      "document": "05",
+      "table": 2,
+      "row": 3,
+      "column": 1,
+      "field": "使用階段",
+      "target": "src-05-t2-r3-c1",
+      "group": "map-05-1",
+      "mapping": "map-05-1-row-2",
+      "destination": "對照頁/課堂預覽/library/lesson-2/student.html#page=quiz-1",
+      "action": "Q7之後獨立作答。"
+    },
+    {
+      "document": "05",
+      "table": 3,
+      "row": 2,
+      "column": 1,
+      "field": "節次與階段",
+      "target": "src-05-t3-r2-c1",
+      "group": "map-05-1",
+      "mapping": "map-05-1-row-2",
+      "destination": "對照頁/課堂預覽/library/lesson-2/student.html#page=quiz-1",
+      "action": "Q7之後獨立作答。"
+    },
+    {
+      "document": "05",
+      "table": 3,
+      "row": 2,
+      "column": 2,
+      "field": "主要功能",
+      "target": "src-05-t3-r2-c2",
+      "group": "map-05-1",
+      "mapping": "map-05-1-row-2",
+      "destination": "對照頁/課堂預覽/library/lesson-2/student.html#page=quiz-1",
+      "action": "Q7之後獨立作答。"
+    },
+    {
+      "document": "05",
+      "table": 2,
+      "row": 2,
+      "column": 1,
+      "field": "主要功能",
+      "target": "src-05-t2-r2-c1",
+      "group": "map-05-1",
+      "mapping": "map-05-1-row-3",
+      "destination": "對照頁/教師備課.html#src-05-t2-r2-c1",
+      "action": "第1、2題檢核；第3、4題診斷。"
+    },
+    {
+      "document": "05",
+      "table": 3,
+      "row": 2,
+      "column": 2,
+      "field": "主要功能",
+      "target": "src-05-t3-r2-c2",
+      "group": "map-05-1",
+      "mapping": "map-05-1-row-3",
+      "destination": "對照頁/教師備課.html#src-05-t3-r2-c2",
+      "action": "第1、2題檢核；第3、4題診斷。"
+    },
+    {
+      "document": "05",
+      "table": 4,
+      "row": 1,
+      "column": 1,
+      "field": "學習目標",
+      "target": "src-05-t4-r1-c1",
+      "group": "map-05-2",
+      "mapping": "map-05-2-row-1",
+      "destination": "對照頁/教師備課.html#src-05-t4-r1-c1",
+      "action": "核對目標與核心概念。"
+    },
+    {
+      "document": "05",
+      "table": 4,
+      "row": 2,
+      "column": 1,
+      "field": "知識節點與核心概念",
+      "target": "src-05-t4-r2-c1",
+      "group": "map-05-2",
+      "mapping": "map-05-2-row-1",
+      "destination": "對照頁/教師備課.html#src-05-t4-r2-c1",
+      "action": "核對目標與核心概念。"
+    },
+    {
+      "document": "05",
+      "table": 5,
+      "row": 2,
+      "column": 1,
+      "field": "節次與階段",
+      "target": "src-05-t5-r2-c1",
+      "group": "map-05-2",
+      "mapping": "map-05-2-row-1",
+      "destination": "對照頁/教師備課.html#src-05-t5-r2-c1",
+      "action": "核對目標與核心概念。"
+    },
+    {
+      "document": "05",
+      "table": 5,
+      "row": 2,
+      "column": 2,
+      "field": "主要功能",
+      "target": "src-05-t5-r2-c2",
+      "group": "map-05-2",
+      "mapping": "map-05-2-row-1",
+      "destination": "對照頁/教師備課.html#src-05-t5-r2-c2",
+      "action": "核對目標與核心概念。"
+    },
+    {
+      "document": "05",
+      "table": 5,
+      "row": 4,
+      "column": 1,
+      "field": "學習目標",
+      "target": "src-05-t5-r4-c1",
+      "group": "map-05-2",
+      "mapping": "map-05-2-row-1",
+      "destination": "對照頁/教師備課.html#src-05-t5-r4-c1",
+      "action": "核對目標與核心概念。"
+    },
+    {
+      "document": "05",
+      "table": 5,
+      "row": 5,
+      "column": 1,
+      "field": "知識節點與核心概念",
+      "target": "src-05-t5-r5-c1",
+      "group": "map-05-2",
+      "mapping": "map-05-2-row-1",
+      "destination": "對照頁/教師備課.html#src-05-t5-r5-c1",
+      "action": "核對目標與核心概念。"
+    },
+    {
+      "document": "05",
+      "table": 6,
+      "row": 2,
+      "column": 1,
+      "field": "節次與階段",
+      "target": "src-05-t6-r2-c1",
+      "group": "map-05-2",
+      "mapping": "map-05-2-row-1",
+      "destination": "對照頁/教師備課.html#src-05-t6-r2-c1",
+      "action": "核對目標與核心概念。"
+    },
+    {
+      "document": "05",
+      "table": 6,
+      "row": 2,
+      "column": 2,
+      "field": "主要功能",
+      "target": "src-05-t6-r2-c2",
+      "group": "map-05-2",
+      "mapping": "map-05-2-row-1",
+      "destination": "對照頁/教師備課.html#src-05-t6-r2-c2",
+      "action": "核對目標與核心概念。"
+    },
+    {
+      "document": "05",
+      "table": 6,
+      "row": 4,
+      "column": 1,
+      "field": "學習目標",
+      "target": "src-05-t6-r4-c1",
+      "group": "map-05-2",
+      "mapping": "map-05-2-row-1",
+      "destination": "對照頁/教師備課.html#src-05-t6-r4-c1",
+      "action": "核對目標與核心概念。"
+    },
+    {
+      "document": "05",
+      "table": 6,
+      "row": 5,
+      "column": 1,
+      "field": "知識節點與核心概念",
+      "target": "src-05-t6-r5-c1",
+      "group": "map-05-2",
+      "mapping": "map-05-2-row-1",
+      "destination": "對照頁/教師備課.html#src-05-t6-r5-c1",
+      "action": "核對目標與核心概念。"
+    },
+    {
+      "document": "05",
+      "table": 7,
+      "row": 2,
+      "column": 1,
+      "field": "節次與階段",
+      "target": "src-05-t7-r2-c1",
+      "group": "map-05-2",
+      "mapping": "map-05-2-row-1",
+      "destination": "對照頁/教師備課.html#src-05-t7-r2-c1",
+      "action": "核對目標與核心概念。"
+    },
+    {
+      "document": "05",
+      "table": 7,
+      "row": 2,
+      "column": 2,
+      "field": "主要功能",
+      "target": "src-05-t7-r2-c2",
+      "group": "map-05-2",
+      "mapping": "map-05-2-row-1",
+      "destination": "對照頁/教師備課.html#src-05-t7-r2-c2",
+      "action": "核對目標與核心概念。"
+    },
+    {
+      "document": "05",
+      "table": 7,
+      "row": 4,
+      "column": 1,
+      "field": "學習目標",
+      "target": "src-05-t7-r4-c1",
+      "group": "map-05-2",
+      "mapping": "map-05-2-row-1",
+      "destination": "對照頁/教師備課.html#src-05-t7-r4-c1",
+      "action": "核對目標與核心概念。"
+    },
+    {
+      "document": "05",
+      "table": 7,
+      "row": 5,
+      "column": 1,
+      "field": "知識節點與核心概念",
+      "target": "src-05-t7-r5-c1",
+      "group": "map-05-2",
+      "mapping": "map-05-2-row-1",
+      "destination": "對照頁/教師備課.html#src-05-t7-r5-c1",
+      "action": "核對目標與核心概念。"
+    },
+    {
+      "document": "05",
+      "table": 4,
+      "row": 3,
+      "column": 1,
+      "field": "核心問題",
+      "target": "src-05-t4-r3-c1",
+      "group": "map-05-2",
+      "mapping": "map-05-2-row-2",
+      "destination": "對照頁/課堂預覽/library/lesson-2/student.html#page=quiz-1",
+      "action": "按題號讀題幹、圖像與選項。"
+    },
+    {
+      "document": "05",
+      "table": 4,
+      "row": 4,
+      "column": 1,
+      "field": "題型",
+      "target": "src-05-t4-r4-c1",
+      "group": "map-05-2",
+      "mapping": "map-05-2-row-2",
+      "destination": "對照頁/課堂預覽/library/lesson-2/student.html#page=quiz-1",
+      "action": "按題號讀題幹、圖像與選項。"
+    },
+    {
+      "document": "05",
+      "table": 5,
+      "row": 6,
+      "column": 1,
+      "field": "核心問題",
+      "target": "src-05-t5-r6-c1",
+      "group": "map-05-2",
+      "mapping": "map-05-2-row-2",
+      "destination": "對照頁/課堂預覽/library/lesson-2/student.html#page=quiz-2",
+      "action": "按題號讀題幹、圖像與選項。"
+    },
+    {
+      "document": "05",
+      "table": 5,
+      "row": 7,
+      "column": 1,
+      "field": "題型",
+      "target": "src-05-t5-r7-c1",
+      "group": "map-05-2",
+      "mapping": "map-05-2-row-2",
+      "destination": "對照頁/課堂預覽/library/lesson-2/student.html#page=quiz-2",
+      "action": "按題號讀題幹、圖像與選項。"
+    },
+    {
+      "document": "05",
+      "table": 6,
+      "row": 6,
+      "column": 1,
+      "field": "核心問題",
+      "target": "src-05-t6-r6-c1",
+      "group": "map-05-2",
+      "mapping": "map-05-2-row-2",
+      "destination": "對照頁/課堂預覽/library/lesson-2/student.html#page=quiz-3",
+      "action": "按題號讀題幹、圖像與選項。"
+    },
+    {
+      "document": "05",
+      "table": 6,
+      "row": 7,
+      "column": 1,
+      "field": "題型",
+      "target": "src-05-t6-r7-c1",
+      "group": "map-05-2",
+      "mapping": "map-05-2-row-2",
+      "destination": "對照頁/課堂預覽/library/lesson-2/student.html#page=quiz-3",
+      "action": "按題號讀題幹、圖像與選項。"
+    },
+    {
+      "document": "05",
+      "table": 7,
+      "row": 6,
+      "column": 1,
+      "field": "核心問題",
+      "target": "src-05-t7-r6-c1",
+      "group": "map-05-2",
+      "mapping": "map-05-2-row-2",
+      "destination": "對照頁/課堂預覽/library/lesson-2/student.html#page=quiz-4",
+      "action": "按題號讀題幹、圖像與選項。"
+    },
+    {
+      "document": "05",
+      "table": 7,
+      "row": 7,
+      "column": 1,
+      "field": "題型",
+      "target": "src-05-t7-r7-c1",
+      "group": "map-05-2",
+      "mapping": "map-05-2-row-2",
+      "destination": "對照頁/課堂預覽/library/lesson-2/student.html#page=quiz-4",
+      "action": "按題號讀題幹、圖像與選項。"
+    },
+    {
+      "document": "05",
+      "table": 4,
+      "row": 6,
+      "column": 1,
+      "field": "答案與格式要求",
+      "target": "src-05-t4-r6-c1",
+      "group": "map-05-2",
+      "mapping": "map-05-2-row-3",
+      "destination": "對照頁/課堂預覽/library/lesson-2/student.html#page=quiz-1",
+      "action": "每題只選一項。"
+    },
+    {
+      "document": "05",
+      "table": 5,
+      "row": 9,
+      "column": 1,
+      "field": "答案與格式要求",
+      "target": "src-05-t5-r9-c1",
+      "group": "map-05-2",
+      "mapping": "map-05-2-row-3",
+      "destination": "對照頁/課堂預覽/library/lesson-2/student.html#page=quiz-2",
+      "action": "每題只選一項。"
+    },
+    {
+      "document": "05",
+      "table": 6,
+      "row": 9,
+      "column": 1,
+      "field": "答案與格式要求",
+      "target": "src-05-t6-r9-c1",
+      "group": "map-05-2",
+      "mapping": "map-05-2-row-3",
+      "destination": "對照頁/課堂預覽/library/lesson-2/student.html#page=quiz-3",
+      "action": "每題只選一項。"
+    },
+    {
+      "document": "05",
+      "table": 7,
+      "row": 9,
+      "column": 1,
+      "field": "答案與格式要求",
+      "target": "src-05-t7-r9-c1",
+      "group": "map-05-2",
+      "mapping": "map-05-2-row-3",
+      "destination": "對照頁/課堂預覽/library/lesson-2/student.html#page=quiz-4",
+      "action": "每題只選一項。"
+    },
+    {
+      "document": "05",
+      "table": 4,
+      "row": 5,
+      "column": 1,
+      "field": "答案要素",
+      "target": "src-05-t4-r5-c1",
+      "group": "map-05-3",
+      "mapping": "map-05-3-row-1",
+      "destination": "對照頁/教師備課.html#src-05-t4-r5-c1",
+      "action": "正解C、A、D、B；先答再核對。"
+    },
+    {
+      "document": "05",
+      "table": 4,
+      "row": 7,
+      "column": 1,
+      "field": "解析",
+      "target": "src-05-t4-r7-c1",
+      "group": "map-05-3",
+      "mapping": "map-05-3-row-1",
+      "destination": "對照頁/教師備課.html#src-05-t4-r7-c1",
+      "action": "正解C、A、D、B；先答再核對。"
+    },
+    {
+      "document": "05",
+      "table": 5,
+      "row": 8,
+      "column": 1,
+      "field": "答案要素",
+      "target": "src-05-t5-r8-c1",
+      "group": "map-05-3",
+      "mapping": "map-05-3-row-1",
+      "destination": "對照頁/教師備課.html#src-05-t5-r8-c1",
+      "action": "正解C、A、D、B；先答再核對。"
+    },
+    {
+      "document": "05",
+      "table": 5,
+      "row": 10,
+      "column": 1,
+      "field": "解析",
+      "target": "src-05-t5-r10-c1",
+      "group": "map-05-3",
+      "mapping": "map-05-3-row-1",
+      "destination": "對照頁/教師備課.html#src-05-t5-r10-c1",
+      "action": "正解C、A、D、B；先答再核對。"
+    },
+    {
+      "document": "05",
+      "table": 6,
+      "row": 8,
+      "column": 1,
+      "field": "答案要素",
+      "target": "src-05-t6-r8-c1",
+      "group": "map-05-3",
+      "mapping": "map-05-3-row-1",
+      "destination": "對照頁/教師備課.html#src-05-t6-r8-c1",
+      "action": "正解C、A、D、B；先答再核對。"
+    },
+    {
+      "document": "05",
+      "table": 6,
+      "row": 10,
+      "column": 1,
+      "field": "解析",
+      "target": "src-05-t6-r10-c1",
+      "group": "map-05-3",
+      "mapping": "map-05-3-row-1",
+      "destination": "對照頁/教師備課.html#src-05-t6-r10-c1",
+      "action": "正解C、A、D、B；先答再核對。"
+    },
+    {
+      "document": "05",
+      "table": 7,
+      "row": 8,
+      "column": 1,
+      "field": "答案要素",
+      "target": "src-05-t7-r8-c1",
+      "group": "map-05-3",
+      "mapping": "map-05-3-row-1",
+      "destination": "對照頁/教師備課.html#src-05-t7-r8-c1",
+      "action": "正解C、A、D、B；先答再核對。"
+    },
+    {
+      "document": "05",
+      "table": 7,
+      "row": 10,
+      "column": 1,
+      "field": "解析",
+      "target": "src-05-t7-r10-c1",
+      "group": "map-05-3",
+      "mapping": "map-05-3-row-1",
+      "destination": "對照頁/教師備課.html#src-05-t7-r10-c1",
+      "action": "正解C、A、D、B；先答再核對。"
+    },
+    {
+      "document": "05",
+      "table": 4,
+      "row": 8,
+      "column": 1,
+      "field": "常見迷思與錯誤",
+      "target": "src-05-t4-r8-c1",
+      "group": "map-05-3",
+      "mapping": "map-05-3-row-2",
+      "destination": "對照頁/教師備課.html#src-05-t4-r8-c1",
+      "action": "依錯誤選項安排回看。"
+    },
+    {
+      "document": "05",
+      "table": 5,
+      "row": 11,
+      "column": 1,
+      "field": "常見迷思與錯誤",
+      "target": "src-05-t5-r11-c1",
+      "group": "map-05-3",
+      "mapping": "map-05-3-row-2",
+      "destination": "對照頁/教師備課.html#src-05-t5-r11-c1",
+      "action": "依錯誤選項安排回看。"
+    },
+    {
+      "document": "05",
+      "table": 6,
+      "row": 11,
+      "column": 1,
+      "field": "常見迷思與錯誤",
+      "target": "src-05-t6-r11-c1",
+      "group": "map-05-3",
+      "mapping": "map-05-3-row-2",
+      "destination": "對照頁/教師備課.html#src-05-t6-r11-c1",
+      "action": "依錯誤選項安排回看。"
+    },
+    {
+      "document": "05",
+      "table": 7,
+      "row": 11,
+      "column": 1,
+      "field": "常見迷思與錯誤",
+      "target": "src-05-t7-r11-c1",
+      "group": "map-05-3",
+      "mapping": "map-05-3-row-2",
+      "destination": "對照頁/教師備課.html#src-05-t7-r11-c1",
+      "action": "依錯誤選項安排回看。"
+    },
+    {
+      "document": "05",
+      "table": 4,
+      "row": 9,
+      "column": 1,
+      "field": "成功規準",
+      "target": "src-05-t4-r9-c1",
+      "group": "map-05-3",
+      "mapping": "map-05-3-row-3",
+      "destination": "對照頁/教師備課.html#src-05-t4-r9-c1",
+      "action": "每題1分，共4分。"
+    },
+    {
+      "document": "05",
+      "table": 4,
+      "row": 10,
+      "column": 1,
+      "field": "難度與認知層次",
+      "target": "src-05-t4-r10-c1",
+      "group": "map-05-3",
+      "mapping": "map-05-3-row-3",
+      "destination": "對照頁/教師備課.html#src-05-t4-r10-c1",
+      "action": "每題1分，共4分。"
+    },
+    {
+      "document": "05",
+      "table": 5,
+      "row": 12,
+      "column": 1,
+      "field": "成功規準",
+      "target": "src-05-t5-r12-c1",
+      "group": "map-05-3",
+      "mapping": "map-05-3-row-3",
+      "destination": "對照頁/教師備課.html#src-05-t5-r12-c1",
+      "action": "每題1分，共4分。"
+    },
+    {
+      "document": "05",
+      "table": 5,
+      "row": 13,
+      "column": 1,
+      "field": "難度與認知層次",
+      "target": "src-05-t5-r13-c1",
+      "group": "map-05-3",
+      "mapping": "map-05-3-row-3",
+      "destination": "對照頁/教師備課.html#src-05-t5-r13-c1",
+      "action": "每題1分，共4分。"
+    },
+    {
+      "document": "05",
+      "table": 6,
+      "row": 12,
+      "column": 1,
+      "field": "成功規準",
+      "target": "src-05-t6-r12-c1",
+      "group": "map-05-3",
+      "mapping": "map-05-3-row-3",
+      "destination": "對照頁/教師備課.html#src-05-t6-r12-c1",
+      "action": "每題1分，共4分。"
+    },
+    {
+      "document": "05",
+      "table": 6,
+      "row": 13,
+      "column": 1,
+      "field": "難度與認知層次",
+      "target": "src-05-t6-r13-c1",
+      "group": "map-05-3",
+      "mapping": "map-05-3-row-3",
+      "destination": "對照頁/教師備課.html#src-05-t6-r13-c1",
+      "action": "每題1分，共4分。"
+    },
+    {
+      "document": "05",
+      "table": 7,
+      "row": 12,
+      "column": 1,
+      "field": "成功規準",
+      "target": "src-05-t7-r12-c1",
+      "group": "map-05-3",
+      "mapping": "map-05-3-row-3",
+      "destination": "對照頁/教師備課.html#src-05-t7-r12-c1",
+      "action": "每題1分，共4分。"
+    },
+    {
+      "document": "05",
+      "table": 7,
+      "row": 13,
+      "column": 1,
+      "field": "難度與認知層次",
+      "target": "src-05-t7-r13-c1",
+      "group": "map-05-3",
+      "mapping": "map-05-3-row-3",
+      "destination": "對照頁/教師備課.html#src-05-t7-r13-c1",
+      "action": "每題1分，共4分。"
+    },
+    {
+      "document": "06",
+      "table": 1,
+      "row": 2,
+      "column": 1,
+      "field": "單元／次單元",
+      "target": "src-06-t1-r2-c1",
+      "group": "map-06-1",
+      "mapping": "map-06-1-row-1",
+      "destination": "對照頁/教師備課.html#src-06-t1-r2-c1",
+      "action": "確認單元、作者與日期。"
+    },
+    {
+      "document": "06",
+      "table": 1,
+      "row": 3,
+      "column": 1,
+      "field": "填寫者／日期",
+      "target": "src-06-t1-r3-c1",
+      "group": "map-06-1",
+      "mapping": "map-06-1-row-1",
+      "destination": "對照頁/教師備課.html#src-06-t1-r3-c1",
+      "action": "確認單元、作者與日期。"
+    },
+    {
+      "document": "06",
+      "table": 2,
+      "row": 2,
+      "column": 1,
+      "field": "知識節點",
+      "target": "src-06-t2-r2-c1",
+      "group": "map-06-1",
+      "mapping": "map-06-1-row-2",
+      "destination": "對照頁/教師備課.html#src-06-t2-r2-c1",
+      "action": "先核對題目、答案與難度。"
+    },
+    {
+      "document": "06",
+      "table": 2,
+      "row": 3,
+      "column": 1,
+      "field": "代表題與答案",
+      "target": "src-06-t2-r3-c1",
+      "group": "map-06-1",
+      "mapping": "map-06-1-row-2",
+      "destination": "對照頁/教師備課.html#src-06-t2-r3-c1",
+      "action": "先核對題目、答案與難度。"
+    },
+    {
+      "document": "06",
+      "table": 2,
+      "row": 4,
+      "column": 1,
+      "field": "題型與難度",
+      "target": "src-06-t2-r4-c1",
+      "group": "map-06-1",
+      "mapping": "map-06-1-row-2",
+      "destination": "對照頁/教師備課.html#src-06-t2-r4-c1",
+      "action": "先核對題目、答案與難度。"
+    },
+    {
+      "document": "06",
+      "table": 2,
+      "row": 5,
+      "column": 1,
+      "field": "可以變動的條件",
+      "target": "src-06-t2-r5-c1",
+      "group": "map-06-1",
+      "mapping": "map-06-1-row-3",
+      "destination": "對照頁/教師備課.html#src-06-t2-r5-c1",
+      "action": "每次改一項，保留固定條件。"
+    },
+    {
+      "document": "06",
+      "table": 2,
+      "row": 6,
+      "column": 1,
+      "field": "變數與範圍定義",
+      "target": "src-06-t2-r6-c1",
+      "group": "map-06-1",
+      "mapping": "map-06-1-row-3",
+      "destination": "對照頁/教師備課.html#src-06-t2-r6-c1",
+      "action": "每次改一項，保留固定條件。"
+    },
+    {
+      "document": "06",
+      "table": 2,
+      "row": 7,
+      "column": 1,
+      "field": "不可變動的條件",
+      "target": "src-06-t2-r7-c1",
+      "group": "map-06-1",
+      "mapping": "map-06-1-row-3",
+      "destination": "對照頁/教師備課.html#src-06-t2-r7-c1",
+      "action": "每次改一項，保留固定條件。"
+    },
+    {
+      "document": "06",
+      "table": 2,
+      "row": 8,
+      "column": 1,
+      "field": "出題注意與驗證",
+      "target": "src-06-t2-r8-c1",
+      "group": "map-06-1",
+      "mapping": "map-06-1-row-3",
+      "destination": "對照頁/教師備課.html#src-06-t2-r8-c1",
+      "action": "每次改一項，保留固定條件。"
+    },
+    {
+      "document": "06",
+      "table": 3,
+      "row": 2,
+      "column": 1,
+      "field": "項目",
+      "target": "src-06-t3-r2-c1",
+      "group": "map-06-2",
+      "mapping": "map-06-2-row-1",
+      "destination": "對照頁/教師備課.html#src-06-t3-r2-c1",
+      "action": "按節點選問題。"
+    },
+    {
+      "document": "06",
+      "table": 3,
+      "row": 2,
+      "column": 2,
+      "field": "提問一",
+      "target": "src-06-t3-r2-c2",
+      "group": "map-06-2",
+      "mapping": "map-06-2-row-1",
+      "destination": "對照頁/教師備課.html#src-06-t3-r2-c2",
+      "action": "按節點選問題。"
+    },
+    {
+      "document": "06",
+      "table": 3,
+      "row": 2,
+      "column": 3,
+      "field": "提問二",
+      "target": "src-06-t3-r2-c3",
+      "group": "map-06-2",
+      "mapping": "map-06-2-row-1",
+      "destination": "對照頁/教師備課.html#src-06-t3-r2-c3",
+      "action": "按節點選問題。"
+    },
+    {
+      "document": "06",
+      "table": 3,
+      "row": 2,
+      "column": 4,
+      "field": "提問三",
+      "target": "src-06-t3-r2-c4",
+      "group": "map-06-2",
+      "mapping": "map-06-2-row-1",
+      "destination": "對照頁/教師備課.html#src-06-t3-r2-c4",
+      "action": "按節點選問題。"
+    },
+    {
+      "document": "06",
+      "table": 3,
+      "row": 3,
+      "column": 1,
+      "field": "對應目標／節點",
+      "target": "src-06-t3-r3-c1",
+      "group": "map-06-2",
+      "mapping": "map-06-2-row-1",
+      "destination": "對照頁/教師備課.html#src-06-t3-r3-c1",
+      "action": "按節點選問題。"
+    },
+    {
+      "document": "06",
+      "table": 3,
+      "row": 4,
+      "column": 1,
+      "field": "核心提問",
+      "target": "src-06-t3-r4-c1",
+      "group": "map-06-2",
+      "mapping": "map-06-2-row-1",
+      "destination": "對照頁/教師備課.html#src-06-t3-r4-c1",
+      "action": "按節點選問題。"
+    },
+    {
+      "document": "06",
+      "table": 3,
+      "row": 5,
+      "column": 1,
+      "field": "第一層 觀察現象",
+      "target": "src-06-t3-r5-c1",
+      "group": "map-06-2",
+      "mapping": "map-06-2-row-2",
+      "destination": "對照頁/教師備課.html#src-06-t3-r5-c1",
+      "action": "依原名逐層追問。"
+    },
+    {
+      "document": "06",
+      "table": 3,
+      "row": 6,
+      "column": 1,
+      "field": "第二層 釐清想法",
+      "target": "src-06-t3-r6-c1",
+      "group": "map-06-2",
+      "mapping": "map-06-2-row-2",
+      "destination": "對照頁/教師備課.html#src-06-t3-r6-c1",
+      "action": "依原名逐層追問。"
+    },
+    {
+      "document": "06",
+      "table": 3,
+      "row": 7,
+      "column": 1,
+      "field": "第三層 檢查假設",
+      "target": "src-06-t3-r7-c1",
+      "group": "map-06-2",
+      "mapping": "map-06-2-row-2",
+      "destination": "對照頁/教師備課.html#src-06-t3-r7-c1",
+      "action": "依原名逐層追問。"
+    },
+    {
+      "document": "06",
+      "table": 3,
+      "row": 8,
+      "column": 1,
+      "field": "第四層 比較證據",
+      "target": "src-06-t3-r8-c1",
+      "group": "map-06-2",
+      "mapping": "map-06-2-row-2",
+      "destination": "對照頁/教師備課.html#src-06-t3-r8-c1",
+      "action": "依原名逐層追問。"
+    },
+    {
+      "document": "06",
+      "table": 3,
+      "row": 9,
+      "column": 1,
+      "field": "第五層 形成推論",
+      "target": "src-06-t3-r9-c1",
+      "group": "map-06-2",
+      "mapping": "map-06-2-row-2",
+      "destination": "對照頁/教師備課.html#src-06-t3-r9-c1",
+      "action": "依原名逐層追問。"
+    },
+    {
+      "document": "06",
+      "table": 4,
+      "row": 2,
+      "column": 1,
+      "field": "學習困難一 對應目標／節點",
+      "target": "src-06-t4-r2-c1",
+      "group": "map-06-3",
+      "mapping": "map-06-3-row-1",
+      "destination": "對照頁/教師備課.html#src-06-t4-r2-c1",
+      "action": "按迷思選提示，回看Q4或Q5。"
+    },
+    {
+      "document": "06",
+      "table": 4,
+      "row": 3,
+      "column": 1,
+      "field": "錯誤類型標籤",
+      "target": "src-06-t4-r3-c1",
+      "group": "map-06-3",
+      "mapping": "map-06-3-row-1",
+      "destination": "對照頁/教師備課.html#src-06-t4-r3-c1",
+      "action": "按迷思選提示，回看Q4或Q5。"
+    },
+    {
+      "document": "06",
+      "table": 4,
+      "row": 4,
+      "column": 1,
+      "field": "迷思概念",
+      "target": "src-06-t4-r4-c1",
+      "group": "map-06-3",
+      "mapping": "map-06-3-row-1",
+      "destination": "對照頁/教師備課.html#src-06-t4-r4-c1",
+      "action": "按迷思選提示，回看Q4或Q5。"
+    },
+    {
+      "document": "06",
+      "table": 4,
+      "row": 5,
+      "column": 1,
+      "field": "提示方式",
+      "target": "src-06-t4-r5-c1",
+      "group": "map-06-3",
+      "mapping": "map-06-3-row-1",
+      "destination": "對照頁/教師備課.html#src-06-t4-r5-c1",
+      "action": "按迷思選提示，回看Q4或Q5。"
+    },
+    {
+      "document": "06",
+      "table": 4,
+      "row": 6,
+      "column": 1,
+      "field": "引導問題",
+      "target": "src-06-t4-r6-c1",
+      "group": "map-06-3",
+      "mapping": "map-06-3-row-1",
+      "destination": "對照頁/教師備課.html#src-06-t4-r6-c1",
+      "action": "按迷思選提示，回看Q4或Q5。"
+    },
+    {
+      "document": "06",
+      "table": 4,
+      "row": 7,
+      "column": 1,
+      "field": "學習困難二 對應目標／節點",
+      "target": "src-06-t4-r7-c1",
+      "group": "map-06-3",
+      "mapping": "map-06-3-row-1",
+      "destination": "對照頁/教師備課.html#src-06-t4-r7-c1",
+      "action": "按迷思選提示，回看Q4或Q5。"
+    },
+    {
+      "document": "06",
+      "table": 4,
+      "row": 8,
+      "column": 1,
+      "field": "錯誤類型標籤",
+      "target": "src-06-t4-r8-c1",
+      "group": "map-06-3",
+      "mapping": "map-06-3-row-1",
+      "destination": "對照頁/教師備課.html#src-06-t4-r8-c1",
+      "action": "按迷思選提示，回看Q4或Q5。"
+    },
+    {
+      "document": "06",
+      "table": 4,
+      "row": 9,
+      "column": 1,
+      "field": "迷思概念",
+      "target": "src-06-t4-r9-c1",
+      "group": "map-06-3",
+      "mapping": "map-06-3-row-1",
+      "destination": "對照頁/教師備課.html#src-06-t4-r9-c1",
+      "action": "按迷思選提示，回看Q4或Q5。"
+    },
+    {
+      "document": "06",
+      "table": 4,
+      "row": 10,
+      "column": 1,
+      "field": "提示方式",
+      "target": "src-06-t4-r10-c1",
+      "group": "map-06-3",
+      "mapping": "map-06-3-row-1",
+      "destination": "對照頁/教師備課.html#src-06-t4-r10-c1",
+      "action": "按迷思選提示，回看Q4或Q5。"
+    },
+    {
+      "document": "06",
+      "table": 4,
+      "row": 11,
+      "column": 1,
+      "field": "引導問題",
+      "target": "src-06-t4-r11-c1",
+      "group": "map-06-3",
+      "mapping": "map-06-3-row-1",
+      "destination": "對照頁/教師備課.html#src-06-t4-r11-c1",
+      "action": "按迷思選提示，回看Q4或Q5。"
+    },
+    {
+      "document": "06",
+      "table": 5,
+      "row": 3,
+      "column": 1,
+      "field": "序",
+      "target": "src-06-t5-r3-c1",
+      "group": "map-06-3",
+      "mapping": "map-06-3-row-2",
+      "destination": "對照頁/教師備課.html#src-06-t5-r3-c1",
+      "action": "採四層提問，與五層引導分開。"
+    },
+    {
+      "document": "06",
+      "table": 5,
+      "row": 3,
+      "column": 2,
+      "field": "知識節點",
+      "target": "src-06-t5-r3-c2",
+      "group": "map-06-3",
+      "mapping": "map-06-3-row-2",
+      "destination": "對照頁/教師備課.html#src-06-t5-r3-c2",
+      "action": "採四層提問，與五層引導分開。"
+    },
+    {
+      "document": "06",
+      "table": 5,
+      "row": 3,
+      "column": 3,
+      "field": "學生常問的問題",
+      "target": "src-06-t5-r3-c3",
+      "group": "map-06-3",
+      "mapping": "map-06-3-row-2",
+      "destination": "對照頁/教師備課.html#src-06-t5-r3-c3",
+      "action": "採四層提問，與五層引導分開。"
+    },
+    {
+      "document": "06",
+      "table": 5,
+      "row": 3,
+      "column": 4,
+      "field": "回答",
+      "target": "src-06-t5-r3-c4",
+      "group": "map-06-3",
+      "mapping": "map-06-3-row-2",
+      "destination": "對照頁/教師備課.html#src-06-t5-r3-c4",
+      "action": "採四層提問，與五層引導分開。"
+    },
+    {
+      "document": "07",
+      "table": 1,
+      "row": 2,
+      "column": 1,
+      "field": "單元／次單元",
+      "target": "src-07-t1-r2-c1",
+      "group": "map-07-1",
+      "mapping": "map-07-1-row-1",
+      "destination": "對照頁/教師備課.html#src-07-t1-r2-c1",
+      "action": "逐筆核對編號及版本。"
+    },
+    {
+      "document": "07",
+      "table": 1,
+      "row": 3,
+      "column": 1,
+      "field": "填寫者／日期",
+      "target": "src-07-t1-r3-c1",
+      "group": "map-07-1",
+      "mapping": "map-07-1-row-1",
+      "destination": "對照頁/教師備課.html#src-07-t1-r3-c1",
+      "action": "逐筆核對編號及版本。"
+    },
+    {
+      "document": "07",
+      "table": 2,
+      "row": 2,
+      "column": 1,
+      "field": "序",
+      "target": "src-07-t2-r2-c1",
+      "group": "map-07-1",
+      "mapping": "map-07-1-row-1",
+      "destination": "對照頁/教師備課.html#src-07-t2-r2-c1",
+      "action": "逐筆核對編號及版本。"
+    },
+    {
+      "document": "07",
+      "table": 2,
+      "row": 2,
+      "column": 2,
+      "field": "教材／附件名稱或連結",
+      "target": "src-07-t2-r2-c2",
+      "group": "map-07-1",
+      "mapping": "map-07-1-row-2",
+      "destination": "對照頁/教師備課.html#src-07-t2-r2-c2",
+      "action": "從檔名、連結回查原件。"
+    },
+    {
+      "document": "07",
+      "table": 2,
+      "row": 2,
+      "column": 3,
+      "field": "來源與出處",
+      "target": "src-07-t2-r2-c3",
+      "group": "map-07-1",
+      "mapping": "map-07-1-row-2",
+      "destination": "對照頁/教師備課.html#src-07-t2-r2-c3",
+      "action": "從檔名、連結回查原件。"
+    },
+    {
+      "document": "07",
+      "table": 2,
+      "row": 2,
+      "column": 4,
+      "field": "權利人與聲明",
+      "target": "src-07-t2-r2-c4",
+      "group": "map-07-1",
+      "mapping": "map-07-1-row-3",
+      "destination": "對照頁/教師備課.html#src-07-t2-r2-c4",
+      "action": "逐項核對；待確認照實保留。"
+    },
+    {
+      "document": "07",
+      "table": 2,
+      "row": 2,
+      "column": 5,
+      "field": "授權內容與期限",
+      "target": "src-07-t2-r2-c5",
+      "group": "map-07-1",
+      "mapping": "map-07-1-row-3",
+      "destination": "對照頁/教師備課.html#src-07-t2-r2-c5",
+      "action": "逐項核對；待確認照實保留。"
+    },
+    {
+      "document": "07",
+      "table": 2,
+      "row": 2,
+      "column": 6,
+      "field": "使用範圍（展示／AI訓練／AI應用／衍生）",
+      "target": "src-07-t2-r2-c6",
+      "group": "map-07-1",
+      "mapping": "map-07-1-row-3",
+      "destination": "對照頁/教師備課.html#src-07-t2-r2-c6",
+      "action": "逐項核對；待確認照實保留。"
+    },
+    {
+      "document": "08",
+      "table": 1,
+      "row": 1,
+      "column": 1,
+      "field": "Q1 我的預測圖樣",
+      "target": "src-08-t1-r1-c1",
+      "group": "map-08-1",
+      "mapping": "map-08-1-row-3",
+      "destination": "對照頁/課堂預覽/library/lesson-2/student.html#page=q1",
+      "action": "先畫預測，再寫理由。"
+    },
+    {
+      "document": "08",
+      "table": 2,
+      "row": 1,
+      "column": 1,
+      "field": "Q2 觀察到的圖樣",
+      "target": "src-08-t2-r1-c1",
+      "group": "map-08-1",
+      "mapping": "map-08-1-row-4",
+      "destination": "對照頁/課堂預覽/library/lesson-2/student.html#page=observation-record",
+      "action": "畫圖、寫特徵，開來源核對。"
+    },
+    {
+      "document": "08",
+      "table": 3,
+      "row": 1,
+      "column": 1,
+      "field": "Q3 初步原理假設（保留原答）",
+      "target": "src-08-t3-r1-c1",
+      "group": "map-08-2",
+      "mapping": "map-08-2-row-1",
+      "destination": "對照頁/課堂預覽/library/lesson-2/student.html#page=q3-initial",
+      "action": "寫或畫原想法。"
+    },
+    {
+      "document": "08",
+      "table": 4,
+      "row": 1,
+      "column": 1,
+      "field": "案例",
+      "target": "src-08-t4-r1-c1",
+      "group": "map-08-2",
+      "mapping": "map-08-2-row-2",
+      "destination": "對照頁/課堂預覽/library/lesson-2/student.html#page=q4-model",
+      "action": "切兩案例，比較疊加及亮暗。"
+    },
+    {
+      "document": "08",
+      "table": 4,
+      "row": 1,
+      "column": 2,
+      "field": "一維波的疊加結果",
+      "target": "src-08-t4-r1-c2",
+      "group": "map-08-2",
+      "mapping": "map-08-2-row-2",
+      "destination": "對照頁/課堂預覽/library/lesson-2/student.html#page=q4-model",
+      "action": "切兩案例，比較疊加及亮暗。"
+    },
+    {
+      "document": "08",
+      "table": 4,
+      "row": 1,
+      "column": 3,
+      "field": "對應光的亮紋或暗紋與說明",
+      "target": "src-08-t4-r1-c3",
+      "group": "map-08-2",
+      "mapping": "map-08-2-row-2",
+      "destination": "對照頁/課堂預覽/library/lesson-2/student.html#page=q4-model",
+      "action": "切兩案例，比較疊加及亮暗。"
+    },
+    {
+      "document": "08",
+      "table": 5,
+      "row": 1,
+      "column": 1,
+      "field": "修正後的初步解釋與理由（圖或文字）",
+      "target": "src-08-t5-r1-c1",
+      "group": "map-08-2",
+      "mapping": "map-08-2-row-3",
+      "destination": "對照頁/課堂預覽/library/lesson-2/student.html#page=q3-revision",
+      "action": "對照原答，另寫修正與理由。"
+    },
+    {
+      "document": "08",
+      "table": 6,
+      "row": 1,
+      "column": 1,
+      "field": "我要比較的條紋位置",
+      "target": "src-08-t6-r1-c1",
+      "group": "map-08-3",
+      "mapping": "map-08-3-row-1",
+      "destination": "對照頁/課堂預覽/library/lesson-2/student.html#page=q5-plan",
+      "action": "先寫位置與記錄資料。"
+    },
+    {
+      "document": "08",
+      "table": 6,
+      "row": 3,
+      "column": 1,
+      "field": "觀察時要記錄的資料",
+      "target": "src-08-t6-r3-c1",
+      "group": "map-08-3",
+      "mapping": "map-08-3-row-1",
+      "destination": "對照頁/課堂預覽/library/lesson-2/student.html#page=q5-plan",
+      "action": "先寫位置與記錄資料。"
+    },
+    {
+      "document": "08",
+      "table": 7,
+      "row": 1,
+      "column": 1,
+      "field": "波程差Δr",
+      "target": "src-08-t7-r1-c1",
+      "group": "map-08-3",
+      "mapping": "map-08-3-row-2",
+      "destination": "對照頁/課堂預覽/library/lesson-2/student.html#page=q5",
+      "action": "點四個位置，記r₁、r₂與Δr。"
+    },
+    {
+      "document": "08",
+      "table": 7,
+      "row": 1,
+      "column": 2,
+      "field": "兩光源之波程（以波長為單位）",
+      "target": "src-08-t7-r1-c2",
+      "group": "map-08-3",
+      "mapping": "map-08-3-row-2",
+      "destination": "對照頁/課堂預覽/library/lesson-2/student.html#page=q5",
+      "action": "點四個位置，記r₁、r₂與Δr。"
+    },
+    {
+      "document": "08",
+      "table": 7,
+      "row": 1,
+      "column": 3,
+      "field": "理論上的干涉結果",
+      "target": "src-08-t7-r1-c3",
+      "group": "map-08-3",
+      "mapping": "map-08-3-row-3",
+      "destination": "對照頁/課堂預覽/library/lesson-2/student.html#page=q5",
+      "action": "分別選理論結果與實際亮暗。"
+    },
+    {
+      "document": "08",
+      "table": 7,
+      "row": 1,
+      "column": 4,
+      "field": "實際位置亮紋／暗紋",
+      "target": "src-08-t7-r1-c4",
+      "group": "map-08-3",
+      "mapping": "map-08-3-row-3",
+      "destination": "對照頁/課堂預覽/library/lesson-2/student.html#page=q5",
+      "action": "分別選理論結果與實際亮暗。"
+    },
+    {
+      "document": "08",
+      "table": 8,
+      "row": 1,
+      "column": 1,
+      "field": "Q6 我的結論（圖或文字）",
+      "target": "src-08-t8-r1-c1",
+      "group": "map-08-4",
+      "mapping": "map-08-4-row-1",
+      "destination": "對照頁/課堂預覽/library/lesson-2/student.html#page=q6",
+      "action": "引用Q4、Q5證據寫結論。"
+    },
+    {
+      "document": "08",
+      "table": 9,
+      "row": 1,
+      "column": 1,
+      "field": "AI或查核卡說法節錄與課堂資料核對",
+      "target": "src-08-t9-r1-c1",
+      "group": "map-08-4",
+      "mapping": "map-08-4-row-2",
+      "destination": "對照頁/課堂預覽/library/lesson-2/student.html#page=q7-check",
+      "action": "摘錄一項說法，對照課堂資料。"
+    },
+    {
+      "document": "08",
+      "table": 10,
+      "row": 1,
+      "column": 1,
+      "field": "我對AI回饋的評估",
+      "target": "src-08-t10-r1-c1",
+      "group": "map-08-4",
+      "mapping": "map-08-4-row-3",
+      "destination": "對照頁/課堂預覽/library/lesson-2/student.html#page=q7-check",
+      "action": "寫回饋幫助或干擾之處。"
+    },
+    {
+      "document": "09A",
+      "table": 1,
+      "row": 2,
+      "column": 1,
+      "field": "基本資料",
+      "target": "src-09A-t1-r2-c1",
+      "group": "map-09A-1",
+      "mapping": "map-09A-1-row-1",
+      "destination": "對照頁/教師備課.html#src-09A-t1-r2-c1",
+      "action": "確認單元與素材資料夾。"
+    },
+    {
+      "document": "09A",
+      "table": 1,
+      "row": 3,
+      "column": 1,
+      "field": "素材位置",
+      "target": "src-09A-t1-r3-c1",
+      "group": "map-09A-1",
+      "mapping": "map-09A-1-row-1",
+      "destination": "對照頁/教師備課.html#src-09A-t1-r3-c1",
+      "action": "確認單元與素材資料夾。"
+    },
+    {
+      "document": "09A",
+      "table": 2,
+      "row": 2,
+      "column": 1,
+      "field": "編號與類型",
+      "target": "src-09A-t2-r2-c1",
+      "group": "map-09A-1",
+      "mapping": "map-09A-1-row-2",
+      "destination": "#asset-index",
+      "action": "按實際檔案連結開啟。"
+    },
+    {
+      "document": "09A",
+      "table": 2,
+      "row": 2,
+      "column": 2,
+      "field": "素材與檔案位置",
+      "target": "src-09A-t2-r2-c2",
+      "group": "map-09A-1",
+      "mapping": "map-09A-1-row-2",
+      "destination": "#asset-index",
+      "action": "按實際檔案連結開啟。"
+    },
+    {
+      "document": "09A",
+      "table": 2,
+      "row": 2,
+      "column": 3,
+      "field": "用途",
+      "target": "src-09A-t2-r2-c3",
+      "group": "map-09A-1",
+      "mapping": "map-09A-1-row-3",
+      "destination": "對照頁/教師備課.html#src-09A-t2-r2-c3",
+      "action": "依題號放到對應環節。"
+    },
+    {
+      "document": "09A",
+      "table": 2,
+      "row": 2,
+      "column": 4,
+      "field": "使用需求與來源",
+      "target": "src-09A-t2-r2-c4",
+      "group": "map-09A-2",
+      "mapping": "map-09A-2-row-1",
+      "destination": "對照頁/教師備課.html#src-09A-t2-r2-c4",
+      "action": "核對裝置、備援及作者。"
+    },
+    {
+      "document": "09A",
+      "table": 2,
+      "row": 2,
+      "column": 2,
+      "field": "素材與檔案位置",
+      "target": "src-09A-t2-r2-c2",
+      "group": "map-09A-2",
+      "mapping": "map-09A-2-row-2",
+      "destination": "#asset-index",
+      "action": "開圖或操作HTML素材。"
+    },
+    {
+      "document": "09A",
+      "table": 2,
+      "row": 2,
+      "column": 3,
+      "field": "用途",
+      "target": "src-09A-t2-r2-c3",
+      "group": "map-09A-2",
+      "mapping": "map-09A-2-row-2",
+      "destination": "#asset-index",
+      "action": "開圖或操作HTML素材。"
+    },
+    {
+      "document": "09B",
+      "table": 1,
+      "row": 2,
+      "column": 1,
+      "field": "基本資料",
+      "target": "src-09B-t1-r2-c1",
+      "group": "map-09B-1",
+      "mapping": "map-09B-1-row-1",
+      "destination": "對照頁/教師備課.html#src-09B-t1-r2-c1",
+      "action": "核對構圖與必要元素。"
+    },
+    {
+      "document": "09B",
+      "table": 1,
+      "row": 3,
+      "column": 1,
+      "field": "畫面構圖與必要元素",
+      "target": "src-09B-t1-r3-c1",
+      "group": "map-09B-1",
+      "mapping": "map-09B-1-row-1",
+      "destination": "對照頁/教師備課.html#src-09B-t1-r3-c1",
+      "action": "核對構圖與必要元素。"
+    },
+    {
+      "document": "09B",
+      "table": 1,
+      "row": 4,
+      "column": 1,
+      "field": "文字與符號標示",
+      "target": "src-09B-t1-r4-c1",
+      "group": "map-09B-1",
+      "mapping": "map-09B-1-row-2",
+      "destination": "對照頁/教師備課.html#src-09B-t1-r4-c1",
+      "action": "確認波面、波程及符號。"
+    },
+    {
+      "document": "09B",
+      "table": 1,
+      "row": 5,
+      "column": 1,
+      "field": "多模態呈現容易誤解處",
+      "target": "src-09B-t1-r5-c1",
+      "group": "map-09B-1",
+      "mapping": "map-09B-1-row-2",
+      "destination": "對照頁/教師備課.html#src-09B-t1-r5-c1",
+      "action": "確認波面、波程及符號。"
+    },
+    {
+      "document": "09B",
+      "table": 1,
+      "row": 6,
+      "column": 1,
+      "field": "素材來源與輸出需求",
+      "target": "src-09B-t1-r6-c1",
+      "group": "map-09B-1",
+      "mapping": "map-09B-1-row-3",
+      "destination": "對照頁/教師備課.html#src-09B-t1-r6-c1",
+      "action": "核對檔名、替代文字及示意圖。"
+    },
+    {
+      "document": "09B",
+      "table": 1,
+      "row": 7,
+      "column": 1,
+      "field": "圖片說明（替代文字）",
+      "target": "src-09B-t1-r7-c1",
+      "group": "map-09B-1",
+      "mapping": "map-09B-1-row-3",
+      "destination": "對照頁/教師備課.html#src-09B-t1-r7-c1",
+      "action": "核對檔名、替代文字及示意圖。"
+    },
+    {
+      "document": "09B",
+      "table": 2,
+      "row": 1,
+      "column": 1,
+      "field": "對應圖片",
+      "target": "src-09B-t2-r1-c1",
+      "group": "map-09B-1",
+      "mapping": "map-09B-1-row-3",
+      "destination": "對照頁/教師備課.html#src-09B-t2-r1-c1",
+      "action": "核對檔名、替代文字及示意圖。"
+    },
+    {
+      "document": "09B",
+      "table": 2,
+      "row": 1,
+      "column": 1,
+      "field": "圖片輸出示意圖",
+      "target": "src-09B-t2-r1-c1",
+      "group": "map-09B-1",
+      "mapping": "map-09B-1-row-3",
+      "destination": "對照頁/教師備課.html#src-09B-t2-r1-c1",
+      "action": "核對檔名、替代文字及示意圖。"
+    },
+    {
+      "document": "09B",
+      "table": 3,
+      "row": 2,
+      "column": 1,
+      "field": "基本資料",
+      "target": "src-09B-t3-r2-c1",
+      "group": "map-09B-2",
+      "mapping": "map-09B-2-row-1",
+      "destination": "對照頁/教師備課.html#src-09B-t3-r2-c1",
+      "action": "按Q4→Q5→Q6安排。"
+    },
+    {
+      "document": "09B",
+      "table": 3,
+      "row": 3,
+      "column": 1,
+      "field": "知識節點與使用目的",
+      "target": "src-09B-t3-r3-c1",
+      "group": "map-09B-2",
+      "mapping": "map-09B-2-row-1",
+      "destination": "對照頁/教師備課.html#src-09B-t3-r3-c1",
+      "action": "按Q4→Q5→Q6安排。"
+    },
+    {
+      "document": "09B",
+      "table": 4,
+      "row": 2,
+      "column": 1,
+      "field": "編號／時間",
+      "target": "src-09B-t4-r2-c1",
+      "group": "map-09B-2",
+      "mapping": "map-09B-2-row-2",
+      "destination": "對照頁/教師備課.html#src-09B-t4-r2-c1",
+      "action": "逐列核對畫面、動作與文字。"
+    },
+    {
+      "document": "09B",
+      "table": 4,
+      "row": 2,
+      "column": 2,
+      "field": "畫面內容或草圖",
+      "target": "src-09B-t4-r2-c2",
+      "group": "map-09B-2",
+      "mapping": "map-09B-2-row-2",
+      "destination": "對照頁/教師備課.html#src-09B-t4-r2-c2",
+      "action": "逐列核對畫面、動作與文字。"
+    },
+    {
+      "document": "09B",
+      "table": 4,
+      "row": 2,
+      "column": 3,
+      "field": "旁白字幕或呈現重要文字",
+      "target": "src-09B-t4-r2-c3",
+      "group": "map-09B-2",
+      "mapping": "map-09B-2-row-2",
+      "destination": "對照頁/教師備課.html#src-09B-t4-r2-c3",
+      "action": "逐列核對畫面、動作與文字。"
+    },
+    {
+      "document": "09B",
+      "table": 4,
+      "row": 2,
+      "column": 4,
+      "field": "動畫或轉場",
+      "target": "src-09B-t4-r2-c4",
+      "group": "map-09B-2",
+      "mapping": "map-09B-2-row-2",
+      "destination": "對照頁/教師備課.html#src-09B-t4-r2-c4",
+      "action": "逐列核對畫面、動作與文字。"
+    },
+    {
+      "document": "09B",
+      "table": 4,
+      "row": 2,
+      "column": 5,
+      "field": "備註與素材",
+      "target": "src-09B-t4-r2-c5",
+      "group": "map-09B-2",
+      "mapping": "map-09B-2-row-2",
+      "destination": "對照頁/教師備課.html#src-09B-t4-r2-c5",
+      "action": "逐列核對畫面、動作與文字。"
+    },
+    {
+      "document": "09B",
+      "table": 5,
+      "row": 2,
+      "column": 1,
+      "field": "編號／時間",
+      "target": "src-09B-t5-r2-c1",
+      "group": "map-09B-2",
+      "mapping": "map-09B-2-row-2",
+      "destination": "對照頁/教師備課.html#src-09B-t5-r2-c1",
+      "action": "逐列核對畫面、動作與文字。"
+    },
+    {
+      "document": "09B",
+      "table": 5,
+      "row": 2,
+      "column": 2,
+      "field": "畫面內容或草圖",
+      "target": "src-09B-t5-r2-c2",
+      "group": "map-09B-2",
+      "mapping": "map-09B-2-row-2",
+      "destination": "對照頁/教師備課.html#src-09B-t5-r2-c2",
+      "action": "逐列核對畫面、動作與文字。"
+    },
+    {
+      "document": "09B",
+      "table": 5,
+      "row": 2,
+      "column": 3,
+      "field": "旁白字幕或呈現重要文字",
+      "target": "src-09B-t5-r2-c3",
+      "group": "map-09B-2",
+      "mapping": "map-09B-2-row-2",
+      "destination": "對照頁/教師備課.html#src-09B-t5-r2-c3",
+      "action": "逐列核對畫面、動作與文字。"
+    },
+    {
+      "document": "09B",
+      "table": 5,
+      "row": 2,
+      "column": 4,
+      "field": "動畫或轉場",
+      "target": "src-09B-t5-r2-c4",
+      "group": "map-09B-2",
+      "mapping": "map-09B-2-row-2",
+      "destination": "對照頁/教師備課.html#src-09B-t5-r2-c4",
+      "action": "逐列核對畫面、動作與文字。"
+    },
+    {
+      "document": "09B",
+      "table": 5,
+      "row": 2,
+      "column": 5,
+      "field": "備註與素材",
+      "target": "src-09B-t5-r2-c5",
+      "group": "map-09B-2",
+      "mapping": "map-09B-2-row-2",
+      "destination": "對照頁/教師備課.html#src-09B-t5-r2-c5",
+      "action": "逐列核對畫面、動作與文字。"
+    },
+    {
+      "document": "09B",
+      "table": 6,
+      "row": 2,
+      "column": 1,
+      "field": "基本資料",
+      "target": "src-09B-t6-r2-c1",
+      "group": "map-09B-3",
+      "mapping": "map-09B-3-row-1",
+      "destination": "對照頁/教師備課.html#src-09B-t6-r2-c1",
+      "action": "核對模型條件及變化規則。"
+    },
+    {
+      "document": "09B",
+      "table": 6,
+      "row": 3,
+      "column": 1,
+      "field": "知識節點與使用目的",
+      "target": "src-09B-t6-r3-c1",
+      "group": "map-09B-3",
+      "mapping": "map-09B-3-row-1",
+      "destination": "對照頁/教師備課.html#src-09B-t6-r3-c1",
+      "action": "核對模型條件及變化規則。"
+    },
+    {
+      "document": "09B",
+      "table": 6,
+      "row": 4,
+      "column": 1,
+      "field": "初始畫面與參數",
+      "target": "src-09B-t6-r4-c1",
+      "group": "map-09B-3",
+      "mapping": "map-09B-3-row-1",
+      "destination": "對照頁/教師備課.html#src-09B-t6-r4-c1",
+      "action": "核對模型條件及變化規則。"
+    },
+    {
+      "document": "09B",
+      "table": 6,
+      "row": 5,
+      "column": 1,
+      "field": "變化規則",
+      "target": "src-09B-t6-r5-c1",
+      "group": "map-09B-3",
+      "mapping": "map-09B-3-row-1",
+      "destination": "對照頁/教師備課.html#src-09B-t6-r5-c1",
+      "action": "核對模型條件及變化規則。"
+    },
+    {
+      "document": "09B",
+      "table": 7,
+      "row": 2,
+      "column": 1,
+      "field": "參數名稱",
+      "target": "src-09B-t7-r2-c1",
+      "group": "map-09B-3",
+      "mapping": "map-09B-3-row-2",
+      "destination": "對照頁/課堂預覽/library/lesson-2/student.html#page=q4-model",
+      "action": "切案例、移動游標；固定條件不變。"
+    },
+    {
+      "document": "09B",
+      "table": 7,
+      "row": 2,
+      "column": 2,
+      "field": "設定權限",
+      "target": "src-09B-t7-r2-c2",
+      "group": "map-09B-3",
+      "mapping": "map-09B-3-row-2",
+      "destination": "對照頁/課堂預覽/library/lesson-2/student.html#page=q4-model",
+      "action": "切案例、移動游標；固定條件不變。"
+    },
+    {
+      "document": "09B",
+      "table": 7,
+      "row": 2,
+      "column": 3,
+      "field": "預設值與單位",
+      "target": "src-09B-t7-r2-c3",
+      "group": "map-09B-3",
+      "mapping": "map-09B-3-row-2",
+      "destination": "對照頁/課堂預覽/library/lesson-2/student.html#page=q4-model",
+      "action": "切案例、移動游標；固定條件不變。"
+    },
+    {
+      "document": "09B",
+      "table": 7,
+      "row": 2,
+      "column": 4,
+      "field": "範圍與步進",
+      "target": "src-09B-t7-r2-c4",
+      "group": "map-09B-3",
+      "mapping": "map-09B-3-row-2",
+      "destination": "對照頁/課堂預覽/library/lesson-2/student.html#page=q4-model",
+      "action": "切案例、移動游標；固定條件不變。"
+    },
+    {
+      "document": "09B",
+      "table": 7,
+      "row": 2,
+      "column": 5,
+      "field": "作用與限制",
+      "target": "src-09B-t7-r2-c5",
+      "group": "map-09B-3",
+      "mapping": "map-09B-3-row-2",
+      "destination": "對照頁/課堂預覽/library/lesson-2/student.html#page=q4-model",
+      "action": "切案例、移動游標；固定條件不變。"
+    },
+    {
+      "document": "09B",
+      "table": 8,
+      "row": 2,
+      "column": 1,
+      "field": "操作項目",
+      "target": "src-09B-t8-r2-c1",
+      "group": "map-09B-4",
+      "mapping": "map-09B-4-row-1",
+      "destination": "對照頁/課堂預覽/library/lesson-2/student.html#page=quiz-4",
+      "action": "比較甲乙的波程差。"
+    },
+    {
+      "document": "09B",
+      "table": 8,
+      "row": 2,
+      "column": 2,
+      "field": "操作與條件",
+      "target": "src-09B-t8-r2-c2",
+      "group": "map-09B-4",
+      "mapping": "map-09B-4-row-1",
+      "destination": "對照頁/課堂預覽/library/lesson-2/student.html#page=quiz-4",
+      "action": "比較甲乙的波程差。"
+    },
+    {
+      "document": "09B",
+      "table": 8,
+      "row": 2,
+      "column": 3,
+      "field": "畫面結果與回饋",
+      "target": "src-09B-t8-r2-c3",
+      "group": "map-09B-4",
+      "mapping": "map-09B-4-row-1",
+      "destination": "對照頁/課堂預覽/library/lesson-2/student.html#page=quiz-4",
+      "action": "比較甲乙的波程差。"
+    },
+    {
+      "document": "09B",
+      "table": 9,
+      "row": 1,
+      "column": 1,
+      "field": "多模態呈現容易誤解處",
+      "target": "src-09B-t9-r1-c1",
+      "group": "map-09B-4",
+      "mapping": "map-09B-4-row-2",
+      "destination": "對照頁/教師備課.html#src-09B-t9-r1-c1",
+      "action": "核對易誤解處、素材與裝置。"
+    },
+    {
+      "document": "09B",
+      "table": 9,
+      "row": 2,
+      "column": 1,
+      "field": "參考素材與使用需求",
+      "target": "src-09B-t9-r2-c1",
+      "group": "map-09B-4",
+      "mapping": "map-09B-4-row-2",
+      "destination": "對照頁/教師備課.html#src-09B-t9-r2-c1",
+      "action": "核對易誤解處、素材與裝置。"
+    },
+    {
+      "document": "09B",
+      "table": 10,
+      "row": 1,
+      "column": 1,
+      "field": "模擬介面輸出示意圖",
+      "target": "src-09B-t10-r1-c1",
+      "group": "map-09B-4",
+      "mapping": "map-09B-4-row-3",
+      "destination": "對照頁/教師備課.html#src-09B-t10-r1-c1",
+      "action": "核對模型、讀值及顯示時機。"
+    }
+  ],
+  "missing": []
+}
