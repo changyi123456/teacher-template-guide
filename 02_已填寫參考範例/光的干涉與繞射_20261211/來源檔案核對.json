@@ -1,5 +1,5 @@
 {
-  "snapshot": "2026-12-11 圖解重製",
+  "snapshot": "2026-12-18 新增內容使用與網站製作限制",
   "files": [
     {
       "path": "01_核心教材文本開發表.docx",
@@ -435,6 +435,11 @@
       "path": "09多模態輔助教材/素材/L03_惠更斯原理示意.png",
       "bytes": 94421,
       "sha256": "4e954778d7a7cde15d7f6a3ace26bf577ce2edf998356272ebbd1d8c5c3d5d0b"
+    },
+    {
+      "path": "00_內容使用與網站製作限制.txt",
+      "bytes": 633,
+      "sha256": "07e7fecb2b17e323da8e2eddd113dda3d3736a2b45e5dff7ac09fc8564a56314"
     }
   ]
 }
