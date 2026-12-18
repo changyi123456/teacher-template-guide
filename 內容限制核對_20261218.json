@@ -1,11 +1,10 @@
 {
   "date": "2026-12-18",
-  "rule_in_pdf": true,
-  "pdf_pages": 40,
-  "word_pages": 50,
-  "teacher_groups": 36,
-  "original_source_files_unchanged": 87,
-  "existing_visible_text_images_unchanged": true,
-  "new_project_rule_copied": true,
-  "teacher_packages_carry_rule": 3
+  "producer_instruction_conflicts_corrected": true,
+  "teacher_pdf_pages": 40,
+  "teacher_word_pages": 50,
+  "source_files_unchanged": 87,
+  "source_table_text_images_unchanged": true,
+  "inquiry_phase_names_and_field_labels_preserved": true,
+  "word_changes_only_two_instruction_texts": true
 }
